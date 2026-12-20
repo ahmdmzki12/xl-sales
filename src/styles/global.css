@@ -22,6 +22,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    overflow-x: clip;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     background-color: #f5f8fc;
@@ -30,6 +31,7 @@
 
   body {
     font-family: var(--font-sans);
+    overflow-x: clip;
     background-color: #f5f8fc;
     color: #0f172a;
   }

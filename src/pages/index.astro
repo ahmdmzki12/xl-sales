@@ -137,18 +137,18 @@ const structuredData = [
         </div>
 
         <!-- Right Visual: Price Card + Indonesian Couple Cutout -->
-        <div class="lg:col-span-6 relative flex justify-center lg:justify-end items-end min-h-[340px] sm:min-h-[420px] lg:min-h-[460px]">
-          <div class="hero-enter-delay absolute top-0 right-0 sm:top-4 sm:right-2 lg:top-6 lg:right-0 z-20 w-[205px] sm:w-[245px] rounded-2xl bg-white shadow-2xl shadow-black/35 border border-white/80 p-2.5 sm:p-3">
-            <div class="rounded-lg bg-gradient-to-r from-[#002985] to-[#1DA482] text-white text-[11px] sm:text-xs font-extrabold text-center py-1.5 px-2.5">
+        <div class="lg:col-span-6 relative flex justify-center lg:justify-end items-end pt-14 sm:pt-0 min-h-[300px] sm:min-h-[420px] lg:min-h-[460px]">
+          <div class="hero-enter-delay absolute top-0 right-0 sm:top-4 sm:right-2 lg:top-6 lg:right-0 z-20 w-[168px] sm:w-[245px] rounded-2xl bg-white shadow-2xl shadow-black/35 border border-white/80 p-2 sm:p-3">
+            <div class="rounded-lg bg-gradient-to-r from-[#002985] to-[#1DA482] text-white text-[10px] sm:text-xs font-extrabold text-center py-1 sm:py-1.5 px-2 sm:px-2.5">
               XL SATU FWA · 100 Mbps
             </div>
-            <div class="mt-2.5 px-1 pb-0.5 flex items-baseline justify-between gap-1">
-              <span class="text-[11px] font-bold text-[#0F7359] leading-tight shrink-0">Sudah<br />PPN</span>
+            <div class="mt-2 sm:mt-2.5 px-1 pb-0.5 flex items-baseline justify-between gap-1">
+              <span class="text-[10px] sm:text-[11px] font-bold text-[#0F7359] leading-tight shrink-0">Sudah<br />PPN</span>
               <div class="text-right leading-none">
-                <span class="text-2xl sm:text-[32px] font-extrabold text-slate-900 tracking-tight tabular-nums">
+                <span class="text-xl sm:text-[32px] font-extrabold text-slate-900 tracking-tight tabular-nums">
                   {startPriceShort}
                 </span>
-                <span class="block text-[11px] font-semibold text-slate-600 mt-0.5">/bulan</span>
+                <span class="block text-[10px] sm:text-[11px] font-semibold text-slate-600 mt-0.5">/bulan</span>
               </div>
             </div>
           </div>
@@ -178,7 +178,7 @@ const structuredData = [
           <div
             data-reveal
             class:list={[
-              'bg-white px-5 py-6',
+              'bg-white px-4 py-5 sm:px-5 sm:py-6',
               idx === stats.length - 1 ? 'col-span-2 sm:col-span-2 lg:col-span-1 text-center lg:text-left' : '',
             ]}
           >
@@ -376,12 +376,12 @@ const structuredData = [
           decoding="async"
         />
 
-        <div class="relative z-10 p-8 sm:p-11 lg:p-14 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+        <div class="relative z-10 p-6 sm:p-11 lg:p-14 flex flex-col lg:flex-row lg:items-center justify-between gap-7 sm:gap-8">
           <div class="max-w-2xl">
             <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#5EEAD4] mb-3">
               04 · Mulai Pasang
             </p>
-            <h2 class="text-3xl sm:text-[38px] font-extrabold text-white tracking-[-0.025em] leading-[1.12] text-balance">
+            <h2 class="text-2xl sm:text-[38px] font-extrabold text-white tracking-[-0.025em] leading-[1.15] text-balance">
               Cek sinyal di alamat rumah atau usaha kamu sekarang.
             </h2>
             <p class="mt-4 text-sm sm:text-base text-blue-50/90 leading-relaxed max-w-xl">
@@ -389,12 +389,12 @@ const structuredData = [
             </p>
           </div>
 
-          <div class="flex flex-col sm:flex-row lg:flex-col items-start sm:items-center lg:items-end gap-3.5 shrink-0">
+          <div class="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end gap-3.5 shrink-0">
             <a
               href={bottomWaUrl}
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 bg-white hover:bg-blue-50 text-[#003585] font-extrabold text-sm sm:text-[15px] px-7 py-3.5 rounded-xl shadow-lg shadow-black/15 transition-all hover:-translate-y-0.5 whitespace-nowrap"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-blue-50 text-[#003585] font-extrabold text-sm sm:text-[15px] px-7 py-3.5 rounded-xl shadow-lg shadow-black/15 transition-all hover:-translate-y-0.5 whitespace-nowrap"
             >
               <WhatsAppIcon class="w-4 h-4 text-wa-500 shrink-0" />
               <span>Chat WhatsApp</span>

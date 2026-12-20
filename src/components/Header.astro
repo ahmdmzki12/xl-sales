@@ -19,8 +19,8 @@ const navLinks = [
 ];
 ---
 
-<header id="site-header" class="fixed top-3.5 sm:top-4 inset-x-0 z-40 px-4 sm:px-6 pointer-events-none">
-  <div class="header-pill pointer-events-auto max-w-5xl mx-auto h-14 sm:h-[60px] rounded-full bg-white/95 backdrop-blur-md border border-slate-200/80 shadow-[0_12px_36px_-14px_rgba(0,53,133,0.22)] pl-4 sm:pl-5 pr-2 sm:pr-2.5 flex items-center justify-between gap-4 transition-all duration-200">
+<header id="site-header" class="fixed top-3 sm:top-4 inset-x-0 z-40 px-3 sm:px-6 pointer-events-none">
+  <div class="header-pill pointer-events-auto max-w-5xl mx-auto h-13 sm:h-[60px] rounded-full bg-white/95 backdrop-blur-md border border-slate-200/80 shadow-[0_12px_36px_-14px_rgba(0,53,133,0.22)] pl-3 sm:pl-5 pr-1.5 sm:pr-2.5 flex items-center justify-between gap-2 sm:gap-4 transition-all duration-200">
     <BrandMark variant="light" />
 
     <nav class="hidden md:flex items-center gap-1" aria-label="Navigasi utama">
@@ -42,14 +42,15 @@ const navLinks = [
       })}
     </nav>
 
-    <div class="flex items-center gap-1.5">
+    <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
       <a
         href={waUrl}
         target="_blank"
         rel="noopener noreferrer"
-        class="inline-flex items-center justify-center bg-[#003585] hover:bg-[#004799] text-white text-xs sm:text-[13px] font-bold px-4 sm:px-5 h-10 rounded-full transition-colors whitespace-nowrap"
+        class="inline-flex items-center justify-center bg-[#003585] hover:bg-[#004799] text-white text-[11.5px] sm:text-[13px] font-bold px-3.5 sm:px-5 h-9 sm:h-10 rounded-full transition-colors whitespace-nowrap shrink-0"
       >
-        Daftar Sekarang
+        <span class="sm:hidden">Daftar</span>
+        <span class="hidden sm:inline">Daftar Sekarang</span>
       </a>
 
       <button
@@ -58,10 +59,13 @@ const navLinks = [
         aria-label="Buka menu navigasi"
         aria-expanded="false"
         aria-controls="mobile-menu"
-        class="md:hidden w-10 h-10 rounded-full flex items-center justify-center text-slate-700 hover:bg-slate-100 transition-colors"
+        class="md:hidden w-9 h-9 rounded-full flex items-center justify-center text-slate-700 hover:bg-slate-100 transition-colors shrink-0 cursor-pointer"
       >
-        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <svg id="icon-menu-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
           <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg id="icon-menu-close" class="hidden w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M6 6l12 12M18 6 6 18" />
         </svg>
       </button>
     </div>
@@ -87,16 +91,35 @@ const navLinks = [
 <script>
   const btn = document.getElementById('mobile-menu-btn');
   const menu = document.getElementById('mobile-menu');
+  const iconOpen = document.getElementById('icon-menu-open');
+  const iconClose = document.getElementById('icon-menu-close');
+
+  const setMenuOpen = (open: boolean) => {
+    if (!btn || !menu) return;
+    menu.classList.toggle('hidden', !open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Tutup menu navigasi' : 'Buka menu navigasi');
+    iconOpen?.classList.toggle('hidden', open);
+    iconClose?.classList.toggle('hidden', !open);
+  };
+
   if (btn && menu) {
     btn.addEventListener('click', () => {
-      const isHidden = menu.classList.toggle('hidden');
-      btn.setAttribute('aria-expanded', String(!isHidden));
+      setMenuOpen(menu.classList.contains('hidden'));
     });
     menu.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        menu.classList.add('hidden');
-        btn.setAttribute('aria-expanded', 'false');
-      });
+      link.addEventListener('click', () => setMenuOpen(false));
+    });
+    document.addEventListener('click', (event) => {
+      const target = event.target as Node | null;
+      if (!menu.classList.contains('hidden') && target && !menu.contains(target) && !btn.contains(target)) {
+        setMenuOpen(false);
+      }
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !menu.classList.contains('hidden')) {
+        setMenuOpen(false);
+      }
     });
   }
 
