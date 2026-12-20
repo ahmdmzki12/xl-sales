@@ -3,8 +3,8 @@ export const siteConfig = {
   salesName: 'Dewa',
   roleLabel: 'Agen Pemasaran Jabodetabek',
   regionLabel: 'Jabodetabek',
-  whatsappNumber: '6285863601316',
-  whatsappDisplay: '0858-6360-1316',
+  whatsappNumber: '6287747643009',
+  whatsappDisplay: '0877-4764-3009',
   serviceHours: 'Setiap hari, 08.00 – 21.00 WIB',
   // Isi saat sudah mendaftar Google Search Console & GA4 (biarkan kosong jika belum)
   gscVerification: '',
