@@ -1,0 +1,150 @@
+---
+import BonusLogos from './BonusLogos.astro';
+import type { WifiPackage } from '../data/packages';
+import { formatPriceNumber, formatRupiah } from '../data/packages';
+import { buildDefaultWaMessage, buildWhatsAppUrl } from '../data/site';
+
+interface Props {
+  pkg: WifiPackage;
+  source?: string;
+  areaName?: string;
+}
+
+const { pkg, source = 'paket-card', areaName } = Astro.props;
+const priceNum = formatPriceNumber(pkg.priceTotal);
+const waUrl = buildWhatsAppUrl(
+  buildDefaultWaMessage(source, areaName, `${pkg.name} (${formatRupiah(pkg.priceTotal)} ${pkg.periodLabel})`),
+);
+---
+
+{pkg.featured ? (
+  <article
+    data-reveal
+    class="rounded-[26px] bg-[#EDF4FC] border border-[#CFE0F5] p-1.5 shadow-[0_14px_34px_-14px_rgba(0,53,133,0.14)] hover:-translate-y-1 transition-transform duration-300"
+  >
+    <div class="text-center py-2 text-[11px] font-extrabold uppercase tracking-[0.12em] text-[#003585]">
+      {pkg.badge ?? 'Paling Diminati'}
+    </div>
+
+    <div class="rounded-[20px] bg-white p-6 sm:p-7 shadow-sm">
+      <div class="flex items-center justify-between gap-2">
+        <h3 class="text-lg font-extrabold text-slate-900 tracking-tight">{pkg.speedLabel}</h3>
+        <span class="px-2.5 py-0.5 rounded-full bg-accent-100 text-[#0F7359] text-[11px] font-bold">
+          {pkg.billingType}
+        </span>
+      </div>
+
+      <div class="mt-3 flex flex-wrap items-baseline gap-x-2 gap-y-1">
+        <div class="flex items-baseline leading-none shrink-0">
+          <span class="text-base font-bold text-slate-900 mr-0.5">Rp</span>
+          <span class="text-4xl font-extrabold text-slate-900 tracking-tight tabular-nums">
+            {priceNum}
+          </span>
+        </div>
+        <span class="text-xs font-medium text-slate-600">/{pkg.periodLabel.replace('per ', '')}</span>
+      </div>
+      <p class="mt-1.5 text-xs font-semibold text-[#0F7359]">{pkg.pricePerMonthNote}</p>
+
+      <div class="mt-6">
+        <a
+          href={waUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-[#003585] to-[#005CA1] hover:from-[#002D73] hover:to-[#004E8C] text-white text-sm font-bold py-3 px-4 shadow-md shadow-[#003585]/20 transition-all"
+        >
+          Pilih Paket Ini
+        </a>
+      </div>
+
+      <div class="mt-7">
+        <p class="text-xs font-bold text-slate-900 mb-3">Sudah termasuk:</p>
+        <ul class="space-y-2.5">
+          {pkg.benefits.map((benefit) => (
+            <li class="flex items-start gap-2.5 text-[13.5px] text-slate-700 leading-snug">
+              <svg
+                class="w-4 h-4 mt-0.5 shrink-0 text-[#005CA1]"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="10" cy="10" r="8" />
+                <path d="M6.8 10.2 9 12.4l4.4-4.6" />
+              </svg>
+              <span>{benefit}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 py-2.5 px-3 text-[11.5px] font-semibold text-[#003585]">
+      <span>Bonus 3 bln</span>
+      <span class="inline-flex items-center gap-1">
+        <BonusLogos brand="vidio" class="h-3.5 w-auto" />
+        <span class="text-[11px] font-bold text-[#003585]">Lite</span>
+      </span>
+      <span class="text-slate-600">&amp;</span>
+      <BonusLogos brand="catchplay" class="h-3 w-auto" />
+    </div>
+  </article>
+) : (
+  <article
+    data-reveal
+    class="rounded-[24px] bg-white border border-slate-200/90 p-6 sm:p-7 shadow-[0_8px_28px_-10px_rgba(0,53,133,0.08)] hover:-translate-y-1 hover:border-brand-700/30 transition-all duration-300"
+  >
+    <div class="flex items-center justify-between gap-2">
+      <h3 class="text-lg font-extrabold text-slate-900 tracking-tight">{pkg.speedLabel}</h3>
+      <span class="px-2.5 py-0.5 rounded-full bg-brand-50 border border-brand-100 text-[#003585] text-[11px] font-bold">
+        {pkg.billingType}
+      </span>
+    </div>
+
+    <div class="mt-3 flex flex-wrap items-baseline gap-x-2 gap-y-1">
+      <div class="flex items-baseline leading-none shrink-0">
+        <span class="text-base font-bold text-slate-900 mr-0.5">Rp</span>
+        <span class="text-4xl font-extrabold text-slate-900 tracking-tight tabular-nums">
+          {priceNum}
+        </span>
+      </div>
+      <span class="text-xs font-medium text-slate-600">/{pkg.periodLabel.replace('per ', '')}</span>
+    </div>
+    <p class="mt-1.5 text-xs font-semibold text-slate-600">{pkg.pricePerMonthNote}</p>
+
+    <a
+      href={waUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="mt-6 w-full inline-flex items-center justify-center rounded-xl bg-gradient-to-b from-[#F5F9FF] to-[#E3EEFC] hover:from-[#EAF2FE] hover:to-[#D5E6FA] border border-[#C7DCF5] text-[#003585] text-sm font-bold py-3 px-4 transition-colors"
+    >
+      Pilih {pkg.speedLabel} ({pkg.billingType})
+    </a>
+
+    <div class="mt-7">
+      <p class="text-xs font-bold text-slate-900 mb-3">Sudah termasuk:</p>
+      <ul class="space-y-2.5">
+        {pkg.benefits.map((benefit) => (
+          <li class="flex items-start gap-2.5 text-[13.5px] text-slate-700 leading-snug">
+            <svg
+              class="w-4 h-4 mt-0.5 shrink-0 text-slate-500"
+              viewBox="0 0 20 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="10" cy="10" r="8" />
+              <path d="M6.8 10.2 9 12.4l4.4-4.6" />
+            </svg>
+            <span>{benefit}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </article>
+)}

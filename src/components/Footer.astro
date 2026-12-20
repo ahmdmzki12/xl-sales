@@ -1,0 +1,156 @@
+---
+import BrandMark from './BrandMark.astro';
+import { areas } from '../data/areas';
+import { siteConfig } from '../data/site';
+
+interface Props {
+  source?: string;
+  areaName?: string;
+}
+
+const currentYear = new Date().getFullYear();
+
+const footerAreaGroups = [
+  { id: 'jakarta', label: 'DKI Jakarta', items: areas.filter((a) => a.group === 'Jakarta') },
+  { id: 'bodetabek', label: 'Bodetabek', items: areas.filter((a) => a.group === 'Bodetabek') },
+  { id: 'kawasan', label: 'Kawasan Populer', items: areas.filter((a) => a.group === 'Kawasan') },
+];
+---
+
+<footer class="bg-white text-slate-600 border-t border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-20 sm:pb-12">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+      <div class="md:col-span-5">
+        <div class="mb-4">
+          <BrandMark variant="light" />
+        </div>
+        <p class="text-sm text-slate-600 leading-relaxed max-w-sm">
+          Bantu cek jaringan, pilih paket yang pas, dan dampingi aktivasi XL SATU FWA di wilayah Jabodetabek tanpa ribet.
+        </p>
+        <p class="text-xs text-slate-600 mt-4">{siteConfig.serviceHours}</p>
+      </div>
+
+      <div class="md:col-span-3">
+        <h2 class="text-xs font-bold uppercase tracking-wider text-[#003585] mb-4">Menu</h2>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="/" class="hover:text-[#003585] transition-colors">Beranda</a></li>
+          <li><a href="/paket" class="hover:text-[#003585] transition-colors">Daftar Paket</a></li>
+          <li><a href="/area" class="hover:text-[#003585] transition-colors">Area Jabodetabek</a></li>
+          <li><a href="/panduan" class="hover:text-[#003585] transition-colors">Panduan &amp; Info</a></li>
+          <li><a href="/#alur" class="hover:text-[#003585] transition-colors">Cara Pemasangan</a></li>
+          <li><a href="/#faq" class="hover:text-[#003585] transition-colors">Tanya Jawab</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-4">
+        <h2 class="text-xs font-bold uppercase tracking-wider text-[#003585] mb-4">Area Layanan</h2>
+        <div class="divide-y divide-slate-200 border-y border-slate-200" data-footer-accordions>
+          {footerAreaGroups.map((group) => (
+            <div class="footer-acc-item" data-open="false">
+              <button
+                type="button"
+                aria-expanded="false"
+                class="footer-acc-trigger w-full flex items-center justify-between gap-3 py-2.5 text-sm font-semibold text-slate-800 hover:text-[#003585] cursor-pointer transition-colors"
+              >
+                <span class="flex items-center gap-2">
+                  <span>{group.label}</span>
+                  <span class="text-[11px] font-medium text-slate-500">({group.items.length})</span>
+                </span>
+                <svg
+                  class="footer-acc-chevron w-4 h-4 text-slate-500 shrink-0 transition-transform duration-200"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5.5 7.5 10 12l4.5-4.5" />
+                </svg>
+              </button>
+              <div class="footer-acc-panel">
+                <div class="overflow-hidden">
+                  <ul class="grid grid-cols-2 gap-x-3 gap-y-1.5 pb-3 pt-0.5 text-xs">
+                    {group.items.map((area) => (
+                      <li>
+                        <a href={`/area/${area.slug}`} class="text-slate-600 hover:text-[#003585] transition-colors">
+                          {area.shortName}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+        <a href="/area" class="inline-block mt-3 text-xs font-bold text-[#003585] hover:text-[#005CA1]">
+          Lihat semua area →
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-10 pt-6 border-t border-slate-200 lg:pr-44">
+      <p class="text-xs text-slate-600">
+        &copy; {currentYear} {siteConfig.brandName}. All rights reserved.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer-acc-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition:
+      grid-template-rows 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.22s ease;
+  }
+
+  .footer-acc-item[data-open='true'] .footer-acc-panel {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+
+  .footer-acc-item[data-open='true'] .footer-acc-chevron {
+    transform: rotate(180deg);
+    color: #003585;
+  }
+
+  .footer-acc-item[data-open='true'] .footer-acc-trigger {
+    color: #003585;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .footer-acc-panel,
+    .footer-acc-chevron {
+      transition: none !important;
+    }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-footer-accordions]').forEach((root) => {
+    if (root.dataset.bound === 'true') return;
+    root.dataset.bound = 'true';
+
+    const items = Array.from(root.querySelectorAll<HTMLElement>('.footer-acc-item'));
+    items.forEach((item) => {
+      const btn = item.querySelector<HTMLButtonElement>('.footer-acc-trigger');
+      if (!btn) return;
+      btn.addEventListener('click', () => {
+        const isOpen = item.dataset.open === 'true';
+        items.forEach((other) => {
+          other.dataset.open = 'false';
+          other.querySelector<HTMLButtonElement>('.footer-acc-trigger')?.setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.dataset.open = 'true';
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+  });
+</script>

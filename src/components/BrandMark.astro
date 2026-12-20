@@ -1,0 +1,39 @@
+---
+import { siteConfig } from '../data/site';
+
+interface Props {
+  variant?: 'light' | 'dark';
+}
+
+const { variant = 'light' } = Astro.props;
+const isDark = variant === 'dark';
+---
+
+<a
+  href="/"
+  class="inline-flex items-center gap-3 group shrink-0"
+  aria-label={`${siteConfig.brandName} — Beranda`}
+>
+  <span class:list={['inline-flex items-center shrink-0', isDark ? 'bg-white px-2 py-1 rounded-md' : '']}>
+    <img
+      src="/xl-home-logo.svg"
+      alt="XL HOME"
+      width="86"
+      height="26"
+      class="h-[26px] w-auto object-contain block -translate-y-[1.5px]"
+      loading="eager"
+      decoding="async"
+    />
+  </span>
+
+  <span class:list={['h-5 w-px shrink-0 block', isDark ? 'bg-white/25' : 'bg-slate-200']} aria-hidden="true"></span>
+
+  <span class="inline-flex items-center gap-2 shrink-0 leading-none">
+    <span class="inline-flex items-center justify-center h-[19px] px-2 rounded bg-[#0F7359] text-white text-[10px] font-extrabold uppercase tracking-wider leading-none">
+      Sales
+    </span>
+    <span class:list={['hidden sm:inline text-[13px] font-semibold leading-none tracking-tight', isDark ? 'text-blue-50' : 'text-slate-700']}>
+      Jabodetabek
+    </span>
+  </span>
+</a>

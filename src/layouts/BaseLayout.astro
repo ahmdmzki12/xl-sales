@@ -1,0 +1,170 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import FloatingWa from '../components/FloatingWa.astro';
+import { siteConfig } from '../data/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+  canonicalPath?: string;
+  source?: string;
+  areaName?: string;
+  preloadHero?: boolean;
+  structuredData?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const {
+  title = siteConfig.meta.defaultTitle,
+  description = siteConfig.meta.defaultDescription,
+  canonicalPath = Astro.url.pathname,
+  source = 'beranda',
+  areaName,
+  preloadHero = false,
+  structuredData,
+} = Astro.props;
+
+const canonicalUrl = new URL(canonicalPath, Astro.site ?? 'https://wifixl-jabodetabek.example.com').href;
+const ogImageUrl = new URL('/og-image.jpg', Astro.site ?? 'https://wifixl-jabodetabek.example.com').href;
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    {siteConfig.gscVerification && (
+      <meta name="google-site-verification" content={siteConfig.gscVerification} />
+    )}
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content={siteConfig.brandName} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={siteConfig.brandName} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    {siteConfig.ga4MeasurementId && (
+      <>
+        <script
+          is:inline
+          async
+          src={`https://www.googletagmanager.com/gtag/js?id=${siteConfig.ga4MeasurementId}`}
+        />
+        <script is:inline data-ga-id={siteConfig.ga4MeasurementId}>
+          const gaScript = document.currentScript;
+          const gaId = gaScript ? gaScript.getAttribute('data-ga-id') : '';
+          if (gaId) {
+            window.dataLayer = window.dataLayer || [];
+            function gtag() {
+              window.dataLayer.push(arguments);
+            }
+            gtag('js', new Date());
+            gtag('config', gaId);
+            document.addEventListener('click', (e) => {
+              const link = e.target && e.target.closest ? e.target.closest('a[href*="wa.me/"]') : null;
+              if (link && typeof gtag === 'function') {
+                gtag('event', 'click_whatsapp', {
+                  page_path: window.location.pathname,
+                  link_text: (link.textContent || '').trim().slice(0, 80),
+                });
+              }
+            });
+          }
+        </script>
+      </>
+    )}
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    {preloadHero && (
+      <link
+        rel="preload"
+        as="image"
+        href="/hero-people.webp"
+        imagesrcset="/hero-people-sm.webp 520w, /hero-people.webp 760w"
+        imagesizes="(max-width: 640px) 92vw, (max-width: 1024px) 75vw, 560px"
+        type="image/webp"
+        fetchpriority="high"
+      />
+    )}
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+
+    {structuredData && (
+      <script
+        type="application/ld+json"
+        set:html={JSON.stringify(structuredData).replace(/</g, '\\u003c')}
+      />
+    )}
+
+    <script is:inline>
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('js-motion');
+      }
+    </script>
+  </head>
+  <body class="min-h-screen flex flex-col bg-[#F5F8FC] text-slate-900">
+    <Header source={source} areaName={areaName} />
+    <main class="flex-1">
+      <slot />
+    </main>
+    <Footer source={source} areaName={areaName} />
+    <FloatingWa source={source} areaName={areaName} />
+
+    <script>
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const revealEls = document.querySelectorAll<HTMLElement>('[data-reveal]');
+
+      if (prefersReduced || !('IntersectionObserver' in window)) {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+      } else {
+        // Assign stagger delays per [data-stagger] container
+        document.querySelectorAll<HTMLElement>('[data-stagger]').forEach((group) => {
+          group.querySelectorAll<HTMLElement>('[data-reveal]').forEach((child, idx) => {
+            child.style.setProperty('--reveal-delay', `${Math.min(idx * 70, 350)}ms`);
+          });
+        });
+
+        const observer = new IntersectionObserver(
+          (entries, obs) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                obs.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -36px 0px' },
+        );
+
+        revealEls.forEach((el) => observer.observe(el));
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,241 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PackageCard from '../../components/PackageCard.astro';
+import FaqAccordion from '../../components/FaqAccordion.astro';
+import WhatsAppIcon from '../../components/WhatsAppIcon.astro';
+import { areas, type AreaInfo } from '../../data/areas';
+import { homePackages, monthlyPackage, formatPriceNumber } from '../../data/packages';
+import { faqs } from '../../data/faqs';
+import { buildDefaultWaMessage, buildWhatsAppUrl, siteConfig } from '../../data/site';
+
+export function getStaticPaths() {
+  return areas.map((area) => ({
+    params: { slug: area.slug },
+    props: { area },
+  }));
+}
+
+interface Props {
+  area: AreaInfo;
+}
+
+const { area } = Astro.props;
+const areaWaUrl = buildWhatsAppUrl(buildDefaultWaMessage(`area-${area.slug}`, area.name));
+const otherAreas = areas.filter((a) => a.slug !== area.slug);
+
+const areaFaqs = [
+  {
+    question: `Apakah semua kecamatan di ${area.name} sudah bisa pasang XL SATU FWA?`,
+    answer: `Kualitas sinyal berbeda di setiap titik jalan atau lantai bangunan di ${area.name}. Kirim alamat lengkap atau share location lewat WhatsApp untuk pengecekan cepat sebelum daftar.`,
+  },
+  ...faqs.slice(0, 4),
+];
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: `Pasang XL SATU FWA ${area.name}`,
+    provider: {
+      '@type': 'LocalBusiness',
+      name: siteConfig.brandName,
+      telephone: `+${siteConfig.whatsappNumber}`,
+    },
+    areaServed: { '@type': 'AdministrativeArea', name: area.name },
+    description: area.metaDescription,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: new URL('/', Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: 'Area Jabodetabek', item: new URL('/area', Astro.site).href },
+      { '@type': 'ListItem', position: 3, name: area.name, item: new URL(`/area/${area.slug}`, Astro.site).href },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={area.metaTitle}
+  description={area.metaDescription}
+  canonicalPath={`/area/${area.slug}`}
+  source={`area-${area.slug}`}
+  areaName={area.name}
+  structuredData={structuredData}
+>
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#003585] via-[#005CA1] to-[#006FAE] text-white pt-28 sm:pt-32 pb-14 sm:pb-16">
+    <img
+      src="/hero-bg.webp"
+      alt=""
+      aria-hidden="true"
+      width="1280"
+      height="720"
+      class="absolute inset-0 w-full h-full object-cover object-center mix-blend-screen opacity-45 pointer-events-none select-none"
+      loading="eager"
+      decoding="async"
+    />
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6">
+      <nav class="text-[11px] text-blue-100 mb-5" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-white transition-colors">Beranda</a>
+        <span class="mx-2">/</span>
+        <a href="/area" class="hover:text-white transition-colors">Area Jabodetabek</a>
+        <span class="mx-2">/</span>
+        <span class="text-white font-semibold">{area.name}</span>
+      </nav>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 hero-enter">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/12 border border-white/20 text-[11px] font-semibold uppercase tracking-wider text-white mb-5">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#3DE0B7]"></span>
+            <span>{area.popularUseCase}</span>
+          </div>
+          <h1 class="text-3xl sm:text-4xl lg:text-[46px] font-extrabold tracking-tight leading-[1.08] text-white text-balance">
+            Pasang XL SATU FWA di {area.name}.
+          </h1>
+          <p class="mt-4 text-sm sm:text-base text-blue-50/90 leading-relaxed max-w-xl">
+            {area.summary} {area.localNote}
+          </p>
+
+          <div class="mt-7 flex flex-wrap items-center gap-4">
+            <a
+              href={areaWaUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 bg-white hover:bg-blue-50 text-[#003585] font-extrabold text-sm px-5 py-3 rounded-lg shadow-lg shadow-black/15 transition-colors"
+            >
+              <span>Cek Sinyal {area.shortName}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#paket-area" class="text-sm font-semibold text-white/90 hover:text-white transition-colors">
+              Lihat paket ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 hero-enter-delay">
+          <div class="rounded-2xl border border-white/20 bg-white text-slate-900 overflow-hidden shadow-2xl shadow-black/25">
+            <div class="px-5 py-3.5 border-b border-slate-200 bg-surface flex items-center justify-between">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-600">Ringkasan Area</span>
+              <span class="text-[10px] font-bold text-[#0F7359]">5G Ready</span>
+            </div>
+            <dl class="divide-y divide-slate-200 text-sm">
+              <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Wilayah</dt>
+                <dd class="font-bold text-slate-900">{area.name}</dd>
+              </div>
+              <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Paket Bulanan</dt>
+                <dd class="font-bold text-[#003585]">Rp{formatPriceNumber(monthlyPackage.priceTotal)}</dd>
+              </div>
+              <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Cakupan Dicek</dt>
+                <dd class="text-xs font-semibold text-slate-700">{area.kecamatanList.length} kecamatan</dd>
+              </div>
+            </dl>
+            <div class="p-5 border-t border-slate-200 bg-white">
+              <a
+                href={areaWaUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 bg-[#15803D] hover:bg-[#166534] text-white font-bold text-sm px-5 py-3 rounded-lg transition-colors"
+              >
+                <WhatsAppIcon class="w-4 h-4" />
+                <span>Cek Sinyal via WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kecamatan list -->
+  <section class="bg-white py-16 sm:py-20 border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-8" data-reveal>
+        <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+          01 · Kecamatan
+        </p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+          Area {area.name} yang bisa dicek sinyalnya.
+        </h2>
+      </div>
+
+      <div class="flex flex-wrap gap-2" data-stagger>
+        {area.kecamatanList.map((kec) => (
+          <a
+            data-reveal
+            href={buildWhatsAppUrl(
+              `Halo Mas ${siteConfig.salesName}, saya mau cek jaringan XL SATU FWA di Kecamatan ${kec}, ${area.name}.`,
+            )}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-slate-200 bg-[#F5F8FC] hover:border-[#003585] hover:bg-brand-50 text-xs sm:text-sm font-semibold text-slate-800 hover:text-[#003585] transition-colors"
+          >
+            <span>{kec}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Paket -->
+  <section id="paket-area" class="bg-[#F5F8FC] py-16 sm:py-20 scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10" data-reveal>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            02 · Paket &amp; Harga
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+            Paket XL SATU FWA untuk {area.shortName}.
+          </h2>
+        </div>
+        <a href="/paket" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
+          Detail perbandingan ↗
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center" data-stagger>
+        {homePackages.map((pkg) => (
+          <PackageCard pkg={pkg} source={`area-${area.slug}`} areaName={area.name} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-white py-16 sm:py-20 border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6" data-reveal>
+      <div class="mb-8">
+        <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+          03 · Pertanyaan Umum
+        </p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+          Pertanyaan seputar {area.shortName}.
+        </h2>
+      </div>
+      <FaqAccordion items={areaFaqs} />
+    </div>
+  </section>
+
+  <!-- Area lainnya -->
+  <section class="bg-[#F5F8FC] py-12 border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
+      <h2 class="text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-4">
+        Wilayah Jabodetabek lainnya
+      </h2>
+      <div class="flex flex-wrap gap-2">
+        {otherAreas.map((other) => (
+          <a
+            href={`/area/${other.slug}`}
+            class="px-3.5 py-2 rounded-lg bg-white border border-slate-200 hover:border-[#003585] text-xs sm:text-sm font-semibold text-slate-700 hover:text-[#003585] transition-colors"
+          >
+            {other.name}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import WhatsAppIcon from '../../components/WhatsAppIcon.astro';
+import { guides } from '../../data/guides';
+import { buildDefaultWaMessage, buildWhatsAppUrl, siteConfig } from '../../data/site';
+
+const waUrl = buildWhatsAppUrl(buildDefaultWaMessage('panduan-index'));
+---
+
+<BaseLayout
+  title={`Panduan & Info XL SATU FWA Jabodetabek | ${siteConfig.brandName}`}
+  description="Kumpulan panduan lengkap seputar XL SATU FWA: perbedaan dengan WiFi fiber, arti promo Bayar 3 Dapat 4, syarat daftar, dan tips sinyal di Jabodetabek."
+  canonicalPath="/panduan"
+  source="panduan-index"
+>
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#003585] via-[#005CA1] to-[#006FAE] text-white pt-28 sm:pt-32 pb-14 sm:pb-16">
+    <img
+      src="/hero-bg.webp"
+      alt=""
+      aria-hidden="true"
+      width="1280"
+      height="720"
+      class="absolute inset-0 w-full h-full object-cover object-center mix-blend-screen opacity-45 pointer-events-none select-none"
+      loading="eager"
+      decoding="async"
+    />
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 hero-enter">
+      <nav class="text-xs text-blue-100 mb-5" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-white transition-colors">Beranda</a>
+        <span class="mx-2">/</span>
+        <span class="text-white font-semibold">Panduan</span>
+      </nav>
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white text-balance">
+        Panduan &amp; Info XL SATU FWA
+      </h1>
+      <p class="mt-3 text-sm sm:text-base text-blue-50/90 max-w-2xl leading-relaxed">
+        Jawaban ringkas seputar paket, promo Bayar 3 Dapat 4 Bulan, syarat daftar, hingga tips sinyal untuk rumah dan kos di Jabodetabek.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-[#F5F8FC] py-16 sm:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" data-stagger>
+        {guides.map((guide) => (
+          <a
+            data-reveal
+            href={`/panduan/${guide.slug}`}
+            class="group rounded-2xl bg-white border border-slate-200 hover:border-[#005CA1]/50 hover:-translate-y-1 p-6 flex flex-col justify-between transition-all duration-300 shadow-xs"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="px-2.5 py-0.5 rounded-full bg-brand-50 text-[#003585] text-[11px] font-bold">
+                  {guide.category}
+                </span>
+                <span class="text-xs text-slate-600">{guide.readTime}</span>
+              </div>
+              <h2 class="text-lg font-extrabold text-[#003585] group-hover:text-[#005CA1] leading-snug tracking-tight">
+                {guide.title}
+              </h2>
+              <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">{guide.excerpt}</p>
+            </div>
+            <span class="mt-6 text-sm font-bold text-[#003585] inline-flex items-center gap-1">
+              <span>Baca selengkapnya</span>
+              <span aria-hidden="true">→</span>
+            </span>
+          </a>
+        ))}
+      </div>
+
+      <div
+        data-reveal
+        class="mt-12 rounded-2xl bg-white border border-slate-200 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-5"
+      >
+        <div>
+          <h2 class="text-lg font-extrabold text-[#003585]">Butuh cek sinyal langsung di alamat kamu?</h2>
+          <p class="text-sm text-slate-600 mt-1">Kirim kecamatan atau titik lokasi lewat WhatsApp untuk pengecekan gratis.</p>
+        </div>
+        <a
+          href={waUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 bg-[#15803D] hover:bg-[#166534] text-white font-bold text-sm px-5 py-3 rounded-xl transition-colors shrink-0"
+        >
+          <WhatsAppIcon class="w-4 h-4" />
+          <span>Chat WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

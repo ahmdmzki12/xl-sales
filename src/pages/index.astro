@@ -1,0 +1,415 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BonusLogos from '../components/BonusLogos.astro';
+import PackageCard from '../components/PackageCard.astro';
+import FaqAccordion from '../components/FaqAccordion.astro';
+import FeatureIcon from '../components/FeatureIcon.astro';
+import WhatsAppIcon from '../components/WhatsAppIcon.astro';
+import { homePackages, monthlyPackage } from '../data/packages';
+import { areas } from '../data/areas';
+import { faqs } from '../data/faqs';
+import { buildDefaultWaMessage, buildWhatsAppUrl, siteConfig } from '../data/site';
+
+const heroWaUrl = buildWhatsAppUrl(buildDefaultWaMessage('hero-cta'));
+const bottomWaUrl = buildWhatsAppUrl(buildDefaultWaMessage('cta-bawah'));
+const startPriceShort = `Rp ${Math.floor(monthlyPackage.priceTotal / 1000)}rb`;
+
+const stats = [
+  { value: '10 Wilayah', label: 'Seluruh Jabodetabek' },
+  { value: '100 Mbps', label: 'Kecepatan maks FWA' },
+  { value: '5G Ready', label: 'Modem WiFi support 5G' },
+  { value: 'Include PPN', label: 'Harga sudah final' },
+  { value: 'Gratis Pasang', label: 'Selama periode promo' },
+];
+
+const steps = [
+  {
+    num: '01',
+    title: 'Kirim Alamat / Shareloc',
+    desc: 'Kirim alamat lengkap atau titik lokasi lewat WhatsApp. Kualitas sinyal dicek terlebih dahulu sebelum lanjut.',
+  },
+  {
+    num: '02',
+    title: 'Pilih Paket & Verifikasi',
+    desc: 'Pilih paket bulanan atau Bayar 3 Dapat 4 sesuai kebutuhan. Rincian harga dan syarat disampaikan transparan.',
+  },
+  {
+    num: '03',
+    title: 'Pembayaran & Aktivasi',
+    desc: 'Setelah pembayaran awal terverifikasi, perangkat dipasang dan langsung aktif tanpa tarik kabel fiber.',
+  },
+];
+
+const mainAreas = areas.filter((a) => a.group !== 'Kawasan');
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'LocalBusiness',
+    name: `${siteConfig.brandName}`,
+    telephone: `+${siteConfig.whatsappNumber}`,
+    areaServed: areas.map((a) => ({ '@type': 'AdministrativeArea', name: a.name })),
+    description: siteConfig.meta.defaultDescription,
+    openingHours: 'Mo-Su 08:00-21:00',
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Paket XL SATU FWA',
+      itemListElement: homePackages.map((pkg) => ({
+        '@type': 'Offer',
+        name: pkg.name,
+        price: pkg.priceTotal,
+        priceCurrency: 'IDR',
+        availability: 'https://schema.org/InStock',
+      })),
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  },
+];
+---
+
+<BaseLayout
+  title={siteConfig.meta.defaultTitle}
+  description={siteConfig.meta.defaultDescription}
+  source="beranda"
+  preloadHero={true}
+  structuredData={structuredData}
+>
+  <!-- Hero (original side-by-side XL HOME hero) -->
+  <section class="relative overflow-hidden bg-gradient-to-r from-[#003585] via-[#005CA1] to-[#006FAE] text-white">
+    <img
+      src="/hero-bg.webp"
+      alt=""
+      aria-hidden="true"
+      width="1280"
+      height="720"
+      fetchpriority="low"
+      class="absolute inset-0 w-full h-full object-cover object-center mix-blend-screen opacity-65 pointer-events-none select-none"
+      loading="eager"
+      decoding="async"
+    />
+    <div
+      class="absolute inset-0 bg-gradient-to-r from-[#003585]/65 via-[#003585]/20 to-transparent pointer-events-none"
+      aria-hidden="true"
+    ></div>
+
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 pt-28 sm:pt-32 lg:pt-36 pb-0">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-end">
+        <!-- Left Copy -->
+        <div class="lg:col-span-6 pb-8 sm:pb-14 lg:pb-18 hero-enter">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/12 border border-white/20 text-[11px] font-bold uppercase tracking-wider text-white mb-5">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#3DE0B7]"></span>
+            <span>XL SATU FWA · {siteConfig.regionLabel}</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-[-0.025em] leading-[1.08] text-white text-balance">
+            Internet Rumah Cepat Tanpa Tarik Kabel
+          </h1>
+
+          <p class="mt-5 text-[15px] sm:text-base text-blue-50/90 leading-relaxed max-w-md">
+            Cukup colok listrik langsung pakai. Cocok untuk rumah, kos, hingga usaha di Jabodetabek.
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a
+              href={heroWaUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 bg-white hover:bg-blue-50 text-[#003585] font-extrabold text-sm sm:text-[15px] px-5 py-3 rounded-xl shadow-lg shadow-black/15 transition-colors"
+            >
+              <WhatsAppIcon class="w-4 h-4 text-wa-500 shrink-0" />
+              <span>Cek Jaringan</span>
+            </a>
+            <a
+              href="#paket"
+              class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/18 text-white border border-white/30 font-bold text-sm sm:text-[15px] px-5 py-3 rounded-xl transition-colors"
+            >
+              <span>Lihat Paket</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual: Price Card + Indonesian Couple Cutout -->
+        <div class="lg:col-span-6 relative flex justify-center lg:justify-end items-end min-h-[340px] sm:min-h-[420px] lg:min-h-[460px]">
+          <div class="hero-enter-delay absolute top-0 right-0 sm:top-4 sm:right-2 lg:top-6 lg:right-0 z-20 w-[205px] sm:w-[245px] rounded-2xl bg-white shadow-2xl shadow-black/35 border border-white/80 p-2.5 sm:p-3">
+            <div class="rounded-lg bg-gradient-to-r from-[#002985] to-[#1DA482] text-white text-[11px] sm:text-xs font-extrabold text-center py-1.5 px-2.5">
+              XL SATU FWA · 100 Mbps
+            </div>
+            <div class="mt-2.5 px-1 pb-0.5 flex items-baseline justify-between gap-1">
+              <span class="text-[11px] font-bold text-[#0F7359] leading-tight shrink-0">Sudah<br />PPN</span>
+              <div class="text-right leading-none">
+                <span class="text-2xl sm:text-[32px] font-extrabold text-slate-900 tracking-tight tabular-nums">
+                  {startPriceShort}
+                </span>
+                <span class="block text-[11px] font-semibold text-slate-600 mt-0.5">/bulan</span>
+              </div>
+            </div>
+          </div>
+
+          <img
+            src="/hero-people.webp"
+            srcset="/hero-people-sm.webp 520w, /hero-people.webp 760w"
+            sizes="(max-width: 640px) 92vw, (max-width: 1024px) 75vw, 560px"
+            alt="Pasangan muda Indonesia senang menggunakan internet XL SATU FWA di tablet"
+            width="760"
+            height="589"
+            fetchpriority="high"
+            class="relative z-10 w-[94%] sm:w-[82%] lg:w-[96%] max-w-[560px] h-auto object-contain object-bottom drop-shadow-[0_22px_34px_rgba(0,18,71,0.45)] select-none"
+            loading="eager"
+            decoding="async"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5-Cell Stats Band -->
+  <section class="py-6 sm:py-8 bg-[#F5F8FC] border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-px bg-slate-200 border border-slate-200 rounded-2xl overflow-hidden shadow-xs" data-stagger>
+        {stats.map((stat, idx) => (
+          <div
+            data-reveal
+            class:list={[
+              'bg-white px-5 py-6',
+              idx === stats.length - 1 ? 'col-span-2 sm:col-span-2 lg:col-span-1 text-center lg:text-left' : '',
+            ]}
+          >
+            <div class="text-xl sm:text-2xl font-extrabold text-[#003585] tracking-tight tabular-nums">
+              {stat.value}
+            </div>
+            <div class="text-xs text-slate-600 mt-1 leading-snug">{stat.label}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Paket & Harga (original 3 elevated pricing cards) -->
+  <section id="paket" class="py-16 sm:py-20 bg-[#F5F8FC] scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10" data-reveal>
+        <div class="max-w-2xl">
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            01 · Paket &amp; Harga
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight text-balance">
+            Paket XL SATU FWA (Fixed Wireless Access)
+          </h2>
+          <p class="mt-2 text-sm sm:text-base text-slate-600">
+            Semua harga sudah termasuk PPN &amp; gratis biaya pemasangan. Bonus nonton 3 bulan Vidio Lite &amp; CATCHPLAY.
+          </p>
+        </div>
+        <a
+          href="/paket"
+          class="text-sm font-bold text-[#003585] hover:text-[#005CA1] underline underline-offset-4 shrink-0"
+        >
+          Lihat detail perbandingan →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center" data-stagger>
+        {homePackages.map((pkg) => (
+          <PackageCard pkg={pkg} source="beranda-paket" />
+        ))}
+      </div>
+
+      <div
+        data-reveal
+        class="mt-8 rounded-2xl bg-white border border-slate-200 px-5 py-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-3"
+      >
+        <span class="text-xs font-bold uppercase tracking-wider text-slate-600">
+          Bonus nonton 3 bulan:
+        </span>
+        <div class="flex items-center gap-5">
+          <span class="inline-flex items-center gap-1.5">
+            <BonusLogos brand="vidio" class="h-5 w-auto" />
+            <span class="text-xs font-extrabold text-slate-700">Lite</span>
+          </span>
+          <span class="h-4 w-px bg-slate-200" aria-hidden="true"></span>
+          <BonusLogos brand="catchplay" class="h-4 w-auto" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alur & Keunggulan (Bento Grid) -->
+  <section id="alur" class="py-16 sm:py-20 bg-white border-t border-slate-200 scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10" data-reveal>
+        <div class="max-w-xl">
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            02 · Alur Pemasangan
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight text-balance">
+            Dari cek sinyal hingga internet aktif.
+          </h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-600 max-w-sm leading-relaxed">
+          Tidak perlu menunggu antrean tarik kabel fiber. Seluruh proses dipandu langsung lewat WhatsApp.
+        </p>
+      </div>
+
+      <div class="border border-slate-200 rounded-2xl overflow-hidden bg-slate-200 space-y-px shadow-xs" data-stagger>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-slate-200">
+          <div data-reveal class="bg-white p-6 sm:p-8 flex flex-col justify-between gap-5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-2 text-xs font-bold text-[#003585]">
+                <FeatureIcon name="wireless" class="w-4 h-4 text-[#0F7359]" />
+                <span>Tanpa Tarik Kabel</span>
+              </span>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-600">Plug &amp; Play</span>
+            </div>
+            <div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight">
+                Cocok untuk kos, apartemen &amp; cluster baru
+              </h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                Solusi praktis saat port kabel fiber di lingkunganmu penuh atau pengelola gedung tidak mengizinkan bor tembok. Perangkat sudah mendukung 5G.
+              </p>
+            </div>
+          </div>
+
+          <div data-reveal class="bg-white p-6 sm:p-8 flex flex-col justify-between gap-5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-2 text-xs font-bold text-[#003585]">
+                <FeatureIcon name="signal" class="w-4 h-4 text-[#005CA1]" />
+                <span>Cek Sinyal Transparan</span>
+              </span>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-600">Sebelum Daftar</span>
+            </div>
+            <div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight">
+                Pastikan jaringan aman sebelum pembayaran
+              </h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                Cukup kirim alamat atau share location lewat WhatsApp. Kualitas sinyal di titik rumah kamu dicek dulu sebelum proses aktivasi dilanjutkan.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-slate-200">
+          {steps.map((step) => (
+            <div data-reveal class="bg-[#F5F8FC] p-6 sm:p-7">
+              <span class="text-xs font-extrabold text-[#0F7359] tabular-nums">{step.num}</span>
+              <h3 class="mt-3 text-base font-extrabold text-[#003585] tracking-tight">{step.title}</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">{step.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Jangkauan Jabodetabek (Bento Tile Grid) -->
+  <section id="area" class="py-16 sm:py-20 bg-[#F5F8FC] border-t border-slate-200 scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10" data-reveal>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            03 · Jangkauan Area
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+            Melayani 10 wilayah Jabodetabek.
+          </h2>
+        </div>
+        <a href="/area" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] transition-colors shrink-0">
+          Lihat semua {areas.length} area ↗
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-px bg-slate-200 border border-slate-200 rounded-2xl overflow-hidden shadow-xs" data-stagger>
+        {mainAreas.map((area) => (
+          <a
+            data-reveal
+            href={`/area/${area.slug}`}
+            class="group bg-white hover:bg-brand-50 p-5 flex flex-col justify-between gap-4 transition-colors"
+          >
+            <div>
+              <span class="text-[10px] font-bold uppercase tracking-wider text-slate-600">
+                {area.group}
+              </span>
+              <h3 class="mt-1.5 text-sm sm:text-[15px] font-bold text-[#003585]">
+                {area.name}
+              </h3>
+            </div>
+            <div class="flex items-center justify-between text-xs text-slate-600 group-hover:text-[#003585]">
+              <span class="tabular-nums">{area.kecamatanList.length} kec.</span>
+              <span aria-hidden="true">→</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Pertanyaan Umum -->
+  <section id="faq" class="py-16 sm:py-20 bg-white border-t border-slate-200 scroll-mt-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6" data-reveal>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight text-center mb-10">
+        Pertanyaan Umum
+      </h2>
+      <FaqAccordion items={faqs} />
+    </div>
+  </section>
+
+  <!-- Pre-Footer CTA (XL Blue Card) -->
+  <section class="py-16 sm:py-20 bg-[#F5F8FC] border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
+      <div class="relative rounded-3xl bg-gradient-to-br from-[#003585] via-[#005CA1] to-[#006FAE] text-white shadow-[0_24px_60px_-24px_rgba(0,53,133,0.45)] overflow-hidden">
+        <img
+          src="/hero-bg.webp"
+          alt=""
+          aria-hidden="true"
+          width="1280"
+          height="720"
+          class="absolute inset-0 w-full h-full object-cover object-center mix-blend-screen opacity-35 pointer-events-none select-none"
+          loading="lazy"
+          decoding="async"
+        />
+
+        <div class="relative z-10 p-8 sm:p-11 lg:p-14 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="max-w-2xl">
+            <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#5EEAD4] mb-3">
+              04 · Mulai Pasang
+            </p>
+            <h2 class="text-3xl sm:text-[38px] font-extrabold text-white tracking-[-0.025em] leading-[1.12] text-balance">
+              Cek sinyal di alamat rumah atau usaha kamu sekarang.
+            </h2>
+            <p class="mt-4 text-sm sm:text-base text-blue-50/90 leading-relaxed max-w-xl">
+              Kirim kecamatan atau titik lokasi lewat WhatsApp. Pengecekan gratis dan rincian biaya selalu diinfokan sebelum daftar.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row lg:flex-col items-start sm:items-center lg:items-end gap-3.5 shrink-0">
+            <a
+              href={bottomWaUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 bg-white hover:bg-blue-50 text-[#003585] font-extrabold text-sm sm:text-[15px] px-7 py-3.5 rounded-xl shadow-lg shadow-black/15 transition-all hover:-translate-y-0.5 whitespace-nowrap"
+            >
+              <WhatsAppIcon class="w-4 h-4 text-wa-500 shrink-0" />
+              <span>Chat WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a
+              href="/paket"
+              class="inline-flex items-center gap-1.5 text-sm font-bold text-white/90 hover:text-white transition-colors"
+            >
+              <span>Bandingkan paket</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
