@@ -13,7 +13,7 @@ const currentYear = new Date().getFullYear();
 const footerAreaGroups = [
   { id: 'jakarta', label: 'DKI Jakarta', items: areas.filter((a) => a.group === 'Jakarta') },
   { id: 'bodetabek', label: 'Bodetabek', items: areas.filter((a) => a.group === 'Bodetabek') },
-  { id: 'kawasan', label: 'Kawasan Populer', items: areas.filter((a) => a.group === 'Kawasan') },
+  { id: 'kawasan', label: 'Kawasan Populer', items: areas.filter((a) => a.group === 'Kawasan').slice(0, 12) },
 ];
 ---
 
@@ -86,7 +86,7 @@ const footerAreaGroups = [
           ))}
         </div>
         <a href="/area" class="inline-block mt-3 text-xs font-bold text-[#003585] hover:text-[#005CA1]">
-          Lihat semua area →
+          Lihat semua {areas.length} area →
         </a>
       </div>
     </div>
