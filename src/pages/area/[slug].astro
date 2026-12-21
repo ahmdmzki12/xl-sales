@@ -4,6 +4,7 @@ import PackageCard from '../../components/PackageCard.astro';
 import FaqAccordion from '../../components/FaqAccordion.astro';
 import WhatsAppIcon from '../../components/WhatsAppIcon.astro';
 import { areas, type AreaInfo } from '../../data/areas';
+import { guides } from '../../data/guides';
 import { homePackages, monthlyPackage, formatPriceNumber } from '../../data/packages';
 import { faqs } from '../../data/faqs';
 import { buildDefaultWaMessage, buildWhatsAppUrl, siteConfig } from '../../data/site';
@@ -21,14 +22,29 @@ interface Props {
 
 const { area } = Astro.props;
 const areaWaUrl = buildWhatsAppUrl(buildDefaultWaMessage(`area-${area.slug}`, area.name));
-const otherAreas = areas.filter((a) => a.slug !== area.slug);
+
+// Pick up to 12 relevant nearby/main areas instead of dumping all 77
+const mainRegionAreas = areas.filter((a) => a.group !== 'Kawasan' && a.slug !== area.slug);
+const sameRegionHint = area.name.match(/\(([^)]+)\)/)?.[1]?.toLowerCase() ?? '';
+const sameGroupPeers = areas.filter(
+  (a) =>
+    a.slug !== area.slug &&
+    ((sameRegionHint && a.name.toLowerCase().includes(sameRegionHint)) ||
+      (area.group !== 'Kawasan' && a.group === area.group)),
+);
+const relatedAreas = Array.from(new Map([...sameGroupPeers, ...mainRegionAreas].map((a) => [a.slug, a])).values()).slice(0, 12);
+const relatedGuides = guides.slice(0, 3);
 
 const areaFaqs = [
   {
     question: `Apakah semua kecamatan di ${area.name} sudah bisa pasang XL SATU FWA?`,
-    answer: `Kualitas sinyal berbeda di setiap titik jalan atau lantai bangunan di ${area.name}. Kirim alamat lengkap atau share location lewat WhatsApp untuk pengecekan cepat sebelum daftar.`,
+    answer: `Kualitas sinyal berbeda di setiap titik jalan atau lantai bangunan di ${area.name} (termasuk sekitar ${area.kecamatanList.slice(0, 3).join(', ')}). Kirim alamat lengkap atau share location lewat WhatsApp untuk pengecekan cepat sebelum daftar.`,
   },
-  ...faqs.slice(0, 4),
+  {
+    question: `Apakah XL SATU FWA cocok untuk ${area.popularUseCase.toLowerCase()} di ${area.shortName}?`,
+    answer: `Ya. Karena menggunakan koneksi wireless 5G tanpa tarik kabel fiber dan tanpa bor tembok, XL SATU FWA praktis untuk ${area.popularUseCase.toLowerCase()} di area ${area.shortName}.`,
+  },
+  ...faqs.slice(0, 3),
 ];
 
 const structuredData = [
@@ -39,6 +55,7 @@ const structuredData = [
     provider: {
       '@type': 'LocalBusiness',
       name: siteConfig.brandName,
+      url: new URL('/', Astro.site ?? 'https://xljabodetabek.id').href,
       telephone: `+${siteConfig.whatsappNumber}`,
     },
     areaServed: { '@type': 'AdministrativeArea', name: area.name },
@@ -46,11 +63,20 @@ const structuredData = [
   },
   {
     '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: areaFaqs.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Beranda', item: new URL('/', Astro.site).href },
-      { '@type': 'ListItem', position: 2, name: 'Area Jabodetabek', item: new URL('/area', Astro.site).href },
-      { '@type': 'ListItem', position: 3, name: area.name, item: new URL(`/area/${area.slug}`, Astro.site).href },
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: new URL('/', Astro.site ?? 'https://xljabodetabek.id').href },
+      { '@type': 'ListItem', position: 2, name: 'Area Jabodetabek', item: new URL('/area', Astro.site ?? 'https://xljabodetabek.id').href },
+      { '@type': 'ListItem', position: 3, name: area.name, item: new URL(`/area/${area.slug}`, Astro.site ?? 'https://xljabodetabek.id').href },
     ],
   },
 ];
@@ -220,17 +246,45 @@ const structuredData = [
     </div>
   </section>
 
-  <!-- Area lainnya -->
+  <!-- Panduan terkait -->
   <section class="bg-[#F5F8FC] py-12 border-t border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
-      <h2 class="text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-4">
-        Wilayah Jabodetabek lainnya
-      </h2>
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <h2 class="text-base sm:text-lg font-extrabold text-[#003585]">Panduan sebelum pasang</h2>
+        <a href="/panduan" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1]">
+          Semua panduan →
+        </a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        {relatedGuides.map((guide) => (
+          <a
+            href={`/panduan/${guide.slug}`}
+            class="rounded-xl bg-white border border-slate-200 hover:border-[#005CA1]/50 p-4 transition-colors"
+          >
+            <span class="text-[11px] font-bold text-[#0F7359]">{guide.category}</span>
+            <h3 class="mt-1 text-sm font-extrabold text-[#003585] leading-snug">{guide.title}</h3>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Area terdekat / lainnya -->
+  <section class="bg-white py-12 border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+        <h2 class="text-[11px] font-bold uppercase tracking-wider text-slate-600">
+          Area Jabodetabek terdekat &amp; lainnya
+        </h2>
+        <a href="/area" class="text-xs font-bold text-[#003585] hover:text-[#005CA1]">
+          Lihat semua {areas.length} area →
+        </a>
+      </div>
       <div class="flex flex-wrap gap-2">
-        {otherAreas.map((other) => (
+        {relatedAreas.map((other) => (
           <a
             href={`/area/${other.slug}`}
-            class="px-3.5 py-2 rounded-lg bg-white border border-slate-200 hover:border-[#003585] text-xs sm:text-sm font-semibold text-slate-700 hover:text-[#003585] transition-colors"
+            class="px-3.5 py-2 rounded-lg bg-[#F5F8FC] border border-slate-200 hover:border-[#003585] text-xs sm:text-sm font-semibold text-slate-700 hover:text-[#003585] transition-colors"
           >
             {other.name}
           </a>

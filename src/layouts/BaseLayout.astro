@@ -12,6 +12,7 @@ interface Props {
   source?: string;
   areaName?: string;
   preloadHero?: boolean;
+  noindex?: boolean;
   structuredData?: Record<string, unknown> | Record<string, unknown>[];
 }
 
@@ -22,11 +23,12 @@ const {
   source = 'beranda',
   areaName,
   preloadHero = false,
+  noindex = false,
   structuredData,
 } = Astro.props;
 
-const canonicalUrl = new URL(canonicalPath, Astro.site ?? 'https://wifixl-jabodetabek.example.com').href;
-const ogImageUrl = new URL('/og-image.jpg', Astro.site ?? 'https://wifixl-jabodetabek.example.com').href;
+const canonicalUrl = new URL(canonicalPath, Astro.site ?? 'https://xljabodetabek.id').href;
+const ogImageUrl = new URL('/og-image.jpg', Astro.site ?? 'https://xljabodetabek.id').href;
 ---
 
 <!doctype html>
@@ -38,6 +40,7 @@ const ogImageUrl = new URL('/og-image.jpg', Astro.site ?? 'https://wifixl-jabode
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonicalUrl} />
     {siteConfig.gscVerification && (
       <meta name="google-site-verification" content={siteConfig.gscVerification} />

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import WhatsAppIcon from '../../components/WhatsAppIcon.astro';
+import { areas } from '../../data/areas';
 import { guides, type GuideArticle } from '../../data/guides';
 import { buildDefaultWaMessage, buildWhatsAppUrl, siteConfig } from '../../data/site';
 
@@ -17,7 +18,10 @@ interface Props {
 
 const { guide } = Astro.props;
 const otherGuides = guides.filter((g) => g.slug !== guide.slug).slice(0, 3);
+const mainAreas = areas.filter((a) => a.group !== 'Kawasan');
 const waUrl = buildWhatsAppUrl(buildDefaultWaMessage(`panduan-${guide.slug}`));
+const siteOrigin = Astro.site ?? new URL('https://xljabodetabek.id');
+const publishedDate = '2026-12-20';
 
 const structuredData = [
   {
@@ -25,19 +29,28 @@ const structuredData = [
     '@type': 'Article',
     headline: guide.title,
     description: guide.metaDescription,
+    url: new URL(`/panduan/${guide.slug}`, siteOrigin).href,
+    image: new URL('/og-image.jpg', siteOrigin).href,
+    datePublished: publishedDate,
+    dateModified: new Date().toISOString().slice(0, 10),
     inLanguage: 'id-ID',
+    author: {
+      '@type': 'Organization',
+      name: siteConfig.brandName,
+    },
     publisher: {
       '@type': 'Organization',
       name: siteConfig.brandName,
+      url: new URL('/', siteOrigin).href,
     },
   },
   {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Beranda', item: new URL('/', Astro.site).href },
-      { '@type': 'ListItem', position: 2, name: 'Panduan', item: new URL('/panduan', Astro.site).href },
-      { '@type': 'ListItem', position: 3, name: guide.title, item: new URL(`/panduan/${guide.slug}`, Astro.site).href },
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: new URL('/', siteOrigin).href },
+      { '@type': 'ListItem', position: 2, name: 'Panduan', item: new URL('/panduan', siteOrigin).href },
+      { '@type': 'ListItem', position: 3, name: guide.title, item: new URL(`/panduan/${guide.slug}`, siteOrigin).href },
     ],
   },
 ];
@@ -150,6 +163,27 @@ const structuredData = [
             <h3 class="mt-1.5 text-base font-extrabold text-[#003585] leading-snug">{item.title}</h3>
           </a>
         ))}
+      </div>
+
+      <div class="mt-10 pt-8 border-t border-slate-200">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <h2 class="text-[11px] font-bold uppercase tracking-wider text-slate-600">
+            Cek jangkauan di Jabodetabek
+          </h2>
+          <a href="/area" class="text-xs font-bold text-[#003585] hover:text-[#005CA1]">
+            Lihat semua {areas.length} area →
+          </a>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          {mainAreas.map((area) => (
+            <a
+              href={`/area/${area.slug}`}
+              class="px-3.5 py-2 rounded-lg bg-white border border-slate-200 hover:border-[#003585] text-xs font-semibold text-slate-700 hover:text-[#003585] transition-colors"
+            >
+              {area.name}
+            </a>
+          ))}
+        </div>
       </div>
     </div>
   </section>

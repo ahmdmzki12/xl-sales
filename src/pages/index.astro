@@ -42,12 +42,28 @@ const steps = [
 
 const mainAreas = areas.filter((a) => a.group !== 'Kawasan');
 
+const siteUrl = Astro.site?.href ?? 'https://xljabodetabek.id/';
 const structuredData = [
   {
     '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: siteConfig.brandName,
+    url: siteUrl,
+    inLanguage: 'id-ID',
+  },
+  {
+    '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
-    name: `${siteConfig.brandName}`,
+    name: siteConfig.brandName,
+    url: siteUrl,
+    image: new URL('/og-image.jpg', siteUrl).href,
     telephone: `+${siteConfig.whatsappNumber}`,
+    priceRange: 'Rp180.375 - Rp243.090/bulan',
+    address: {
+      '@type': 'PostalAddress',
+      addressRegion: 'Jabodetabek',
+      addressCountry: 'ID',
+    },
     areaServed: areas.map((a) => ({ '@type': 'AdministrativeArea', name: a.name })),
     description: siteConfig.meta.defaultDescription,
     openingHours: 'Mo-Su 08:00-21:00',
