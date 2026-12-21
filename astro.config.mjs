@@ -13,8 +13,8 @@ export default defineConfig({
     }),
   ],
   build: {
-    // Emit a single minified cacheable stylesheet so HTML pages stay lean
-    inlineStylesheets: 'auto',
+    // Inline compiled Tailwind CSS to eliminate render-blocking stylesheet request on mobile
+    inlineStylesheets: 'always',
   },
   vite: {
     plugins: [tailwindcss()],

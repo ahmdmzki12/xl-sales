@@ -125,10 +125,14 @@ const navLinks = [
 
   const header = document.getElementById('site-header');
   if (header) {
+    let scrolled = false;
     const syncScroll = () => {
-      header.classList.toggle('is-scrolled', window.scrollY > 24);
+      const next = window.scrollY > 24;
+      if (next !== scrolled) {
+        scrolled = next;
+        header.classList.toggle('is-scrolled', next);
+      }
     };
-    syncScroll();
     window.addEventListener('scroll', syncScroll, { passive: true });
   }
 </script>
