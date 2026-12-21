@@ -1206,4 +1206,117 @@ export const areas: AreaInfo[] = [
     metaDescription:
       'Pasang WiFi XL SATU FWA terdekat di Rawalumbu, Pengasinan, Sepanjang Jaya & Mustikajaya Bekasi. Gratis pasang via WA.',
   },
+  // 8 Kawasan Kota Mandiri & Koridor Ramai Pilihan
+  {
+    slug: 'summarecon-bekasi',
+    name: 'Summarecon Bekasi',
+    shortName: 'Summarecon Bekasi',
+    group: 'Kawasan',
+    summary: 'Pasang WiFi 5G tanpa tarik kabel untuk apartemen, cluster, dan ruko bisnis di kawasan Summarecon Bekasi.',
+    localNote:
+      'Ideal bagi penghuni apartemen dan ruko baru di Summarecon Bekasi yang menginginkan instalasi bersih tanpa bor tembok dan aktivasi cepat.',
+    kecamatanList: ['Marga Mulya', 'Harapan Mulya', 'Bekasi Utara', 'Medan Satria', 'Kaliabang Tengah'],
+    popularUseCase: 'Apartemen, cluster modern & ruko',
+    metaTitle: 'Pasang WiFi Terdekat Summarecon Bekasi | XL SATU FWA 5G',
+    metaDescription:
+      'Cari pasang WiFi tanpa kabel di apartemen atau cluster Summarecon Bekasi? Cek sinyal XL SATU FWA 50–100 Mbps gratis lewat WhatsApp.',
+  },
+  {
+    slug: 'grand-wisata-bekasi',
+    name: 'Grand Wisata Bekasi',
+    shortName: 'Grand Wisata',
+    group: 'Kawasan',
+    summary: 'Solusi WiFi rumah unlimited tanpa tarik kabel fiber untuk cluster dan ruko di Grand Wisata Bekasi.',
+    localNote:
+      'Banyak dipakai penghuni cluster baru di sekitar Lambangsari dan Mustikajaya saat port fiber penuh atau butuh internet langsung aktif hari ini.',
+    kecamatanList: ['Lambangsari', 'Lambangjaya', 'Tambun Selatan', 'Mustikajaya', 'Setu Bekasi'],
+    popularUseCase: 'Cluster baru, WFH & keluarga',
+    metaTitle: 'Pasang WiFi Terdekat Grand Wisata Bekasi | XL SATU FWA',
+    metaDescription:
+      'Pasang WiFi XL SATU FWA terdekat di Grand Wisata Bekasi, Lambangsari & sekitarnya. Harga sudah termasuk PPN & gratis pasang.',
+  },
+  {
+    slug: 'sentul-city',
+    name: 'Sentul City (Bogor)',
+    shortName: 'Sentul City',
+    group: 'Kawasan',
+    summary: 'Internet wireless 5G praktis untuk rumah tinggal, vila, apartemen, dan kafe di kawasan Sentul City.',
+    localNote:
+      'Sangat membantu di area Babakan Madang, Cipambuan, dan Citaringgul yang memiliki kontur perumahan berbukit dan tidak semua blok tercover fiber.',
+    kecamatanList: ['Babakan Madang', 'Cipambuan', 'Citaringgul', 'Sumur Batu', 'Karang Tengah'],
+    popularUseCase: 'Cluster modern, vila & WFH',
+    metaTitle: 'Pasang WiFi Terdekat Sentul City Bogor | XL SATU FWA 5G',
+    metaDescription:
+      'Solusi WiFi cepat tanpa tarik kabel di Sentul City, Babakan Madang & Cipambuan Bogor. Cek sinyal XL SATU FWA gratis via WA.',
+  },
+  {
+    slug: 'pik-2',
+    name: 'PIK 2 (Pantai Indah Kapuk 2)',
+    shortName: 'PIK 2',
+    group: 'Kawasan',
+    summary: 'Layanan pasang WiFi 5G tanpa bor tembok untuk cluster, apartemen, dan ruko baru di kawasan PIK 2.',
+    localNote:
+      'Pilihan cepat untuk pemilik ruko usaha dan penghuni cluster baru di Kosambi & Teluknaga yang butuh koneksi stabil tanpa menunggu jadwal tarik kabel.',
+    kecamatanList: ['Kosambi', 'Dadap', 'Salembaran Jaya', 'Teluknaga', 'Kamal Muara'],
+    popularUseCase: 'Ruko baru, cluster modern & apartemen',
+    metaTitle: 'Pasang WiFi Terdekat PIK 2 & Kosambi | XL SATU FWA 5G',
+    metaDescription:
+      'Pasang WiFi tanpa kabel di PIK 2, Kosambi, Dadap & Teluknaga. Cek sinyal XL SATU FWA 50 & 100 Mbps gratis lewat WhatsApp.',
+  },
+  {
+    slug: 'parung-bogor',
+    name: 'Parung & Kemang (Bogor)',
+    shortName: 'Parung',
+    group: 'Kawasan',
+    summary: 'Pasang WiFi rumah unlimited tanpa tarik kabel fiber untuk perumahan padat di Parung & Kemang Bogor.',
+    localNote:
+      'Koridor ramai penghubung Depok, Tangsel, dan Bogor — cocok untuk perumahan keluarga dan usaha rumahan di sekitar Waru, Cogreg, dan Kemang.',
+    kecamatanList: ['Parung', 'Waru', 'Cogreg', 'Kemang', 'Atang Senjaya', 'Ciseeng'],
+    popularUseCase: 'Perumahan keluarga & usaha rumahan',
+    metaTitle: 'Pasang WiFi Terdekat Parung & Kemang Bogor | XL SATU FWA',
+    metaDescription:
+      'Cari pasang WiFi terdekat di Parung, Waru, Cogreg, Kemang & Ciseeng Bogor? Cek jaringan XL SATU FWA gratis lewat WhatsApp.',
+  },
+  {
+    slug: 'babelan-bekasi',
+    name: 'Babelan & Tarumajaya (Bekasi)',
+    shortName: 'Babelan',
+    group: 'Kawasan',
+    summary: 'Solusi WiFi cepat tanpa kabel fiber untuk perumahan berkembang di Babelan, Kebalen & Tarumajaya.',
+    localNote:
+      'Alternatif praktis untuk ribuan rumah cluster di sebelah utara Bekasi saat slot jaringan fiber penuh atau belum masuk blok.',
+    kecamatanList: ['Babelan Kota', 'Kebalen', 'Bahagia', 'Tarumajaya', 'Pantai Makmur', 'Segaramakmur'],
+    popularUseCase: 'Perumahan baru & keluarga',
+    metaTitle: 'Pasang WiFi Terdekat Babelan, Kebalen & Tarumajaya Bekasi',
+    metaDescription:
+      'Pasang WiFi XL SATU FWA terdekat di Babelan, Kebalen, Bahagia & Tarumajaya Bekasi. Include PPN & gratis biaya pemasangan.',
+  },
+  {
+    slug: 'ciawi-bogor',
+    name: 'Ciawi & Gadog (Bogor)',
+    shortName: 'Ciawi',
+    group: 'Kawasan',
+    summary: 'Internet rumah wireless 5G praktis untuk hunian, kos, dan ruko di kawasan Ciawi & Gadog Bogor.',
+    localNote:
+      'Cocok untuk rumah tinggal, kontrakan, dan penginapan kecil di sekitar Bendungan, Harjasari, dan Banjar Waru tanpa ribet tarik kabel.',
+    kecamatanList: ['Ciawi', 'Bendungan', 'Banjar Waru', 'Harjasari', 'Gadog', 'Megamendung'],
+    popularUseCase: 'Rumah tinggal, usaha & penginapan',
+    metaTitle: 'Pasang WiFi Terdekat Ciawi & Gadog Bogor | XL SATU FWA',
+    metaDescription:
+      'Cek jaringan XL SATU FWA terdekat di Ciawi, Bendungan, Harjasari & Gadog Bogor. WiFi unlimited tanpa tarik kabel fiber.',
+  },
+  {
+    slug: 'jonggol-bogor',
+    name: 'Jonggol & Cariu (Kab. Bogor)',
+    shortName: 'Jonggol',
+    group: 'Kawasan',
+    summary: 'Solusi WiFi rumah unlimited tanpa tarik kabel fiber untuk perumahan baru di Jonggol & sekitarnya.',
+    localNote:
+      'Banyak blok perumahan baru di Jonggol dan Sukamakmur belum tercover jaringan kabel — XL SATU FWA hadir sebagai solusi plug & play.',
+    kecamatanList: ['Jonggol', 'Sukasirna', 'Singajaya', 'Sirnagalih', 'Sukamakmur', 'Cariu'],
+    popularUseCase: 'Perumahan baru & area non-fiber',
+    metaTitle: 'Pasang WiFi Terdekat Jonggol & Cariu Bogor | XL SATU FWA',
+    metaDescription:
+      'Pasang WiFi XL SATU FWA terdekat di Jonggol, Singajaya, Sukamakmur & Cariu Bogor. Solusi internet rumah tanpa tarik kabel.',
+  },
 ];
