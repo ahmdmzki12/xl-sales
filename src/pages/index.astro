@@ -11,6 +11,7 @@ import { faqs } from '../data/faqs';
 import { buildDefaultWaMessage, buildWhatsAppUrl, siteConfig } from '../data/site';
 
 const heroWaUrl = buildWhatsAppUrl(buildDefaultWaMessage('hero-cta'));
+const sopWaUrl = buildWhatsAppUrl(buildDefaultWaMessage('sop-pemasangan'));
 const bottomWaUrl = buildWhatsAppUrl(buildDefaultWaMessage('cta-bawah'));
 const startPriceShort = `Rp ${Math.floor(monthlyPackage.priceTotal / 1000)}rb`;
 
@@ -37,6 +38,34 @@ const steps = [
     num: '03',
     title: 'Pembayaran & Aktivasi',
     desc: 'Setelah pembayaran awal terverifikasi, perangkat dipasang dan langsung aktif tanpa tarik kabel fiber.',
+  },
+];
+
+const sopSteps = [
+  {
+    num: '01',
+    title: 'Konfirmasi Kedatangan',
+    desc: 'Teknisi menghubungi kamu sebelum pemasangan.',
+  },
+  {
+    num: '02',
+    title: 'Cek Lokasi',
+    desc: 'Teknisi memeriksa titik pemasangan di rumah.',
+  },
+  {
+    num: '03',
+    title: 'Pasang Perangkat',
+    desc: 'Router di dalam rumah dan penerima sinyal di luar, di posisi terbaik.',
+  },
+  {
+    num: '04',
+    title: 'Tes Kecepatan',
+    desc: 'Hasil dicek agar sesuai standar.',
+  },
+  {
+    num: '05',
+    title: 'Siap Dipakai',
+    desc: 'Internet aktif untuk aktivitas harian.',
   },
 ];
 
@@ -321,6 +350,56 @@ const structuredData = [
             </div>
           ))}
         </div>
+      </div>
+
+      <!-- SOP Pemasangan -->
+      <div id="sop" class="mt-14 pt-12 border-t border-slate-200 scroll-mt-20">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8" data-reveal>
+          <div class="max-w-2xl">
+            <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+              SOP Pemasangan
+            </p>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight text-balance">
+              Begini Proses Pemasangan di Rumah Kamu
+            </h3>
+            <p class="mt-2 text-sm sm:text-base text-slate-600">
+              Dipasang teknisi, dicek sampai koneksi siap dipakai.
+            </p>
+          </div>
+          <a
+            href={sopWaUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#003585] hover:bg-[#004799] text-white text-sm font-bold px-5 py-3 rounded-xl shadow-sm transition-colors shrink-0 whitespace-nowrap"
+          >
+            <WhatsAppIcon class="w-4 h-4 shrink-0" />
+            <span>Jadwalkan Pemasangan</span>
+          </a>
+        </div>
+
+        <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-px bg-slate-200 border border-slate-200 rounded-2xl overflow-hidden shadow-xs" data-stagger>
+          {sopSteps.map((step, idx) => (
+            <li
+              data-reveal
+              class:list={[
+                'bg-white p-5 sm:p-6 flex flex-col justify-between gap-4',
+                idx === sopSteps.length - 1 ? 'sm:col-span-2 lg:col-span-1' : '',
+              ]}
+            >
+              <div>
+                <div class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-brand-50 border border-brand-100 text-xs font-extrabold text-[#003585] tabular-nums">
+                  {step.num}
+                </div>
+                <h4 class="mt-4 text-[15px] font-extrabold text-[#003585] tracking-tight leading-snug">
+                  {step.title}
+                </h4>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                  {step.desc}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
       </div>
     </div>
   </section>
