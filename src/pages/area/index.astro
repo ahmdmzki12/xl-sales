@@ -231,6 +231,11 @@ const regionGroups = [
       opacity 0.24s ease;
   }
 
+  .region-dropdown[data-open='false'] .region-panel,
+  .area-row[data-sub-open='false'] .sub-panel {
+    content-visibility: hidden;
+  }
+
   .region-dropdown[data-open='true'] .region-panel {
     grid-template-rows: 1fr;
     opacity: 1;

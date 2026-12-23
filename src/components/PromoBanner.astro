@@ -124,52 +124,19 @@ const features = [
       </p>
     </div>
 
-    <!-- XL SATU router illustration -->
-    <svg
-      class="promo-router pointer-events-none absolute bottom-0 right-0 h-auto select-none"
-      viewBox="0 0 240 150"
-      fill="none"
+    <!-- XL SATU router (foto asli perangkat) -->
+    <img
+      src="/promo-router.webp"
+      srcset="/promo-router-sm.webp 240w, /promo-router.webp 360w"
+      sizes="110px"
+      alt=""
       aria-hidden="true"
-    >
-      <ellipse cx="120" cy="139" rx="102" ry="8" fill="#0B366B" fill-opacity="0.14" />
-      <g fill="#F8FBFF" stroke="#D2E0EE" stroke-width="1.5">
-        <rect x="56" y="10" width="12" height="94" rx="6" />
-        <rect x="86" y="4" width="12" height="100" rx="6" />
-        <rect x="142" y="4" width="12" height="100" rx="6" />
-        <rect x="172" y="10" width="12" height="94" rx="6" />
-      </g>
-      <g fill="#FFFFFF" opacity="0.9">
-        <rect x="59" y="15" width="3" height="76" rx="1.5" />
-        <rect x="89" y="9" width="3" height="82" rx="1.5" />
-        <rect x="145" y="9" width="3" height="82" rx="1.5" />
-        <rect x="175" y="15" width="3" height="76" rx="1.5" />
-      </g>
-      <path
-        d="M28 93C72 82 168 82 212 93L226 120C170 131 70 131 14 120L28 93Z"
-        fill="#FBFDFF"
-        stroke="#C8D9EA"
-        stroke-width="1.5"
-      />
-      <path
-        d="M14 120C70 131 170 131 226 120L222 131C168 144 72 144 18 131L14 120Z"
-        fill="#DCE8F4"
-        stroke="#BFD2E5"
-        stroke-width="1.5"
-      />
-      <path d="M38 94C80 86 160 86 202 94" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
-      <circle cx="43" cy="111" r="2.4" fill="#1DA482" />
-      <circle cx="197" cy="111" r="2.4" fill="#1DA482" />
-      <text
-        x="120"
-        y="112"
-        text-anchor="middle"
-        font-size="11"
-        font-weight="800"
-        fill="#0F4D8A"
-        font-family="'Plus Jakarta Sans', Arial, sans-serif"
-        letter-spacing="0.3"
-      >XL SATU</text>
-    </svg>
+      width="360"
+      height="376"
+      loading="lazy"
+      decoding="async"
+      class="promo-router pointer-events-none absolute bottom-1.5 right-2 h-auto select-none"
+    />
   </div>
 
   <!-- Feature strip -->
@@ -302,7 +269,7 @@ const features = [
   }
 
   .promo-router {
-    width: clamp(80px, 30cqw, 116px);
+    width: clamp(74px, 26cqw, 104px);
     filter: drop-shadow(0 8px 10px rgba(0, 53, 133, 0.24));
   }
 
