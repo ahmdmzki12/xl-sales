@@ -3,7 +3,7 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: 'https://xljabodetabek.id',
+  site: 'https://wifixl.id',
   integrations: [
     sitemap({
       serialize(item) {
