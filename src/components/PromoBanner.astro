@@ -1,0 +1,314 @@
+---
+import type { WifiPackage } from '../data/packages';
+import { formatPriceNumber, formatRupiah } from '../data/packages';
+import { buildDefaultWaMessage, buildWhatsAppUrl } from '../data/site';
+import PromoFeatureIcon from './PromoFeatureIcon.astro';
+import WhatsAppIcon from './WhatsAppIcon.astro';
+
+interface Props {
+  pkg: WifiPackage;
+  variant?: 'special' | 'new';
+  source?: string;
+}
+
+const { pkg, variant = 'special', source = 'banner-promo' } = Astro.props;
+
+const priceNum = formatPriceNumber(pkg.priceTotal);
+const isMonthly = pkg.billingType === 'Bulanan';
+const isPromo4 = pkg.periodLabel.includes('4');
+const periodLabel = isMonthly ? 'Per bulan' : 'Untuk 4 bulan';
+const perMonthPrice = pkg.pricePerMonthNote.match(/Rp\s?[\d.]+/)?.[0] ?? null;
+
+const waUrl = buildWhatsAppUrl(
+  buildDefaultWaMessage(source, undefined, `${pkg.name} (${formatRupiah(pkg.priceTotal)} ${pkg.periodLabel})`),
+);
+
+const headingId = `promo-${pkg.id}`;
+const isNew = variant === 'new';
+const eyebrow = isNew ? 'TELAH HADIR' : 'NIKMATI PAKET SPESIAL';
+const mainTitle = isNew ? 'Internet Rumah' : 'INTERNET RUMAH';
+const subRibbon = isNew ? 'Tanpa Ribet Tarik Kabel!' : 'DARI XL SATU';
+
+const features = [
+  { icon: 'cable' as const, title: 'Tanpa Kabel', desc: 'Praktis & Fleksibel' },
+  { icon: 'signal' as const, title: '5G Ready', desc: 'Akses Kecepatan Ultra' },
+  { icon: 'stable' as const, title: 'Stabil', desc: 'Tanpa Putus' },
+  { icon: 'install' as const, title: 'Mudah', desc: 'Instalasi Cepat' },
+];
+---
+
+<article
+  aria-labelledby={headingId}
+  class="promo-banner relative isolate flex h-full flex-col overflow-hidden rounded-[26px] border border-[#c6e3fb] p-4 shadow-[0_18px_42px_-24px_rgba(0,53,133,0.55),0_2px_0_0_rgba(255,255,255,0.85)_inset]"
+>
+  <h2 id={headingId} class="sr-only">
+    {pkg.name} — {formatRupiah(pkg.priceTotal)} {pkg.periodLabel}
+  </h2>
+
+  <!-- Decorative background -->
+  <div class="promo-dots pointer-events-none absolute inset-0 -z-10" aria-hidden="true"></div>
+  <div
+    class="pointer-events-none absolute -right-14 top-20 -z-10 h-44 w-44 rounded-full border-[16px] border-white/40"
+    aria-hidden="true"
+  ></div>
+  <div
+    class="pointer-events-none absolute -left-16 bottom-24 -z-10 h-36 w-36 rounded-full bg-[#9ed4ff]/40 blur-2xl"
+    aria-hidden="true"
+  ></div>
+
+  <!-- Family cutout -->
+  <img
+    src="/hero-people.webp"
+    alt=""
+    aria-hidden="true"
+    width="760"
+    height="589"
+    loading="lazy"
+    decoding="async"
+    class="promo-people pointer-events-none absolute z-10 h-auto max-w-none select-none"
+  />
+
+  <!-- Headlines -->
+  <div class="relative z-30 flex flex-col items-start gap-[5px]">
+    <span class="promo-ribbon promo-ribbon--eyebrow">{eyebrow}</span>
+    <span class:list={['promo-ribbon', isNew ? 'promo-ribbon--main-new' : 'promo-ribbon--main']}>
+      {mainTitle}
+    </span>
+    <span class="promo-ribbon promo-ribbon--sub">{subRibbon}</span>
+  </div>
+
+  <!-- Tagline -->
+  <p class="promo-tagline relative z-20 mt-3 text-[12.5px] font-extrabold italic leading-tight tracking-[-0.01em] text-[#003585] lg:text-[11.5px] xl:text-[13px]">
+    {isNew ? (
+      <>
+        Internet <span class="text-[#0F7359]">5G Ready</span> Tanpa Kabel!
+      </>
+    ) : (
+      <>
+        Internet <span class="text-[#0F7359]">ngebut</span> tanpa batas!
+      </>
+    )}
+  </p>
+
+  <!-- Speed -->
+  <div class="relative z-20 mt-2.5 flex items-center gap-2 text-[#003585]">
+    <span class="w-10 shrink-0 text-[8.5px] font-bold leading-[1.15] text-[#0F4D8A]">
+      Kecepatan<br />Hingga
+    </span>
+    <span class="text-[36px] font-extrabold leading-[0.9] tracking-[-0.04em] tabular-nums">
+      {pkg.speedLabel.replace(' Mbps', '')}
+    </span>
+    <span class="self-end pb-0.5 text-[11px] font-extrabold tracking-tight">Mbps</span>
+  </div>
+
+  <!-- Price card -->
+  <div class="relative z-20 mt-3.5 rounded-[18px] border-2 border-[#8acbff] bg-white/95 px-3 py-2.5 shadow-[0_12px_24px_-14px_rgba(0,53,133,0.5)]">
+    <div class="promo-price-copy">
+      <div class="flex items-start leading-none text-[#003585]">
+        <span class="promo-price-currency">Rp</span>
+        <span class="promo-price-number tabular-nums">{priceNum}</span>
+      </div>
+      <div class="mt-1.5 flex flex-wrap items-center gap-x-1.5 gap-y-1">
+        <span class="text-[10.5px] font-extrabold uppercase leading-none tracking-[0.035em] text-[#0F7359]">
+          {periodLabel}
+        </span>
+        {isPromo4 && (
+          <span class="rounded-full bg-[#dff7f0] px-1.5 py-0.5 text-[7.5px] font-extrabold uppercase leading-none tracking-wide text-[#0F7359]">
+            Hemat 1 bulan
+          </span>
+        )}
+      </div>
+      <p class="mt-1 text-[8px] font-semibold leading-[1.3] text-slate-500">
+        {isPromo4 && perMonthPrice && <span>Setara {perMonthPrice}/bln · </span>}
+        <span>Sudah PPN · Gratis pasang</span>
+      </p>
+    </div>
+
+    <!-- XL SATU router illustration -->
+    <svg
+      class="promo-router pointer-events-none absolute bottom-0 right-0 h-auto select-none"
+      viewBox="0 0 240 150"
+      fill="none"
+      aria-hidden="true"
+    >
+      <ellipse cx="120" cy="139" rx="102" ry="8" fill="#0B366B" fill-opacity="0.14" />
+      <g fill="#F8FBFF" stroke="#D2E0EE" stroke-width="1.5">
+        <rect x="56" y="10" width="12" height="94" rx="6" />
+        <rect x="86" y="4" width="12" height="100" rx="6" />
+        <rect x="142" y="4" width="12" height="100" rx="6" />
+        <rect x="172" y="10" width="12" height="94" rx="6" />
+      </g>
+      <g fill="#FFFFFF" opacity="0.9">
+        <rect x="59" y="15" width="3" height="76" rx="1.5" />
+        <rect x="89" y="9" width="3" height="82" rx="1.5" />
+        <rect x="145" y="9" width="3" height="82" rx="1.5" />
+        <rect x="175" y="15" width="3" height="76" rx="1.5" />
+      </g>
+      <path
+        d="M28 93C72 82 168 82 212 93L226 120C170 131 70 131 14 120L28 93Z"
+        fill="#FBFDFF"
+        stroke="#C8D9EA"
+        stroke-width="1.5"
+      />
+      <path
+        d="M14 120C70 131 170 131 226 120L222 131C168 144 72 144 18 131L14 120Z"
+        fill="#DCE8F4"
+        stroke="#BFD2E5"
+        stroke-width="1.5"
+      />
+      <path d="M38 94C80 86 160 86 202 94" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+      <circle cx="43" cy="111" r="2.4" fill="#1DA482" />
+      <circle cx="197" cy="111" r="2.4" fill="#1DA482" />
+      <text
+        x="120"
+        y="112"
+        text-anchor="middle"
+        font-size="11"
+        font-weight="800"
+        fill="#0F4D8A"
+        font-family="'Plus Jakarta Sans', Arial, sans-serif"
+        letter-spacing="0.3"
+      >XL SATU</text>
+    </svg>
+  </div>
+
+  <!-- Feature strip -->
+  <ul class="relative z-20 mt-3 grid grid-cols-2 gap-px overflow-hidden rounded-[14px] border border-[#bfe0f8] bg-[#bfe0f8] shadow-[0_8px_16px_-12px_rgba(0,53,133,0.45)] xl:grid-cols-4">
+    {features.map((feature) => (
+      <li class="flex items-center gap-1.5 bg-white/95 px-2 py-2 xl:gap-1 xl:px-1 xl:py-2.5">
+        <PromoFeatureIcon name={feature.icon} class="h-[17px] w-[17px] shrink-0 text-[#0B4C8F] xl:h-[15px] xl:w-[15px]" />
+        <span class="min-w-0">
+          <span class="block text-[8.5px] font-extrabold uppercase leading-tight tracking-[-0.01em] text-[#003585] xl:text-[7.5px]">
+            {feature.title}
+          </span>
+          <span class="mt-0.5 block text-[7.5px] leading-[1.15] text-slate-600 xl:text-[6.5px]">
+            {feature.desc}
+          </span>
+        </span>
+      </li>
+    ))}
+  </ul>
+
+  <!-- CTA -->
+  <div class="relative z-20 mt-auto pt-3">
+    <a
+      href={waUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`Tanya paket ${pkg.speedLabel} ${pkg.billingType} via WhatsApp`}
+      class="promo-cta inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-gradient-to-r from-[#0059A6] via-[#0079C8] to-[#1DA482] px-2.5 py-2.5 text-[10.5px] font-extrabold italic leading-none text-white shadow-[0_10px_20px_-10px_rgba(0,53,133,0.8)] transition-[filter,transform] duration-200 hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003585] sm:px-3 sm:text-[11px]"
+    >
+      <span class="inline-flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-white text-[#005CA1]">
+        <WhatsAppIcon class="h-3 w-3" />
+      </span>
+      <span>Siap Upgrade Internet Rumah Anda?</span>
+      <svg class="h-3 w-3 shrink-0" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+        <path d="m4.2 2.5 3.5 3.5-3.5 3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </a>
+  </div>
+</article>
+
+<style>
+  .promo-banner {
+    container-type: inline-size;
+    background:
+      radial-gradient(86% 52% at 90% 28%, rgba(44, 199, 162, 0.34) 0%, rgba(44, 199, 162, 0) 62%),
+      radial-gradient(78% 58% at 6% 58%, rgba(0, 92, 161, 0.16) 0%, rgba(0, 92, 161, 0) 66%),
+      linear-gradient(135deg, #fbfdff 0%, #eef7ff 46%, #dcf1ff 100%);
+  }
+
+  .promo-dots {
+    background-image: radial-gradient(rgba(0, 92, 161, 0.16) 1px, transparent 1px);
+    background-size: 13px 13px;
+    -webkit-mask-image: linear-gradient(130deg, rgba(0, 0, 0, 0.8) 0%, transparent 56%);
+    mask-image: linear-gradient(130deg, rgba(0, 0, 0, 0.8) 0%, transparent 56%);
+  }
+
+  .promo-people {
+    top: 84px;
+    right: -10%;
+    width: 70%;
+    filter: drop-shadow(0 14px 18px rgba(0, 36, 92, 0.22));
+  }
+
+  .promo-ribbon {
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    border-radius: 6px;
+    color: #fff;
+    font-weight: 800;
+    line-height: 1;
+    white-space: nowrap;
+    transform: skewX(-7deg);
+    transform-origin: left center;
+    box-shadow:
+      3px 4px 0 rgba(0, 53, 133, 0.16),
+      0 6px 12px -6px rgba(0, 53, 133, 0.38);
+  }
+
+  .promo-ribbon--eyebrow {
+    padding: 5px 10px 5px 11px;
+    background: linear-gradient(90deg, #082b72 0%, #0b4ca3 100%);
+    font-size: 9.5px;
+    letter-spacing: 0.015em;
+  }
+
+  .promo-ribbon--main {
+    padding: 6px 15px 6px 13px;
+    background: linear-gradient(95deg, #0b7f77 0%, #12a88e 55%, #2cc7a2 100%);
+    font-size: clamp(1.15rem, 6.9cqw, 1.72rem);
+    letter-spacing: -0.035em;
+  }
+
+  .promo-ribbon--main-new {
+    padding: 6px 14px 6px 13px;
+    background: linear-gradient(95deg, #0b7f77 0%, #12a88e 55%, #2cc7a2 100%);
+    font-size: clamp(1.05rem, 6.3cqw, 1.58rem);
+    letter-spacing: -0.035em;
+  }
+
+  .promo-ribbon--sub {
+    padding: 4px 11px 4px 12px;
+    background: linear-gradient(90deg, #00539d 0%, #007ac6 100%);
+    font-size: 11.5px;
+    letter-spacing: 0.01em;
+  }
+
+  .promo-tagline {
+    text-shadow:
+      0 1px 2px rgba(255, 255, 255, 0.95),
+      0 0 7px rgba(241, 249, 255, 0.9);
+  }
+
+  .promo-price-copy {
+    padding-right: clamp(80px, 30cqw, 116px);
+  }
+
+  .promo-price-currency {
+    margin-top: 2px;
+    margin-right: 2px;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1;
+  }
+
+  .promo-price-number {
+    font-size: clamp(1.55rem, 9.7cqw, 2.38rem);
+    font-weight: 800;
+    line-height: 0.92;
+    letter-spacing: -0.045em;
+  }
+
+  .promo-router {
+    width: clamp(80px, 30cqw, 116px);
+    filter: drop-shadow(0 8px 10px rgba(0, 53, 133, 0.24));
+  }
+
+  @media (max-width: 420px) {
+    .promo-banner {
+      padding: 14px;
+    }
+  }
+</style>
