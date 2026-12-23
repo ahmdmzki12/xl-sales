@@ -27,7 +27,8 @@ const {
   structuredData,
 } = Astro.props;
 
-const canonicalUrl = new URL(canonicalPath, Astro.site ?? 'https://wifixl.id').href;
+const normalizedCanonicalPath = canonicalPath === '/' ? '/' : `${canonicalPath.replace(/\/+$/, '')}/`;
+const canonicalUrl = new URL(normalizedCanonicalPath, Astro.site ?? 'https://wifixl.id').href;
 const ogImageUrl = new URL('/og-image.jpg', Astro.site ?? 'https://wifixl.id').href;
 ---
 

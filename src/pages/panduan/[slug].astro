@@ -29,7 +29,7 @@ const structuredData = [
     '@type': 'Article',
     headline: guide.title,
     description: guide.metaDescription,
-    url: new URL(`/panduan/${guide.slug}`, siteOrigin).href,
+    url: new URL(`/panduan/${guide.slug}/`, siteOrigin).href,
     image: new URL('/og-image.jpg', siteOrigin).href,
     datePublished: publishedDate,
     dateModified: new Date().toISOString().slice(0, 10),
@@ -49,8 +49,8 @@ const structuredData = [
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Beranda', item: new URL('/', siteOrigin).href },
-      { '@type': 'ListItem', position: 2, name: 'Panduan', item: new URL('/panduan', siteOrigin).href },
-      { '@type': 'ListItem', position: 3, name: guide.title, item: new URL(`/panduan/${guide.slug}`, siteOrigin).href },
+      { '@type': 'ListItem', position: 2, name: 'Panduan', item: new URL('/panduan/', siteOrigin).href },
+      { '@type': 'ListItem', position: 3, name: guide.title, item: new URL(`/panduan/${guide.slug}/`, siteOrigin).href },
     ],
   },
 ];
