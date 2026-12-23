@@ -45,6 +45,35 @@ details > summary::-webkit-details-marker {
   display: none;
 }
 
+:root {
+  --announce-h: 2.25rem;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --announce-h: 2.5rem;
+  }
+}
+
+html.announcement-dismissed {
+  --announce-h: 0px;
+}
+
+html.announcement-dismissed #announcement-bar {
+  display: none;
+}
+
+#site-header {
+  top: calc(var(--announce-h) + 0.75rem);
+  transition: top 0.2s ease;
+}
+
+@media (min-width: 640px) {
+  #site-header {
+    top: calc(var(--announce-h) + 1rem);
+  }
+}
+
 #site-header.is-scrolled .header-pill {
   background-color: rgba(255, 255, 255, 0.98);
   box-shadow: 0 16px 40px -14px rgba(0, 53, 133, 0.28);

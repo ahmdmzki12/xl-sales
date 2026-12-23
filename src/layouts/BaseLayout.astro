@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import AnnouncementBar from '../components/AnnouncementBar.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import FloatingWa from '../components/FloatingWa.astro';
@@ -36,6 +37,13 @@ const ogImageUrl = new URL('/og-image.jpg', Astro.site ?? 'https://wifixl.id').h
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
+    <script is:inline>
+      try {
+        if (localStorage.getItem('wifixl_announcement_dismissed_v1')) {
+          document.documentElement.classList.add('announcement-dismissed');
+        }
+      } catch {}
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -132,6 +140,7 @@ const ogImageUrl = new URL('/og-image.jpg', Astro.site ?? 'https://wifixl.id').h
     </script>
   </head>
   <body class="min-h-screen flex flex-col bg-[#F5F8FC] text-slate-900">
+    <AnnouncementBar />
     <Header source={source} areaName={areaName} />
     <main class="flex-1">
       <slot />

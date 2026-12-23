@@ -1,0 +1,90 @@
+---
+import { packages } from '../data/packages';
+
+const promoPackages = packages.filter((pkg) => pkg.billingType === 'Bayar 3, Dapat 4');
+
+const pricePerMonth = (note: string) => note.match(/Rp\s?[\d.]+/)?.[0] ?? '';
+const promoPrices = promoPackages.map((pkg) => ({
+  speed: pkg.speedLabel.replace(' Mbps', '') + ' Mbps',
+  price: pricePerMonth(pkg.pricePerMonthNote),
+}));
+---
+
+<div
+  id="announcement-bar"
+  role="region"
+  aria-label="Promo paket XL SATU FWA"
+  class="fixed inset-x-0 top-0 z-50 h-9 sm:h-10 overflow-hidden border-b border-white/15 bg-gradient-to-r from-[#00235e] via-[#003585] to-[#00679e] text-white shadow-[0_4px_18px_-8px_rgba(0,18,71,0.7)]"
+>
+  <div
+    class="pointer-events-none absolute inset-0 opacity-60"
+    style="background-image: radial-gradient(rgba(255,255,255,0.16) 1px, transparent 1px); background-size: 14px 14px;"
+    aria-hidden="true"
+  ></div>
+  <div class="pointer-events-none absolute -left-16 top-1/2 h-24 w-24 -translate-y-1/2 rounded-full bg-[#2cc7a2]/30 blur-2xl" aria-hidden="true"></div>
+  <div class="pointer-events-none absolute -right-10 top-1/2 h-24 w-24 -translate-y-1/2 rounded-full bg-[#45b8ff]/25 blur-2xl" aria-hidden="true"></div>
+
+  <div class="relative mx-auto flex h-full max-w-6xl items-center justify-center gap-2 px-7 sm:gap-3 sm:px-10">
+    <span class="hidden sm:inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[#2cc7a2] px-2.5 py-1 text-[10px] font-extrabold uppercase leading-none tracking-[0.08em] text-[#00235e] shadow-sm">
+      <svg class="h-3 w-3" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+        <path d="M11.3 1.7c.3 2.4-.8 4.1-2.2 5.7-1.5 1.7-3.2 3.4-3.2 6.1a6.2 6.2 0 0 0 12.4.2c0-3.1-1.7-5.4-3.3-7.1-.4 1.4-1.2 2.3-2.2 2.8.6-2.8.2-5.6-1.5-7.7Z" />
+      </svg>
+      Promo Spesial
+    </span>
+
+    <p class="min-w-0 truncate text-[11px] font-bold leading-none tracking-[-0.01em] text-white sm:text-xs">
+      <span class="sm:hidden">Bayar 3 Dapat 4 · Hemat 1 Bulan</span>
+      <span class="hidden sm:inline">Bayar 3 Dapat 4 Bulan</span>
+      <span class="hidden items-center gap-1.5 sm:inline-flex">
+        <span class="mx-1 text-white/40">•</span>
+        <span class="text-[#7ff0d4]">Hemat 1 Bulan</span>
+      </span>
+      <span class="hidden lg:inline">
+        <span class="mx-1 text-white/40">•</span>
+        Bonus 3 bln Vidio Lite &amp; CATCHPLAY
+      </span>
+    </p>
+
+    <span class="hidden shrink-0 items-center gap-1.5 xl:flex" aria-hidden="true">
+      {promoPrices.map((item) => (
+        <span class="inline-flex items-center gap-1 rounded-full border border-white/20 bg-white/10 px-2 py-1 text-[10px] font-bold leading-none text-white">
+          <span class="text-white/70">{item.speed}</span>
+          <span class="text-[#7ff0d4]">{item.price}/bln</span>
+        </span>
+      ))}
+    </span>
+
+    <a
+      href="/paket"
+      class="inline-flex shrink-0 items-center gap-1 rounded-full bg-white px-2.5 py-1.5 text-[10px] font-extrabold leading-none text-[#003585] shadow-sm transition-colors hover:bg-[#e6f7f3] sm:px-3 sm:text-[11px]"
+    >
+      <span>Lihat Paket</span>
+      <svg class="h-3 w-3" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+        <path d="m4.2 2.5 3.5 3.5-3.5 3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </a>
+  </div>
+
+  <button
+    type="button"
+    id="announcement-close"
+    aria-label="Tutup pengumuman promo"
+    class="absolute right-1.5 top-1/2 flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-white/75 transition-colors hover:bg-white/15 hover:text-white cursor-pointer sm:right-4"
+  >
+    <svg class="h-3.5 w-3.5" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+      <path d="M4 4l8 8M12 4l-8 8" />
+    </svg>
+  </button>
+</div>
+
+<script>
+  const closeBtn = document.getElementById('announcement-close');
+  closeBtn?.addEventListener('click', () => {
+    document.documentElement.classList.add('announcement-dismissed');
+    try {
+      localStorage.setItem('wifixl_announcement_dismissed_v1', '1');
+    } catch {
+      // ignore storage errors (private mode, etc.)
+    }
+  });
+</script>
