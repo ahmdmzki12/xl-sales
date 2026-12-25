@@ -86,7 +86,7 @@ const structuredData = [
         <span class="px-2.5 py-0.5 rounded-full bg-white/15 border border-white/20 text-white">{guide.category}</span>
         <span>{guide.readTime}</span>
       </div>
-      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight text-white text-balance">
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight text-white">
         {guide.title}
       </h1>
       <p class="mt-3 text-sm sm:text-base text-blue-50/90 leading-relaxed">{guide.excerpt}</p>
@@ -101,12 +101,12 @@ const structuredData = [
             {section.heading}
           </h2>
           {section.paragraphs.map((p) => (
-            <p class="text-[15px] text-slate-700 leading-relaxed">{p}</p>
+            <p class="text-sm text-slate-700 leading-relaxed">{p}</p>
           ))}
           {section.bullets && (
             <ul class="space-y-2.5 pt-1">
               {section.bullets.map((b) => (
-                <li class="flex items-start gap-2.5 text-[15px] text-slate-700 leading-relaxed">
+                <li class="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
                   <svg
                     class="w-4 h-4 mt-1 shrink-0 text-[#0F7359]"
                     viewBox="0 0 20 20"
@@ -129,7 +129,7 @@ const structuredData = [
 
       <div class="rounded-2xl bg-[#F5F8FC] border border-slate-200 p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
         <div>
-          <h2 class="text-lg font-extrabold text-[#003585]">Cek sinyal XL SATU FWA di alamatmu</h2>
+          <h2 class="text-xl font-extrabold text-[#003585]">Cek sinyal XL SATU FWA di alamatmu</h2>
           <p class="text-sm text-slate-600 mt-1">
             Lihat <a href="/paket" class="font-bold text-[#003585] underline underline-offset-2">daftar paket</a> atau cek jaringan gratis via WhatsApp.
           </p>
@@ -147,7 +147,7 @@ const structuredData = [
     </div>
   </article>
 
-  <section class="bg-[#F5F8FC] py-14 border-t border-slate-200">
+  <section class="defer-paint bg-[#F5F8FC] py-14 border-t border-slate-200" style="--cv-h: 700px">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="flex items-center justify-between gap-4 mb-6">
         <h2 class="text-lg font-extrabold text-[#003585]">Panduan lainnya</h2>

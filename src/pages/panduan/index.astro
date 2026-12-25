@@ -30,7 +30,7 @@ const waUrl = buildWhatsAppUrl(buildDefaultWaMessage('panduan-index'));
         <span class="mx-2">/</span>
         <span class="text-white font-semibold">Panduan</span>
       </nav>
-      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white text-balance">
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
         Panduan &amp; Info XL SATU FWA
       </h1>
       <p class="mt-3 text-sm sm:text-base text-blue-50/90 max-w-2xl leading-relaxed">
@@ -39,8 +39,9 @@ const waUrl = buildWhatsAppUrl(buildDefaultWaMessage('panduan-index'));
     </div>
   </section>
 
-  <section class="bg-[#F5F8FC] py-16 sm:py-20">
+  <section class="defer-paint bg-[#F5F8FC] py-16 sm:py-20" style="--cv-h: 1200px">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <h2 class="sr-only font-sans text-lg font-extrabold">Panduan &amp; Info XL SATU FWA</h2>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" data-stagger>
         {guides.map((guide) => (
           <a
@@ -55,9 +56,9 @@ const waUrl = buildWhatsAppUrl(buildDefaultWaMessage('panduan-index'));
                 </span>
                 <span class="text-xs text-slate-600">{guide.readTime}</span>
               </div>
-              <h2 class="text-lg font-extrabold text-[#003585] group-hover:text-[#005CA1] leading-snug tracking-tight">
+              <h3 class="text-lg font-extrabold text-[#003585] group-hover:text-[#005CA1] leading-snug tracking-tight">
                 {guide.title}
-              </h2>
+              </h3>
               <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">{guide.excerpt}</p>
             </div>
             <span class="mt-6 text-sm font-bold text-[#003585] inline-flex items-center gap-1">
@@ -73,7 +74,7 @@ const waUrl = buildWhatsAppUrl(buildDefaultWaMessage('panduan-index'));
         class="mt-12 rounded-2xl bg-white border border-slate-200 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-5"
       >
         <div>
-          <h2 class="text-lg font-extrabold text-[#003585]">Butuh cek sinyal langsung di alamat kamu?</h2>
+          <h3 class="text-lg font-extrabold text-[#003585]">Butuh cek sinyal langsung di alamat kamu?</h3>
           <p class="text-sm text-slate-600 mt-1">Kirim kecamatan atau titik lokasi lewat WhatsApp untuk pengecekan gratis.</p>
         </div>
         <a

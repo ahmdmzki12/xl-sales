@@ -32,7 +32,7 @@ const footerAreaGroups = [
 ];
 ---
 
-<footer class="bg-white text-slate-600 border-t border-slate-200">
+<footer class="defer-paint bg-white text-slate-600 border-t border-slate-200" style="--cv-h: 620px">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-20 sm:pb-12">
     <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
       <div class="md:col-span-5">
@@ -46,7 +46,7 @@ const footerAreaGroups = [
       </div>
 
       <div class="md:col-span-3">
-        <h2 class="text-xs font-bold uppercase tracking-wider text-[#003585] mb-4">Menu</h2>
+        <h2 class="font-sans text-xs font-bold uppercase tracking-wider text-[#003585] mb-4">Menu</h2>
         <ul class="space-y-2.5 text-sm">
           <li><a href="/" class="hover:text-[#003585] transition-colors">Beranda</a></li>
           <li><a href="/paket" class="hover:text-[#003585] transition-colors">Daftar Paket</a></li>
@@ -58,7 +58,7 @@ const footerAreaGroups = [
       </div>
 
       <div class="md:col-span-4">
-        <h2 class="text-xs font-bold uppercase tracking-wider text-[#003585] mb-4">Area Layanan</h2>
+        <h2 class="font-sans text-xs font-bold uppercase tracking-wider text-[#003585] mb-4">Area Layanan</h2>
         <div class="divide-y divide-slate-200 border-y border-slate-200" data-footer-accordions>
           {footerAreaGroups.map((group) => (
             <div class="footer-acc-item" data-open="false">
@@ -130,6 +130,10 @@ const footerAreaGroups = [
     transition:
       grid-template-rows 0.28s cubic-bezier(0.22, 1, 0.36, 1),
       opacity 0.22s ease;
+  }
+
+  .footer-acc-item[data-open='false'] .footer-acc-panel {
+    content-visibility: hidden;
   }
 
   .footer-acc-item[data-open='true'] .footer-acc-panel {

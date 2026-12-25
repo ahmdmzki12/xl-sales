@@ -28,7 +28,7 @@ const waUrl = buildWhatsAppUrl(
 
     <div class="rounded-[20px] bg-white p-5 sm:p-7 shadow-sm">
       <div class="flex flex-wrap items-center justify-between gap-2">
-        <h3 class="text-lg font-extrabold text-slate-900 tracking-tight">{pkg.speedLabel}</h3>
+        <h3 class="text-base font-extrabold text-slate-900 tracking-tight">{pkg.speedLabel}</h3>
         <span class="px-2.5 py-0.5 rounded-full bg-accent-100 text-[#0F7359] text-[11px] font-bold">
           {pkg.billingType}
         </span>
@@ -60,28 +60,15 @@ const waUrl = buildWhatsAppUrl(
         <p class="text-xs font-bold text-slate-900 mb-3">Sudah termasuk:</p>
         <ul class="space-y-2.5">
           {pkg.benefits.map((benefit) => (
-            <li class="flex items-start gap-2.5 text-[13.5px] text-slate-700 leading-snug">
-              <svg
-                class="w-4 h-4 mt-0.5 shrink-0 text-[#005CA1]"
-                viewBox="0 0 20 20"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <circle cx="10" cy="10" r="8" />
-                <path d="M6.8 10.2 9 12.4l4.4-4.6" />
-              </svg>
-              <span>{benefit}</span>
+            <li class="pkg-benefit pkg-benefit--featured text-sm text-slate-700 leading-snug">
+              {benefit}
             </li>
           ))}
         </ul>
       </div>
     </div>
 
-    <div class="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 py-2.5 px-3 text-[11.5px] font-semibold text-[#003585]">
+    <div class="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 py-2.5 px-3 text-[11px] font-semibold text-[#003585]">
       <span>Bonus 3 bln</span>
       <span class="inline-flex items-center gap-1">
         <BonusLogos brand="vidio" class="h-3.5 w-auto" />
@@ -97,7 +84,7 @@ const waUrl = buildWhatsAppUrl(
     class="rounded-[24px] bg-white border border-slate-200/90 p-5 sm:p-7 shadow-[0_8px_28px_-10px_rgba(0,53,133,0.08)] hover:-translate-y-1 hover:border-brand-700/30 transition-all duration-300"
   >
     <div class="flex flex-wrap items-center justify-between gap-2">
-      <h3 class="text-lg font-extrabold text-slate-900 tracking-tight">{pkg.speedLabel}</h3>
+      <h3 class="text-base font-extrabold text-slate-900 tracking-tight">{pkg.speedLabel}</h3>
       <span class="px-2.5 py-0.5 rounded-full bg-brand-50 border border-brand-100 text-[#003585] text-[11px] font-bold">
         {pkg.billingType}
       </span>
@@ -127,24 +114,34 @@ const waUrl = buildWhatsAppUrl(
       <p class="text-xs font-bold text-slate-900 mb-3">Sudah termasuk:</p>
       <ul class="space-y-2.5">
         {pkg.benefits.map((benefit) => (
-          <li class="flex items-start gap-2.5 text-[13.5px] text-slate-700 leading-snug">
-            <svg
-              class="w-4 h-4 mt-0.5 shrink-0 text-slate-500"
-              viewBox="0 0 20 20"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <circle cx="10" cy="10" r="8" />
-              <path d="M6.8 10.2 9 12.4l4.4-4.6" />
-            </svg>
-            <span>{benefit}</span>
+          <li class="pkg-benefit text-sm text-slate-700 leading-snug">
+            {benefit}
           </li>
         ))}
       </ul>
     </div>
   </article>
 )}
+
+<style>
+  .pkg-benefit {
+    position: relative;
+    padding-left: 1.5rem;
+  }
+
+  .pkg-benefit::before {
+    content: '';
+    position: absolute;
+    left: 2px;
+    top: 5px;
+    width: 10px;
+    height: 5px;
+    border-left: 2px solid #64748b;
+    border-bottom: 2px solid #64748b;
+    transform: rotate(-45deg);
+  }
+
+  .pkg-benefit--featured::before {
+    border-color: #005ca1;
+  }
+</style>

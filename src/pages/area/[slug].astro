@@ -105,7 +105,7 @@ const structuredData = [
       decoding="async"
     />
     <div class="relative max-w-6xl mx-auto px-4 sm:px-6">
-      <nav class="flex flex-wrap items-center gap-y-1 text-[11px] text-blue-100 mb-5" aria-label="Breadcrumb">
+      <nav class="flex flex-wrap items-center gap-y-1 text-xs text-blue-100 mb-5" aria-label="Breadcrumb">
         <a href="/" class="hover:text-white transition-colors">Beranda</a>
         <span class="mx-2">/</span>
         <a href="/area" class="hover:text-white transition-colors">Area Jabodetabek</a>
@@ -119,11 +119,14 @@ const structuredData = [
             <span class="w-1.5 h-1.5 rounded-full bg-[#3DE0B7]"></span>
             <span>{area.popularUseCase}</span>
           </div>
-          <h1 class="text-3xl sm:text-4xl lg:text-[46px] font-extrabold tracking-tight leading-[1.08] text-white text-balance">
+          <h1 class="text-3xl sm:text-4xl lg:text-[46px] font-extrabold tracking-tight leading-[1.08] text-white">
             Pasang XL SATU FWA di {area.name}.
           </h1>
           <p class="mt-4 text-sm sm:text-base text-blue-50/90 leading-relaxed max-w-xl">
             {area.summary} {area.localNote}
+          </p>
+          <p class="mt-4 text-sm text-blue-50/90 leading-relaxed lg:hidden">
+            {area.name} · {area.kecamatanList.length} kecamatan · Paket bulanan Rp{formatPriceNumber(monthlyPackage.priceTotal)}
           </p>
 
           <div class="mt-7 flex flex-wrap items-center gap-4">
@@ -142,11 +145,10 @@ const structuredData = [
           </div>
         </div>
 
-        <div class="lg:col-span-5 hero-enter-delay">
+        <div class="hidden lg:block lg:col-span-5 hero-enter-delay">
           <div class="rounded-2xl border border-white/20 bg-white text-slate-900 overflow-hidden shadow-2xl shadow-black/25">
             <div class="px-5 py-3.5 border-b border-slate-200 bg-surface flex items-center justify-between">
               <span class="text-[11px] font-bold uppercase tracking-wider text-slate-600">Ringkasan Area</span>
-              <span class="text-[10px] font-bold text-[#0F7359]">5G Ready</span>
             </div>
             <dl class="divide-y divide-slate-200 text-sm">
               <div class="px-5 py-3.5 flex items-center justify-between gap-4">
@@ -180,7 +182,7 @@ const structuredData = [
   </section>
 
   <!-- Kecamatan list -->
-  <section class="bg-white py-16 sm:py-20 border-b border-slate-200">
+  <section class="defer-paint bg-white py-16 sm:py-20 border-b border-slate-200" style="--cv-h: 520px">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="max-w-2xl mb-8" data-reveal>
         <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
@@ -210,7 +212,7 @@ const structuredData = [
   </section>
 
   <!-- Paket -->
-  <section id="paket-area" class="bg-[#F5F8FC] py-16 sm:py-20 scroll-mt-16">
+  <section id="paket-area" class="defer-paint bg-[#F5F8FC] py-16 sm:py-20 scroll-mt-16" style="--cv-h: 1400px">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10" data-reveal>
         <div>
@@ -235,7 +237,7 @@ const structuredData = [
   </section>
 
   <!-- FAQ -->
-  <section class="bg-white py-16 sm:py-20 border-t border-slate-200">
+  <section class="defer-paint bg-white py-16 sm:py-20 border-t border-slate-200" style="--cv-h: 700px">
     <div class="max-w-4xl mx-auto px-4 sm:px-6" data-reveal>
       <div class="mb-8">
         <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
@@ -250,7 +252,7 @@ const structuredData = [
   </section>
 
   <!-- Panduan terkait -->
-  <section class="bg-[#F5F8FC] py-12 border-t border-slate-200">
+  <section class="defer-paint bg-[#F5F8FC] py-12 border-t border-slate-200" style="--cv-h: 480px">
     <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
       <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
         <h2 class="text-base sm:text-lg font-extrabold text-[#003585]">Panduan sebelum pasang</h2>
@@ -273,7 +275,7 @@ const structuredData = [
   </section>
 
   <!-- Area terdekat / lainnya -->
-  <section class="bg-white py-12 border-t border-slate-200">
+  <section class="defer-paint bg-white py-12 border-t border-slate-200" style="--cv-h: 520px">
     <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
       <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
         <h2 class="text-[11px] font-bold uppercase tracking-wider text-slate-600">

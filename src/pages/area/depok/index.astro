@@ -183,7 +183,7 @@ const installationSteps = [
       decoding="async"
     />
     <div class="relative max-w-6xl mx-auto px-4 sm:px-6">
-      <nav class="flex flex-wrap items-center gap-y-1 text-[11px] text-blue-100 mb-5" aria-label="Breadcrumb">
+      <nav class="flex flex-wrap items-center gap-y-1 text-xs text-blue-100 mb-5" aria-label="Breadcrumb">
         <a href="/" class="hover:text-white transition-colors">Beranda</a>
         <span class="mx-2">/</span>
         <a href="/area/" class="hover:text-white transition-colors">Area Jabodetabek</a>
@@ -197,11 +197,14 @@ const installationSteps = [
             <span class="w-1.5 h-1.5 rounded-full bg-[#3DE0B7]"></span>
             <span>11 Kecamatan · {depokKelurahanCount} Kelurahan</span>
           </div>
-          <h1 class="text-3xl sm:text-4xl lg:text-[46px] font-extrabold tracking-tight leading-[1.08] text-white text-balance">
+          <h1 class="text-3xl sm:text-4xl lg:text-[46px] font-extrabold tracking-tight leading-[1.08] text-white">
             Pasang WiFi XL SATU FWA di Kota Depok.
           </h1>
           <p class="mt-4 text-sm sm:text-base text-blue-50/90 leading-relaxed max-w-2xl">
             Melayani pengecekan sinyal gratis di seluruh kecamatan Kota Depok—dari Margonda dan Beji, pusat kota Pancoran Mas, hingga perumahan baru di Tapos, Sawangan, Cinere, dan Limo. Internet unlimited tanpa tarik kabel untuk rumah, kos, cluster, ruko, dan usaha.
+          </p>
+          <p class="mt-4 text-sm text-blue-50/90 leading-relaxed lg:hidden">
+            11 kecamatan · {depokKelurahanCount} kelurahan · Paket bulanan Rp{formatPriceNumber(monthlyPackage.priceTotal)}
           </p>
 
           <div class="mt-7 flex flex-wrap items-center gap-4">
@@ -221,11 +224,10 @@ const installationSteps = [
           </div>
         </div>
 
-        <div class="lg:col-span-5 hero-enter-delay">
+        <div class="hidden lg:block lg:col-span-5 hero-enter-delay">
           <div class="rounded-2xl border border-white/20 bg-white text-slate-900 overflow-hidden shadow-2xl shadow-black/25">
             <div class="px-5 py-3.5 border-b border-slate-200 bg-surface flex items-center justify-between">
               <span class="text-[11px] font-bold uppercase tracking-wider text-slate-600">Ringkasan Layanan</span>
-              <span class="text-[10px] font-bold text-[#0F7359]">5G Ready</span>
             </div>
             <dl class="divide-y divide-slate-200 text-sm">
               <div class="px-5 py-3.5 flex items-center justify-between gap-4">
@@ -261,7 +263,7 @@ const installationSteps = [
   </section>
 
   <!-- Kecamatan directory -->
-  <section id="kecamatan" class="bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200 scroll-mt-20">
+  <section id="kecamatan" class="defer-paint [--cv-h:2920px] md:[--cv-h:1650px] lg:[--cv-h:1450px] bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200 scroll-mt-20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="max-w-3xl mb-9" data-reveal>
         <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
@@ -288,7 +290,7 @@ const installationSteps = [
                 <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#0F7359]">
                   Kec. {item.name}
                 </span>
-                <span class="text-[11px] font-bold text-slate-400 tabular-nums">
+                <span class="text-[11px] font-bold text-slate-600 tabular-nums">
                   {String(index + 1).padStart(2, '0')}
                 </span>
               </div>
@@ -319,7 +321,7 @@ const installationSteps = [
   </section>
 
   <!-- Why FWA for Depok -->
-  <section class="bg-white py-16 sm:py-20 border-b border-slate-200">
+  <section class="defer-paint bg-white py-16 sm:py-20 border-b border-slate-200" style="--cv-h: 900px">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
         <div class="lg:col-span-5" data-reveal>
@@ -361,7 +363,7 @@ const installationSteps = [
   </section>
 
   <!-- Installation steps -->
-  <section class="bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200">
+  <section class="defer-paint bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200" style="--cv-h: 700px">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="max-w-2xl mb-9" data-reveal>
         <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
@@ -385,7 +387,7 @@ const installationSteps = [
   </section>
 
   <!-- Paket -->
-  <section id="paket-depok" class="bg-white py-16 sm:py-20 border-b border-slate-200 scroll-mt-20">
+  <section id="paket-depok" class="defer-paint bg-white py-16 sm:py-20 border-b border-slate-200 scroll-mt-20" style="--cv-h: 1400px">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10" data-reveal>
         <div>
@@ -410,7 +412,7 @@ const installationSteps = [
   </section>
 
   <!-- FAQ -->
-  <section class="bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200">
+  <section class="defer-paint bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200" style="--cv-h: 700px">
     <div class="max-w-4xl mx-auto px-4 sm:px-6" data-reveal>
       <div class="mb-8">
         <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
@@ -425,7 +427,7 @@ const installationSteps = [
   </section>
 
   <!-- Area lain -->
-  <section class="bg-white py-12 border-t border-slate-200">
+  <section class="defer-paint bg-white py-12 border-t border-slate-200" style="--cv-h: 520px">
     <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
       <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
         <h2 class="text-[11px] font-bold uppercase tracking-wider text-slate-600">

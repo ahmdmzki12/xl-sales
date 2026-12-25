@@ -161,11 +161,11 @@ const structuredData = [
             <span>XL SATU FWA · {siteConfig.regionLabel}</span>
           </div>
 
-          <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-[-0.025em] leading-[1.08] text-white text-balance">
+          <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-[-0.025em] leading-[1.08] text-white">
             Internet Rumah Cepat Tanpa Tarik Kabel
           </h1>
 
-          <p class="mt-5 text-[15px] sm:text-base text-blue-50/90 leading-relaxed max-w-md">
+          <p class="mt-5 text-sm sm:text-base text-blue-50/90 leading-relaxed max-w-md">
             Cukup colok listrik langsung pakai. Cocok untuk rumah, kos, hingga usaha di Jabodetabek.
           </p>
 
@@ -204,16 +204,16 @@ const structuredData = [
               decoding="async"
             />
             <div class="rounded-2xl bg-white shadow-2xl shadow-black/35 border border-white/80 p-2 sm:p-3 pl-[104px] sm:pl-[150px]">
-              <div class="rounded-lg bg-gradient-to-r from-[#002985] to-[#1DA482] text-white text-[10px] sm:text-xs font-extrabold text-center py-1 sm:py-1.5 px-2 sm:px-2.5 whitespace-nowrap">
+              <div class="rounded-lg bg-gradient-to-r from-[#002985] to-[#1DA482] text-white text-[11px] sm:text-xs font-extrabold text-center py-1 sm:py-1.5 px-2 sm:px-2.5 whitespace-nowrap">
                 FWA · 100 Mbps
               </div>
               <div class="mt-1.5 sm:mt-2 px-0.5 flex items-end justify-between gap-1">
-                <span class="text-[10px] sm:text-[11px] font-bold text-[#0F7359] leading-tight shrink-0 pb-0.5">Sudah<br />PPN</span>
+                <span class="text-[11px] font-bold text-[#0F7359] leading-tight shrink-0 pb-0.5">Sudah PPN</span>
                 <div class="text-right leading-none">
                   <span class="text-xl sm:text-[30px] font-extrabold text-slate-900 tracking-tight tabular-nums whitespace-nowrap">
                     {startPriceShort}
                   </span>
-                  <span class="block text-[10px] sm:text-[11px] font-semibold text-slate-600 mt-0.5">/bulan</span>
+                  <span class="block text-[11px] font-semibold text-slate-600 mt-0.5">/bulan</span>
                 </div>
               </div>
             </div>
@@ -244,7 +244,7 @@ const structuredData = [
         data-stagger
       >
         {promoBanners.map(({ pkg, variant }) => (
-          <div data-reveal class="defer-paint h-full [--cv-h:426px] sm:[--cv-h:434px] lg:[--cv-h:428px] xl:[--cv-h:397px]">
+          <div data-reveal class="defer-paint h-full [--cv-h:448px]">
             <PromoBanner pkg={pkg} variant={variant} source="banner-promo" />
           </div>
         ))}
@@ -271,7 +271,7 @@ const structuredData = [
   </section>
 
   <!-- 5-Cell Stats Band -->
-  <section class="py-6 sm:py-8 bg-[#F5F8FC] border-b border-slate-200">
+  <section class="defer-paint py-6 sm:py-8 bg-[#F5F8FC] border-b border-slate-200" style="--cv-h: 430px">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-px bg-slate-200 border border-slate-200 rounded-2xl overflow-hidden shadow-xs" data-stagger>
         {stats.map((stat, idx) => (
@@ -300,10 +300,10 @@ const structuredData = [
           <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-3">
             01 · Alur Pemasangan
           </p>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#003585] tracking-[-0.03em] leading-[1.1] text-balance">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-[#003585] tracking-[-0.03em] leading-[1.1]">
             Cek sinyal dulu. Bayar kalau sudah cocok.
           </h2>
-          <p class="mt-4 text-[15px] sm:text-base text-slate-600 leading-relaxed max-w-md">
+          <p class="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed max-w-md">
             Prosesnya lewat WhatsApp. Kami cek sinyal di alamatmu dulu; kalau di titik itu jaringan kurang mendukung, kami infokan sebelum ada pembayaran.
           </p>
 
@@ -391,7 +391,7 @@ const structuredData = [
             class="group bg-white hover:bg-brand-50 p-5 flex flex-col justify-between gap-4 transition-colors"
           >
             <div>
-              <span class="text-[10px] font-bold uppercase tracking-wider text-slate-600">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-600">
                 {area.group}
               </span>
               <h3 class="mt-1.5 text-sm sm:text-[15px] font-bold text-[#003585]">
@@ -409,7 +409,7 @@ const structuredData = [
   </section>
 
   <!-- Kecamatan Depok -->
-  <section id="kecamatan-depok" class="py-14 sm:py-16 bg-white border-t border-slate-200 scroll-mt-16">
+  <section id="kecamatan-depok" class="defer-paint [--cv-h:1090px] sm:[--cv-h:880px] lg:[--cv-h:800px] py-14 sm:py-16 bg-white border-t border-slate-200 scroll-mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8" data-reveal>
         <div>
@@ -435,7 +435,7 @@ const structuredData = [
             href={getDepokKecamatanPath(kec.slug)}
             class="group rounded-xl bg-[#F5F8FC] border border-slate-200 hover:border-[#003585] hover:bg-brand-50 p-4 transition-colors"
           >
-            <span class="text-[10px] font-bold uppercase tracking-wider text-[#0F7359]">Kec. {kec.name}</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#0F7359]">Kec. {kec.name}</span>
             <span class="mt-1 block text-sm font-extrabold text-[#003585] leading-snug">
               WiFi XL SATU FWA {kec.name}
             </span>
@@ -449,7 +449,7 @@ const structuredData = [
   </section>
 
   <!-- Kecamatan Jakarta Selatan -->
-  <section id="kecamatan-jaksel" class="py-14 sm:py-16 bg-[#F5F8FC] border-t border-slate-200 scroll-mt-16">
+  <section id="kecamatan-jaksel" class="defer-paint [--cv-h:1030px] sm:[--cv-h:840px] lg:[--cv-h:760px] py-14 sm:py-16 bg-[#F5F8FC] border-t border-slate-200 scroll-mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8" data-reveal>
         <div>
@@ -475,7 +475,7 @@ const structuredData = [
             href={getJakselKecamatanPath(kec.slug)}
             class="group rounded-xl bg-white border border-slate-200 hover:border-[#003585] hover:bg-brand-50 p-4 transition-colors"
           >
-            <span class="text-[10px] font-bold uppercase tracking-wider text-[#0F7359]">Kec. {kec.name}</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#0F7359]">Kec. {kec.name}</span>
             <span class="mt-1 block text-sm font-extrabold text-[#003585] leading-snug">
               WiFi XL SATU FWA {kec.name}
             </span>
@@ -518,7 +518,7 @@ const structuredData = [
             <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#5EEAD4] mb-3">
               03 · Mulai Pasang
             </p>
-            <h2 class="text-2xl sm:text-[38px] font-extrabold text-white tracking-[-0.025em] leading-[1.15] text-balance">
+            <h2 class="text-2xl sm:text-[38px] font-extrabold text-white tracking-[-0.025em] leading-[1.15]">
               Cek sinyal di alamat rumah atau usaha kamu sekarang.
             </h2>
             <p class="mt-4 text-sm sm:text-base text-blue-50/90 leading-relaxed max-w-xl">
