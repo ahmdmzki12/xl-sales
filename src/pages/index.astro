@@ -6,6 +6,8 @@ import FaqAccordion from '../components/FaqAccordion.astro';
 import WhatsAppIcon from '../components/WhatsAppIcon.astro';
 import { homePackages, monthlyPackage, packages } from '../data/packages';
 import { areas } from '../data/areas';
+import { depokKecamatan, getDepokKecamatanPath } from '../data/depok';
+import { getJakselKecamatanPath, jakselKecamatan } from '../data/jakarta-selatan';
 import { faqs } from '../data/faqs';
 import { buildDefaultWaMessage, buildWhatsAppUrl, siteConfig } from '../data/site';
 
@@ -86,7 +88,19 @@ const structuredData = [
       addressRegion: 'Jabodetabek',
       addressCountry: 'ID',
     },
-    areaServed: areas.map((a) => ({ '@type': 'AdministrativeArea', name: a.name })),
+    areaServed: [
+      ...areas.map((a) => ({ '@type': 'AdministrativeArea', name: a.name })),
+      ...depokKecamatan.map((kec) => ({
+        '@type': 'AdministrativeArea',
+        name: `Kecamatan ${kec.name}`,
+        containedInPlace: { '@type': 'City', name: 'Kota Depok' },
+      })),
+      ...jakselKecamatan.map((kec) => ({
+        '@type': 'AdministrativeArea',
+        name: `Kecamatan ${kec.name}`,
+        containedInPlace: { '@type': 'City', name: 'Jakarta Selatan' },
+      })),
+    ],
     description: siteConfig.meta.defaultDescription,
     openingHours: 'Mo-Su 08:00-21:00',
     hasOfferCatalog: {
@@ -388,6 +402,86 @@ const structuredData = [
               <span class="tabular-nums">{area.kecamatanList.length} kec.</span>
               <span aria-hidden="true">→</span>
             </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Kecamatan Depok -->
+  <section id="kecamatan-depok" class="py-14 sm:py-16 bg-white border-t border-slate-200 scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8" data-reveal>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            Jangkauan Detail
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+            11 kecamatan di Kota Depok.
+          </h2>
+          <p class="mt-2 text-sm text-slate-600 max-w-2xl">
+            Pilih kecamatan untuk melihat kelurahan, kode pos, kawasan populer, dan catatan sinyal di wilayahmu.
+          </p>
+        </div>
+        <a href="/area/depok/" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
+          Halaman Kota Depok →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3" data-stagger>
+        {depokKecamatan.map((kec) => (
+          <a
+            data-reveal
+            href={getDepokKecamatanPath(kec.slug)}
+            class="group rounded-xl bg-[#F5F8FC] border border-slate-200 hover:border-[#003585] hover:bg-brand-50 p-4 transition-colors"
+          >
+            <span class="text-[10px] font-bold uppercase tracking-wider text-[#0F7359]">Kec. {kec.name}</span>
+            <span class="mt-1 block text-sm font-extrabold text-[#003585] leading-snug">
+              WiFi XL SATU FWA {kec.name}
+            </span>
+            <span class="mt-1 block text-[11px] text-slate-600 leading-snug">
+              {kec.kelurahan.length} kelurahan · {kec.character}
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Kecamatan Jakarta Selatan -->
+  <section id="kecamatan-jaksel" class="py-14 sm:py-16 bg-[#F5F8FC] border-t border-slate-200 scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8" data-reveal>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            Jangkauan Detail
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+            10 kecamatan di Jakarta Selatan.
+          </h2>
+          <p class="mt-2 text-sm text-slate-600 max-w-2xl">
+            Pilih kecamatan untuk melihat kelurahan, kode pos, kawasan populer, dan catatan sinyal di wilayahmu.
+          </p>
+        </div>
+        <a href="/area/jakarta-selatan/" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
+          Halaman Jakarta Selatan →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3" data-stagger>
+        {jakselKecamatan.map((kec) => (
+          <a
+            data-reveal
+            href={getJakselKecamatanPath(kec.slug)}
+            class="group rounded-xl bg-white border border-slate-200 hover:border-[#003585] hover:bg-brand-50 p-4 transition-colors"
+          >
+            <span class="text-[10px] font-bold uppercase tracking-wider text-[#0F7359]">Kec. {kec.name}</span>
+            <span class="mt-1 block text-sm font-extrabold text-[#003585] leading-snug">
+              WiFi XL SATU FWA {kec.name}
+            </span>
+            <span class="mt-1 block text-[11px] text-slate-600 leading-snug">
+              {kec.kelurahan.length} kelurahan · {kec.character}
+            </span>
           </a>
         ))}
       </div>

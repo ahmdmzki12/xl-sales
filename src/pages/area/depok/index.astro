@@ -1,0 +1,455 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import FaqAccordion from '../../../components/FaqAccordion.astro';
+import PackageCard from '../../../components/PackageCard.astro';
+import WhatsAppIcon from '../../../components/WhatsAppIcon.astro';
+import {
+  depokKelurahanCount,
+  depokKecamatan,
+  getDepokKecamatanPath,
+} from '../../../data/depok';
+import { buildPackagePriceAnswer, formatPriceNumber, homePackages, monthlyPackage } from '../../../data/packages';
+import { buildWhatsAppUrl, siteConfig } from '../../../data/site';
+
+const siteOrigin = Astro.site ?? new URL('https://wifixl.id');
+const canonicalUrl = new URL('/area/depok/', siteOrigin).href;
+const waUrl = buildWhatsAppUrl(
+  `Halo Mas ${siteConfig.salesName}, saya mau cek jaringan XL SATU FWA di Kota Depok. Bisa bantu cek alamat saya?`,
+);
+
+const hubFaqs = [
+  {
+    question: 'Kecamatan apa saja yang dilayani di Kota Depok?',
+    answer: `Kami melayani pengecekan sinyal di 11 kecamatan Kota Depok: ${depokKecamatan
+      .map((item) => item.name)
+      .join(', ')}. Pilih halaman kecamatan untuk melihat kelurahan dan area yang lebih spesifik.`,
+  },
+  {
+    question: 'Apakah semua kelurahan di Depok bisa dipasang XL SATU FWA?',
+    answer: `Kami melayani pengecekan sinyal di ${depokKelurahanCount} kelurahan yang tersebar di 11 kecamatan. Ketersediaan pemasangan tergantung kualitas sinyal di titik alamat, jadi kirim share location dulu sebelum daftar.`,
+  },
+  {
+    question: 'Berapa harga paket WiFi XL SATU FWA di Depok?',
+    answer: buildPackagePriceAnswer(),
+  },
+  {
+    question: 'Apakah bisa pasang WiFi tanpa tarik kabel untuk kos, cluster, atau ruko di Depok?',
+    answer:
+      'Bisa. FWA tidak memerlukan tarik kabel atau bor tembok, cocok untuk kos, apartemen, cluster, dan ruko. Untuk bangunan bertingkat, kami cek posisi modem terbaik saat pengecekan lokasi.',
+  },
+  {
+    question: 'Berapa lama proses pemasangan di Depok?',
+    answer:
+      'Setelah pembayaran awal terverifikasi dan perangkat siap, teknisi akan menghubungi untuk menjadwalkan pemasangan. Prosesnya biasanya lebih cepat dibanding menunggu tarik kabel fiber.',
+  },
+];
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    '@id': `${canonicalUrl}#webpage`,
+    url: canonicalUrl,
+    name: 'Pasang WiFi XL SATU FWA Depok | 11 Kecamatan & Cek Sinyal',
+    description:
+      'Layanan pasang WiFi XL SATU FWA di 11 kecamatan Kota Depok. Cek sinyal gratis via WhatsApp untuk rumah, kos, cluster, dan usaha.',
+    inLanguage: 'id-ID',
+    isPartOf: { '@type': 'WebSite', name: siteConfig.brandName, url: new URL('/', siteOrigin).href },
+    about: { '@type': 'City', name: 'Kota Depok', containedInPlace: { '@type': 'State', name: 'Jawa Barat' } },
+    mainEntity: {
+      '@type': 'ItemList',
+      name: 'Kecamatan di Kota Depok',
+      numberOfItems: depokKecamatan.length,
+      itemListElement: depokKecamatan.map((item, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: `Kecamatan ${item.name}`,
+        url: new URL(getDepokKecamatanPath(item.slug), siteOrigin).href,
+      })),
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${canonicalUrl}#service`,
+    name: 'Pasang WiFi XL SATU FWA Kota Depok',
+    serviceType: 'Pemasangan WiFi XL SATU FWA (Fixed Wireless Access)',
+    description:
+      'Pemasangan internet rumah dan usaha XL SATU FWA tanpa tarik kabel di 11 kecamatan Kota Depok, termasuk pengecekan sinyal gratis via WhatsApp.',
+    url: canonicalUrl,
+    provider: {
+      '@type': 'LocalBusiness',
+      '@id': new URL('/#localbusiness', siteOrigin).href,
+      name: siteConfig.brandName,
+      url: new URL('/', siteOrigin).href,
+      telephone: `+${siteConfig.whatsappNumber}`,
+      logo: new URL('/icon-512.png', siteOrigin).href,
+      image: new URL('/og-image.jpg', siteOrigin).href,
+    },
+    areaServed: [
+      { '@type': 'City', name: 'Kota Depok' },
+      ...depokKecamatan.map((item) => ({
+        '@type': 'AdministrativeArea',
+        name: `Kecamatan ${item.name}`,
+        containedInPlace: { '@type': 'City', name: 'Kota Depok' },
+      })),
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: hubFaqs.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: new URL('/', siteOrigin).href },
+      { '@type': 'ListItem', position: 2, name: 'Area Jabodetabek', item: new URL('/area/', siteOrigin).href },
+      { '@type': 'ListItem', position: 3, name: 'Kota Depok', item: canonicalUrl },
+    ],
+  },
+];
+
+const depokBenefits = [
+  {
+    title: 'Tanpa tarik kabel & bor tembok',
+    description:
+      'Cocok untuk kos, apartemen, cluster, ruko, dan bangunan lama di Depok yang tidak memungkinkan instalasi kabel baru.',
+  },
+  {
+    title: 'Cek sinyal dulu, baru daftar',
+    description:
+      'Kirim alamat atau share location. Kami cek kualitas sinyal di titik rumah sebelum kamu memutuskan paket.',
+  },
+  {
+    title: 'Harga sudah termasuk PPN',
+    description:
+      'Paket unlimited 50–100 Mbps dengan sewa modem WiFi 5G dan gratis biaya pemasangan selama periode promo.',
+  },
+  {
+    title: 'Satu halaman per kecamatan',
+    description:
+      'Setiap kecamatan punya halaman lengkap berisi kelurahan, area populer, catatan sinyal, dan FAQ lokal.',
+  },
+];
+
+const installationSteps = [
+  {
+    num: '01',
+    title: 'Kirim alamat atau share location',
+    description: 'Sebutkan kecamatan, kelurahan, nama jalan, dan patokan rumah atau unit.',
+  },
+  {
+    num: '02',
+    title: 'Kami cek kualitas sinyal',
+    description: 'Hasil pengecekan di titik alamat menentukan apakah layanan bisa dipasang.',
+  },
+  {
+    num: '03',
+    title: 'Pilih paket & lakukan pembayaran',
+    description: 'Pilih 50 atau 100 Mbps, bulanan atau Bayar 3 Dapat 4. Rincian dikirim lengkap.',
+  },
+  {
+    num: '04',
+    title: 'Teknisi pasang & internet aktif',
+    description: 'Router dipasang di titik terbaik, kecepatan dites, lalu internet siap dipakai.',
+  },
+];
+---
+
+<BaseLayout
+  title="Pasang WiFi XL SATU FWA Depok | 11 Kecamatan & Cek Sinyal"
+  description="Cek sinyal XL SATU FWA di 11 kecamatan Kota Depok: Beji, Pancoran Mas, Sukmajaya, Cimanggis, Tapos, Sawangan, Cinere & lainnya. Gratis via WhatsApp."
+  canonicalPath="/area/depok/"
+  source="area-depok"
+  areaName="Kota Depok"
+  structuredData={structuredData}
+>
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#003585] via-[#005CA1] to-[#006FAE] text-white pt-28 sm:pt-32 pb-14 sm:pb-16">
+    <img
+      src="/hero-bg.webp"
+      alt=""
+      aria-hidden="true"
+      width="1280"
+      height="720"
+      class="absolute inset-0 w-full h-full object-cover object-center mix-blend-screen opacity-45 pointer-events-none select-none"
+      loading="eager"
+      decoding="async"
+    />
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6">
+      <nav class="flex flex-wrap items-center gap-y-1 text-[11px] text-blue-100 mb-5" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-white transition-colors">Beranda</a>
+        <span class="mx-2">/</span>
+        <a href="/area/" class="hover:text-white transition-colors">Area Jabodetabek</a>
+        <span class="mx-2">/</span>
+        <span class="text-white font-semibold">Kota Depok</span>
+      </nav>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 hero-enter">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/12 border border-white/20 text-[11px] font-semibold uppercase tracking-wider text-white mb-5">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#3DE0B7]"></span>
+            <span>11 Kecamatan · {depokKelurahanCount} Kelurahan</span>
+          </div>
+          <h1 class="text-3xl sm:text-4xl lg:text-[46px] font-extrabold tracking-tight leading-[1.08] text-white text-balance">
+            Pasang WiFi XL SATU FWA di Kota Depok.
+          </h1>
+          <p class="mt-4 text-sm sm:text-base text-blue-50/90 leading-relaxed max-w-2xl">
+            Melayani pengecekan sinyal gratis di seluruh kecamatan Kota Depok—dari Margonda dan Beji, pusat kota Pancoran Mas, hingga perumahan baru di Tapos, Sawangan, Cinere, dan Limo. Internet unlimited tanpa tarik kabel untuk rumah, kos, cluster, ruko, dan usaha.
+          </p>
+
+          <div class="mt-7 flex flex-wrap items-center gap-4">
+            <a
+              href={waUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 bg-white hover:bg-blue-50 text-[#003585] font-extrabold text-sm px-5 py-3 rounded-lg shadow-lg shadow-black/15 transition-colors"
+            >
+              <WhatsAppIcon class="w-4 h-4 text-wa-500" />
+              <span>Cek Sinyal Alamat Saya</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#kecamatan" class="text-sm font-semibold text-white/90 hover:text-white transition-colors">
+              Pilih kecamatan ↓
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 hero-enter-delay">
+          <div class="rounded-2xl border border-white/20 bg-white text-slate-900 overflow-hidden shadow-2xl shadow-black/25">
+            <div class="px-5 py-3.5 border-b border-slate-200 bg-surface flex items-center justify-between">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-600">Ringkasan Layanan</span>
+              <span class="text-[10px] font-bold text-[#0F7359]">5G Ready</span>
+            </div>
+            <dl class="divide-y divide-slate-200 text-sm">
+              <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Kecamatan</dt>
+                <dd class="font-bold text-slate-900 text-right">11 kecamatan</dd>
+              </div>
+              <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Kelurahan</dt>
+                <dd class="font-bold text-slate-900 text-right">{depokKelurahanCount} kelurahan</dd>
+              </div>
+              <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Paket Bulanan</dt>
+                <dd class="font-bold text-[#003585]">Rp{formatPriceNumber(monthlyPackage.priceTotal)}</dd>
+              </div>
+              <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Kecepatan</dt>
+                <dd class="font-bold text-slate-900 text-right">50 &amp; 100 Mbps</dd>
+              </div>
+            </dl>
+            <div class="p-5 border-t border-slate-200 bg-white">
+              <a
+                href="#kecamatan"
+                class="w-full inline-flex items-center justify-center gap-2 bg-[#003585] hover:bg-[#004799] text-white font-bold text-sm px-5 py-3 rounded-lg transition-colors"
+              >
+                <span>Lihat 11 Kecamatan</span>
+                <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kecamatan directory -->
+  <section id="kecamatan" class="bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl mb-9" data-reveal>
+        <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+          01 · Wilayah Layanan
+        </p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+          Pilih kecamatan di Kota Depok.
+        </h2>
+        <p class="mt-3 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
+          Setiap kecamatan memiliki halaman khusus berisi daftar kelurahan, kode pos, area yang sering dicek sinyalnya, dan FAQ lokal. Klik kecamatanmu untuk melihat detail dan cek jaringan via WhatsApp.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5" data-stagger>
+        {depokKecamatan.map((item, index) => (
+          <a
+            data-reveal
+            href={getDepokKecamatanPath(item.slug)}
+            class="group rounded-2xl bg-white border border-slate-200 hover:border-[#005CA1]/60 hover:-translate-y-0.5 p-5 sm:p-6 flex flex-col justify-between gap-5 shadow-xs hover:shadow-[0_14px_34px_-18px_rgba(0,53,133,0.35)] transition-all duration-300"
+            aria-label={`Pasang WiFi XL SATU FWA Kecamatan ${item.name}, Depok`}
+          >
+            <div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#0F7359]">
+                  Kec. {item.name}
+                </span>
+                <span class="text-[11px] font-bold text-slate-400 tabular-nums">
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+              </div>
+              <h3 class="mt-2 text-xl font-extrabold text-[#003585] group-hover:text-[#005CA1] tracking-tight">
+                WiFi XL SATU FWA {item.name}
+              </h3>
+              <p class="mt-2 text-sm text-slate-700 leading-relaxed">{item.tagline}.</p>
+              <p class="mt-3 text-xs text-slate-600 leading-relaxed">
+                <span class="font-bold text-slate-800">{item.kelurahan.length} kelurahan:</span>
+                {item.kelurahan
+                  .slice(0, 3)
+                  .map((kel) => kel.name)
+                  .join(', ')}{item.kelurahan.length > 3 ? `, +${item.kelurahan.length - 3} lainnya` : ''}
+              </p>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 pt-4 border-t border-slate-100">
+              <span class="text-[11px] font-semibold text-slate-600">{item.character}</span>
+              <span class="text-xs font-extrabold text-[#003585] inline-flex items-center gap-1 shrink-0">
+                <span>Detail</span>
+                <span aria-hidden="true" class="group-hover:translate-x-0.5 transition-transform">→</span>
+              </span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Why FWA for Depok -->
+  <section class="bg-white py-16 sm:py-20 border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+        <div class="lg:col-span-5" data-reveal>
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            02 · Kenapa XL SATU FWA
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight leading-tight">
+            Internet cepat untuk hunian dan usaha di Depok, tanpa menunggu fiber.
+          </h2>
+          <p class="mt-4 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
+            Depok punya campuran perumahan lama, cluster baru, kos mahasiswa, dan ruko yang padat. Di banyak titik, kabel fiber belum masuk atau slotnya penuh. XL SATU FWA memakai jaringan nirkabel 5G sehingga cukup colok listrik dan langsung bisa dipakai setelah aktivasi.
+          </p>
+          <a
+            href={waUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-7 inline-flex items-center justify-center gap-2 bg-[#15803D] hover:bg-[#166534] text-white font-bold text-sm px-5 py-3 rounded-lg transition-colors"
+          >
+            <WhatsAppIcon class="w-4 h-4" />
+            <span>Tanya Ketersediaan di Depok</span>
+          </a>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4" data-stagger>
+          {depokBenefits.map((benefit) => (
+            <div data-reveal class="rounded-2xl border border-slate-200 bg-[#F5F8FC] p-5">
+              <div class="w-8 h-8 rounded-lg bg-brand-50 border border-brand-100 flex items-center justify-center text-[#003585] mb-4">
+                <svg class="w-4 h-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 10.5l3.2 3.2L15 7" />
+                </svg>
+              </div>
+              <h3 class="text-base font-extrabold text-[#003585] tracking-tight">{benefit.title}</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">{benefit.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Installation steps -->
+  <section class="bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-9" data-reveal>
+        <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+          03 · Alur Pemasangan
+        </p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+          Cek sinyal dulu. Bayar kalau sudah cocok.
+        </h2>
+      </div>
+
+      <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" data-stagger>
+        {installationSteps.map((step) => (
+          <li data-reveal class="rounded-2xl bg-white border border-slate-200 p-5">
+            <span class="text-xs font-extrabold text-[#0F7359] tabular-nums">{step.num}</span>
+            <h3 class="mt-2 text-base font-extrabold text-[#003585] tracking-tight leading-snug">{step.title}</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">{step.description}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <!-- Paket -->
+  <section id="paket-depok" class="bg-white py-16 sm:py-20 border-b border-slate-200 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10" data-reveal>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            04 · Paket &amp; Harga
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+            Paket XL SATU FWA untuk warga Depok.
+          </h2>
+        </div>
+        <a href="/paket/" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
+          Detail perbandingan ↗
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center" data-stagger>
+        {homePackages.map((pkg) => (
+          <PackageCard pkg={pkg} source="area-depok" areaName="Kota Depok" />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6" data-reveal>
+      <div class="mb-8">
+        <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+          05 · Pertanyaan Umum
+        </p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+          Pertanyaan seputar pasang WiFi di Depok.
+        </h2>
+      </div>
+      <FaqAccordion items={hubFaqs} />
+    </div>
+  </section>
+
+  <!-- Area lain -->
+  <section class="bg-white py-12 border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+        <h2 class="text-[11px] font-bold uppercase tracking-wider text-slate-600">
+          Area layanan di sekitar Depok
+        </h2>
+        <a href="/area/" class="text-xs font-bold text-[#003585] hover:text-[#005CA1]">
+          Lihat semua area Jabodetabek →
+        </a>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        {[
+          { href: '/area/bogor/', label: 'Kota & Kab. Bogor' },
+          { href: '/area/tangerang-selatan/', label: 'Tangerang Selatan' },
+          { href: '/area/jakarta-selatan/', label: 'Jakarta Selatan' },
+          { href: '/area/bekasi/', label: 'Kota & Kab. Bekasi' },
+        ].map((other) => (
+          <a
+            href={other.href}
+            class="px-3.5 py-2 rounded-lg bg-[#F5F8FC] border border-slate-200 hover:border-[#003585] text-xs sm:text-sm font-semibold text-slate-700 hover:text-[#003585] transition-colors"
+          >
+            {other.label}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

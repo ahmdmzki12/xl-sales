@@ -1,11 +1,54 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { areas } from '../../data/areas';
+import { depokKelurahanCount, depokKecamatan, getDepokKecamatanPath } from '../../data/depok';
+import {
+  getJakselKecamatanPath,
+  jakselKelurahanCount,
+  jakselKecamatan,
+} from '../../data/jakarta-selatan';
 import { buildWhatsAppUrl, siteConfig } from '../../data/site';
+
+const siteOrigin = Astro.site ?? new URL('https://wifixl.id');
+const pageTitle = 'Area Layanan XL SATU FWA Jabodetabek & 21 Kecamatan Depok–Jaksel';
+const pageDescription =
+  'Cari area pemasangan WiFi XL SATU FWA di Jabodetabek: DKI Jakarta, Bogor, Depok (11 kecamatan), Jakarta Selatan (10 kecamatan), Tangerang, Tangsel, Bekasi, dan kawasan populer. Cek sinyal via WhatsApp.';
 
 const jakartaAreas = areas.filter((a) => a.group === 'Jakarta');
 const bodetabekAreas = areas.filter((a) => a.group === 'Bodetabek');
 const kawasanAreas = areas.filter((a) => a.group === 'Kawasan');
+
+const depokSilo = {
+  hubPath: '/area/depok/',
+  hubLinkText: `Lihat halaman Kota Depok (${depokKecamatan.length} kecamatan & ${depokKelurahanCount} kelurahan) →`,
+  entries: depokKecamatan.map((kec) => ({
+    name: kec.name,
+    href: getDepokKecamatanPath(kec.slug),
+    slug: kec.slug,
+    city: 'depok',
+    kodePos: kec.kodePos,
+    tagline: kec.tagline,
+    character: kec.character,
+    popularUseCase: kec.popularUseCase,
+    kelurahan: kec.kelurahan,
+  })),
+};
+
+const jakselSilo = {
+  hubPath: '/area/jakarta-selatan/',
+  hubLinkText: `Lihat halaman Jakarta Selatan (${jakselKecamatan.length} kecamatan & ${jakselKelurahanCount} kelurahan) →`,
+  entries: jakselKecamatan.map((kec) => ({
+    name: kec.name,
+    href: getJakselKecamatanPath(kec.slug),
+    slug: kec.slug,
+    city: 'jakarta selatan',
+    kodePos: kec.kodePos,
+    tagline: kec.tagline,
+    character: kec.character,
+    popularUseCase: kec.popularUseCase,
+    kelurahan: kec.kelurahan,
+  })),
+};
 
 const regionGroups = [
   {
@@ -14,6 +57,7 @@ const regionGroups = [
     subtitle: 'Jakarta Selatan, Barat, Timur, Pusat & Utara',
     items: jakartaAreas,
     defaultOpen: true,
+    silo: null,
   },
   {
     id: 'bodetabek',
@@ -21,6 +65,23 @@ const regionGroups = [
     subtitle: 'Kota & Kabupaten di sekitar Jakarta',
     items: bodetabekAreas,
     defaultOpen: false,
+    silo: null,
+  },
+  {
+    id: 'depok',
+    title: 'Kecamatan di Kota Depok',
+    subtitle: '11 kecamatan · Beji, Pancoran Mas, Sukmajaya, Cimanggis, Tapos, Sawangan, Bojongsari, Cilodong, Cipayung, Cinere & Limo',
+    items: [],
+    defaultOpen: false,
+    silo: depokSilo,
+  },
+  {
+    id: 'jaksel',
+    title: 'Kecamatan di Jakarta Selatan',
+    subtitle: '10 kecamatan · Cilandak, Kebayoran Baru, Kebayoran Lama, Jagakarsa, Mampang Prapatan, Pancoran, Pasar Minggu, Pesanggrahan, Setiabudi & Tebet',
+    items: [],
+    defaultOpen: false,
+    silo: jakselSilo,
   },
   {
     id: 'kawasan',
@@ -28,15 +89,61 @@ const regionGroups = [
     subtitle: 'Area kampus, cluster perumahan & pusat bisnis dengan permintaan tinggi',
     items: kawasanAreas,
     defaultOpen: false,
+    silo: null,
+  },
+];
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    url: new URL('/area/', siteOrigin).href,
+    name: pageTitle,
+    description: pageDescription,
+    inLanguage: 'id-ID',
+    isPartOf: { '@type': 'WebSite', name: siteConfig.brandName, url: new URL('/', siteOrigin).href },
+    mainEntity: {
+      '@type': 'ItemList',
+      name: 'Area layanan XL SATU FWA Jabodetabek',
+      itemListElement: [
+        ...areas.map((area, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: area.name,
+          url: new URL(`/area/${area.slug}/`, siteOrigin).href,
+        })),
+        ...depokKecamatan.map((item, index) => ({
+          '@type': 'ListItem',
+          position: areas.length + index + 1,
+          name: `Kecamatan ${item.name}, Depok`,
+          url: new URL(getDepokKecamatanPath(item.slug), siteOrigin).href,
+        })),
+        ...jakselKecamatan.map((item, index) => ({
+          '@type': 'ListItem',
+          position: areas.length + depokKecamatan.length + index + 1,
+          name: `Kecamatan ${item.name}, Jakarta Selatan`,
+          url: new URL(getJakselKecamatanPath(item.slug), siteOrigin).href,
+        })),
+      ],
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: new URL('/', siteOrigin).href },
+      { '@type': 'ListItem', position: 2, name: 'Area Jabodetabek', item: new URL('/area/', siteOrigin).href },
+    ],
   },
 ];
 ---
 
 <BaseLayout
-  title={`Area Layanan XL SATU FWA Jabodetabek | ${siteConfig.brandName}`}
-  description={`Cari dan cek jangkauan pemasangan WiFi terdekat XL SATU FWA di DKI Jakarta (Selatan, Barat, Timur, Pusat, Utara), Bogor, Depok, Tangerang, Tangsel, Bekasi, dan ${kawasanAreas.length} kawasan populer.`}
-  canonicalPath="/area"
+  title={pageTitle}
+  description={pageDescription}
+  canonicalPath="/area/"
   source="direktori-area"
+  structuredData={structuredData}
 >
   <section class="relative overflow-hidden bg-gradient-to-br from-[#003585] via-[#005CA1] to-[#006FAE] text-white pt-28 sm:pt-32 pb-14 sm:pb-16">
     <img
@@ -59,7 +166,7 @@ const regionGroups = [
         Area Layanan Jabodetabek
       </h1>
       <p class="mt-3 text-sm sm:text-base text-blue-50/90 max-w-2xl leading-relaxed">
-        Pilih wilayah utama di bawah untuk melihat pecahan kota dan kecamatannya, atau ketik langsung nama daerah kamu.
+        Pilih wilayah utama di bawah untuk melihat kota dan kecamatannya, atau ketik langsung nama daerah kamu. Khusus Kota Depok (11 kecamatan) dan Jakarta Selatan (10 kecamatan), tersedia halaman khusus per kecamatan dan kelurahan.
       </p>
 
       <!-- Instant search box -->
@@ -82,9 +189,26 @@ const regionGroups = [
           <input
             id="area-search"
             type="search"
-            placeholder="Cari kota atau kecamatan (contoh: Tebet, BSD, Cikarang, Margonda)..."
+            placeholder="Cari kota, kecamatan, atau kelurahan (contoh: Beji, Cilandak, Harjamukti)..."
             class="w-full rounded-xl bg-white text-slate-900 placeholder:text-slate-400 pl-11 pr-4 py-3.5 text-sm shadow-lg shadow-black/15 focus:outline-none focus:ring-2 focus:ring-[#3DE0B7]"
           />
+        </div>
+        <div class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-semibold text-blue-50">
+          <a
+            href="/area/depok/"
+            class="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/25 px-3 py-1.5 hover:bg-white/20 transition-colors"
+          >
+            <span>Kota Depok · 11 kecamatan</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a
+            href="/area/jakarta-selatan/"
+            class="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/25 px-3 py-1.5 hover:bg-white/20 transition-colors"
+          >
+            <span>Jakarta Selatan · 10 kecamatan</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <span class="text-blue-100/80">atau ketik nama kelurahan di kolom pencarian.</span>
         </div>
       </div>
     </div>
@@ -111,7 +235,7 @@ const regionGroups = [
                     {group.title}
                   </span>
                   <span class="px-2.5 py-0.5 rounded-full bg-brand-50 text-[#003585] text-[11px] font-bold">
-                    {group.items.length} wilayah
+                    {group.silo ? `${group.silo.entries.length} kecamatan` : `${group.items.length} wilayah`}
                   </span>
                 </div>
                 <p class="text-xs sm:text-sm text-slate-600 mt-1">{group.subtitle}</p>
@@ -134,7 +258,49 @@ const regionGroups = [
           <div id={`region-panel-${group.id}`} class="region-panel">
             <div class="overflow-hidden">
               <div class="border-t border-slate-200 divide-y divide-slate-100">
-                {group.items.map((area) => {
+                {group.silo ? (
+                  <>
+                    {group.silo.entries.map((kec) => {
+                      const searchIndex = `kecamatan ${kec.name} ${kec.slug} ${kec.city} ${kec.kodePos} ${kec.tagline} ${kec.character} ${kec.popularUseCase} ${kec.kelurahan
+                        .map((kel) => `${kel.name} ${kel.kodePos}`)
+                        .join(' ')}`.toLowerCase();
+                      return (
+                        <div class="area-row" data-search={searchIndex}>
+                          <div class="px-5 sm:px-7 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-[#F8FAFD] transition-colors">
+                            <div class="min-w-0">
+                              <a
+                                href={kec.href}
+                                class="text-base font-extrabold text-[#003585] hover:text-[#005CA1] transition-colors"
+                              >
+                                Kecamatan {kec.name}
+                              </a>
+                              <p class="text-xs text-slate-600 mt-0.5">
+                                {kec.kelurahan.length} kelurahan · {kec.tagline}
+                              </p>
+                              <p class="text-[11px] text-slate-500 mt-0.5">
+                                {kec.kelurahan.map((kel) => kel.name).join(', ')}
+                              </p>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-2 shrink-0">
+                              <a
+                                href={kec.href}
+                                class="px-3 py-1.5 rounded-lg bg-[#003585] hover:bg-[#004799] text-white text-xs font-bold transition-colors"
+                              >
+                                Detail →
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      );
+                    })}
+                    <div class="px-5 sm:px-7 py-3.5 bg-[#F8FAFD] text-xs font-semibold text-slate-600">
+                      <a href={group.silo.hubPath} class="font-bold text-[#003585] hover:text-[#005CA1]">
+                        {group.silo.hubLinkText}
+                      </a>
+                    </div>
+                  </>
+                ) : (
+                group.items.map((area) => {
                   const searchIndex = `${area.name} ${area.shortName} ${area.kecamatanList.join(' ')} ${area.popularUseCase}`.toLowerCase();
                   return (
                     <div class="area-row" data-search={searchIndex} data-sub-open="false">
@@ -205,7 +371,8 @@ const regionGroups = [
                       </div>
                     </div>
                   );
-                })}
+                })
+                )}
               </div>
             </div>
           </div>

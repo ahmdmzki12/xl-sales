@@ -10,10 +10,13 @@ import { faqs } from '../../data/faqs';
 import { buildDefaultWaMessage, buildWhatsAppUrl, siteConfig } from '../../data/site';
 
 export function getStaticPaths() {
-  return areas.map((area) => ({
-    params: { slug: area.slug },
-    props: { area },
-  }));
+  // Kota Depok & Jakarta Selatan punya silo kecamatan sendiri di /area/depok/ dan /area/jakarta-selatan/.
+  return areas
+    .filter((area) => area.slug !== 'depok' && area.slug !== 'jakarta-selatan')
+    .map((area) => ({
+      params: { slug: area.slug },
+      props: { area },
+    }));
 }
 
 interface Props {

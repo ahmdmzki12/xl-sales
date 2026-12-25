@@ -1,0 +1,515 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import FaqAccordion from '../../../components/FaqAccordion.astro';
+import PackageCard from '../../../components/PackageCard.astro';
+import WhatsAppIcon from '../../../components/WhatsAppIcon.astro';
+import {
+  depokKecamatan,
+  getDepokKecamatanPath,
+  getNearbyDepokKecamatan,
+  type DepokKecamatan,
+} from '../../../data/depok';
+import { guides } from '../../../data/guides';
+import {
+  buildPackagePriceAnswer,
+  formatPriceNumber,
+  homePackages,
+  monthlyPackage,
+} from '../../../data/packages';
+import { buildWhatsAppUrl, siteConfig } from '../../../data/site';
+
+export function getStaticPaths() {
+  return depokKecamatan.map((kecamatan) => ({
+    params: { kecamatan: kecamatan.slug },
+    props: { kecamatan },
+  }));
+}
+
+interface Props {
+  kecamatan: DepokKecamatan;
+}
+
+const { kecamatan } = Astro.props;
+const siteOrigin = Astro.site ?? new URL('https://wifixl.id');
+const canonicalPath = `/area/depok/${kecamatan.slug}/`;
+const canonicalUrl = new URL(canonicalPath, siteOrigin).href;
+const kelurahanCount = kecamatan.kelurahan.length;
+const nearby = getNearbyDepokKecamatan(kecamatan);
+
+const heroWaUrl = buildWhatsAppUrl(
+  `Halo Mas ${siteConfig.salesName}, saya mau cek jaringan XL SATU FWA di Kecamatan ${kecamatan.name}, Kota Depok. Alamat saya: `,
+);
+
+const localFaqs = [
+  ...kecamatan.faqs,
+  {
+    question: `Berapa harga paket WiFi XL SATU FWA di Kecamatan ${kecamatan.name}?`,
+    answer: buildPackagePriceAnswer(),
+  },
+];
+
+const relatedGuides = ['wifi-tanpa-kabel-kos-apartemen', 'wifi-tanpa-kabel-cluster-baru', 'cara-cek-sinyal-dan-daftar']
+  .map((slug) => guides.find((guide) => guide.slug === slug))
+  .filter((guide): guide is (typeof guides)[number] => Boolean(guide));
+
+const provider = {
+  '@type': 'LocalBusiness',
+  '@id': new URL('/#localbusiness', siteOrigin).href,
+  name: siteConfig.brandName,
+  url: new URL('/', siteOrigin).href,
+  telephone: `+${siteConfig.whatsappNumber}`,
+  logo: new URL('/icon-512.png', siteOrigin).href,
+  image: new URL('/og-image.jpg', siteOrigin).href,
+};
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': `${canonicalUrl}#webpage`,
+    url: canonicalUrl,
+    name: kecamatan.metaTitle,
+    description: kecamatan.metaDescription,
+    inLanguage: 'id-ID',
+    isPartOf: { '@type': 'WebSite', name: siteConfig.brandName, url: new URL('/', siteOrigin).href },
+    about: {
+      '@type': 'AdministrativeArea',
+      name: `Kecamatan ${kecamatan.name}`,
+      containedInPlace: {
+        '@type': 'City',
+        name: 'Kota Depok',
+        containedInPlace: { '@type': 'State', name: 'Jawa Barat' },
+      },
+    },
+    mainEntity: { '@id': `${canonicalUrl}#service` },
+    breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${canonicalUrl}#service`,
+    name: `Pasang WiFi XL SATU FWA Kecamatan ${kecamatan.name}, Depok`,
+    serviceType: 'Pemasangan WiFi XL SATU FWA (Fixed Wireless Access)',
+    description: kecamatan.metaDescription,
+    url: canonicalUrl,
+    provider,
+    areaServed: [
+      {
+        '@type': 'AdministrativeArea',
+        name: `Kecamatan ${kecamatan.name}`,
+        containedInPlace: {
+          '@type': 'City',
+          name: 'Kota Depok',
+          containedInPlace: { '@type': 'State', name: 'Jawa Barat' },
+        },
+      },
+      ...kecamatan.kelurahan.map((kelurahan) => ({
+        '@type': 'AdministrativeArea',
+        name: `Kelurahan ${kelurahan.name}`,
+        containedInPlace: { '@type': 'AdministrativeArea', name: `Kecamatan ${kecamatan.name}` },
+      })),
+    ],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: `Paket XL SATU FWA Kecamatan ${kecamatan.name}`,
+      itemListElement: homePackages.map((pkg) => ({
+        '@type': 'Offer',
+        name: pkg.name,
+        price: pkg.priceTotal,
+        priceCurrency: 'IDR',
+        availability: 'https://schema.org/InStock',
+        url: canonicalUrl,
+      })),
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: localFaqs.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    '@id': `${canonicalUrl}#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: new URL('/', siteOrigin).href },
+      { '@type': 'ListItem', position: 2, name: 'Area Jabodetabek', item: new URL('/area/', siteOrigin).href },
+      { '@type': 'ListItem', position: 3, name: 'Kota Depok', item: new URL('/area/depok/', siteOrigin).href },
+      {
+        '@type': 'ListItem',
+        position: 4,
+        name: `Kecamatan ${kecamatan.name}`,
+        item: canonicalUrl,
+      },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={kecamatan.metaTitle}
+  description={kecamatan.metaDescription}
+  canonicalPath={canonicalPath}
+  source={`area-depok-${kecamatan.slug}`}
+  areaName={`Kecamatan ${kecamatan.name}, Depok`}
+  structuredData={structuredData}
+>
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#003585] via-[#005CA1] to-[#006FAE] text-white pt-28 sm:pt-32 pb-14 sm:pb-16">
+    <img
+      src="/hero-bg.webp"
+      alt=""
+      aria-hidden="true"
+      width="1280"
+      height="720"
+      class="absolute inset-0 w-full h-full object-cover object-center mix-blend-screen opacity-45 pointer-events-none select-none"
+      loading="eager"
+      decoding="async"
+    />
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6">
+      <nav class="flex flex-wrap items-center gap-y-1 text-[11px] text-blue-100 mb-5" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-white transition-colors">Beranda</a>
+        <span class="mx-2">/</span>
+        <a href="/area/" class="hover:text-white transition-colors">Area Jabodetabek</a>
+        <span class="mx-2">/</span>
+        <a href="/area/depok/" class="hover:text-white transition-colors">Kota Depok</a>
+        <span class="mx-2">/</span>
+        <span class="text-white font-semibold">Kecamatan {kecamatan.name}</span>
+      </nav>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 hero-enter">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/12 border border-white/20 text-[11px] font-semibold uppercase tracking-wider text-white mb-5">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#3DE0B7]"></span>
+            <span>{kecamatan.popularUseCase}</span>
+          </div>
+          <h1 class="text-3xl sm:text-4xl lg:text-[44px] font-extrabold tracking-tight leading-[1.08] text-white text-balance">
+            Pasang WiFi XL SATU FWA di Kecamatan {kecamatan.name}, Depok.
+          </h1>
+          <p class="mt-4 text-sm sm:text-base text-blue-50/90 leading-relaxed max-w-xl">
+            {kecamatan.summary}
+          </p>
+
+          <div class="mt-7 flex flex-wrap items-center gap-4">
+            <a
+              href={heroWaUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 bg-white hover:bg-blue-50 text-[#003585] font-extrabold text-sm px-5 py-3 rounded-lg shadow-lg shadow-black/15 transition-colors"
+            >
+              <WhatsAppIcon class="w-4 h-4 text-wa-500" />
+              <span>Cek Sinyal {kecamatan.name}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#paket" class="text-sm font-semibold text-white/90 hover:text-white transition-colors">
+              Lihat paket ↓
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 hero-enter-delay">
+          <div class="rounded-2xl border border-white/20 bg-white text-slate-900 overflow-hidden shadow-2xl shadow-black/25">
+            <div class="px-5 py-3.5 border-b border-slate-200 bg-surface flex items-center justify-between gap-3">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-600">Ringkasan Area</span>
+              <span class="text-[10px] font-bold text-[#0F7359]">5G Ready</span>
+            </div>
+            <dl class="divide-y divide-slate-200 text-sm">
+              <div class="px-5 py-3 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Kecamatan</dt>
+                <dd class="font-bold text-slate-900 text-right">{kecamatan.name}</dd>
+              </div>
+              <div class="px-5 py-3 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Kota</dt>
+                <dd class="font-bold text-slate-900 text-right">Depok, Jawa Barat</dd>
+              </div>
+              <div class="px-5 py-3 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Kelurahan</dt>
+                <dd class="font-bold text-slate-900 text-right">{kelurahanCount} kelurahan</dd>
+              </div>
+              <div class="px-5 py-3 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Kode Pos</dt>
+                <dd class="font-bold text-slate-900 text-right tabular-nums">{kecamatan.kodePos}</dd>
+              </div>
+              <div class="px-5 py-3 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Paket Bulanan</dt>
+                <dd class="font-bold text-[#003585] tabular-nums">Rp{formatPriceNumber(monthlyPackage.priceTotal)}</dd>
+              </div>
+            </dl>
+            <div class="p-5 border-t border-slate-200 bg-white">
+              <a
+                href={heroWaUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 bg-[#15803D] hover:bg-[#166534] text-white font-bold text-sm px-5 py-3 rounded-lg transition-colors"
+              >
+                <WhatsAppIcon class="w-4 h-4" />
+                <span>Cek Sinyal via WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wilayah & kelurahan -->
+  <section id="wilayah" class="bg-white py-16 sm:py-20 border-b border-slate-200 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl mb-9" data-reveal>
+        <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+          01 · Wilayah &amp; Kelurahan
+        </p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+          Kelurahan di Kecamatan {kecamatan.name} yang bisa dicek sinyalnya.
+        </h2>
+        <p class="mt-3 text-sm sm:text-[15px] text-slate-600 leading-relaxed">{kecamatan.localNote}</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-7" data-reveal>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="text-base sm:text-lg font-extrabold text-[#003585]">
+              Daftar kelurahan di {kecamatan.name}
+            </h3>
+            <span class="text-[11px] font-semibold text-slate-600">
+              {kelurahanCount} kelurahan · kode pos {kecamatan.kodePos}
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" data-stagger>
+            {kecamatan.kelurahan.map((kelurahan) => {
+              const kelurahanWaUrl = buildWhatsAppUrl(
+                `Halo Mas ${siteConfig.salesName}, saya mau cek jaringan XL SATU FWA di Kelurahan ${kelurahan.name}, Kecamatan ${kecamatan.name}, Kota Depok. Alamat saya: `,
+              );
+              return (
+                <a
+                  data-reveal
+                  href={kelurahanWaUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Cek sinyal XL SATU FWA di Kelurahan ${kelurahan.name}, Kecamatan ${kecamatan.name}`}
+                  class="group rounded-xl border border-slate-200 bg-[#F5F8FC] hover:border-[#003585] hover:bg-brand-50 px-4 py-3.5 flex items-center justify-between gap-3 transition-colors"
+                >
+                  <div class="min-w-0">
+                    <span class="block text-[10px] font-bold uppercase tracking-wider text-slate-500">Kelurahan</span>
+                    <h4 class="text-sm sm:text-[15px] font-extrabold text-[#003585] leading-snug">{kelurahan.name}</h4>
+                    <p class="mt-0.5 text-[11px] font-medium text-slate-600 tabular-nums">Kode pos {kelurahan.kodePos}</p>
+                  </div>
+                  <span class="text-[11px] font-extrabold text-[#003585] inline-flex items-center gap-1 shrink-0">
+                    <span class="hidden sm:inline">Cek sinyal</span>
+                    <span aria-hidden="true" class="group-hover:translate-x-0.5 transition-transform">→</span>
+                  </span>
+                </a>
+              );
+            })}
+          </div>
+          <p class="mt-3 text-xs leading-relaxed text-slate-500">
+            Klik kelurahan untuk mengirim pesan cek sinyal via WhatsApp. Ketersediaan pemasangan mengikuti hasil pengecekan kualitas sinyal di alamat lengkap.
+          </p>
+        </div>
+
+        <aside class="lg:col-span-5 space-y-4" data-reveal>
+          <div class="rounded-2xl bg-[#F5F8FC] border border-slate-200 p-5 sm:p-6">
+            <h3 class="text-base font-extrabold text-[#003585]">
+              Titik &amp; kawasan yang sering dicek di {kecamatan.name}
+            </h3>
+            <ul class="mt-3 divide-y divide-slate-200">
+              {kecamatan.localAreas.map((area) => (
+                <li class="py-2.5 flex items-start justify-between gap-3">
+                  <span class="text-sm font-bold text-slate-900">{area.name}</span>
+                  <span class="text-xs text-slate-600 text-right leading-snug">{area.note}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div class="rounded-2xl bg-[#F0FDF4] border border-[#BBE5D5] p-5 sm:p-6">
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#0F7359]" aria-hidden="true"></span>
+              <h3 class="text-[11px] font-extrabold uppercase tracking-wider text-[#0F7359]">
+                Catatan sinyal di {kecamatan.name}
+              </h3>
+            </div>
+            <p class="mt-3 text-sm text-slate-700 leading-relaxed">{kecamatan.signalNote}</p>
+            <a
+              href={heroWaUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-4 inline-flex items-center gap-1.5 text-xs font-extrabold text-[#003585] hover:text-[#005CA1] transition-colors"
+            >
+              <span>Kirim share location via WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use cases -->
+  <section class="bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl mb-9" data-reveal>
+        <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+          02 · Kebutuhan Lokal
+        </p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+          Cocok untuk hunian dan usaha di {kecamatan.name}.
+        </h2>
+        <p class="mt-3 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
+          Bukan hanya untuk satu jenis properti. Berikut kebutuhan yang paling sering kami temui di Kecamatan {kecamatan.name}:
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5" data-stagger>
+        {kecamatan.useCases.map((useCase, index) => (
+          <article data-reveal class="rounded-2xl bg-white border border-slate-200 p-6 shadow-xs">
+            <span class="text-xs font-extrabold text-[#0F7359] tabular-nums">
+              {String(index + 1).padStart(2, '0')}
+            </span>
+            <h3 class="mt-2 text-lg font-extrabold text-[#003585] tracking-tight leading-snug">
+              {useCase.title}
+            </h3>
+            <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">{useCase.description}</p>
+          </article>
+        ))}
+      </div>
+
+      <div
+        data-reveal
+        class="mt-8 rounded-2xl bg-white border border-slate-200 px-5 py-5 sm:px-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+      >
+        <div>
+          <p class="text-sm font-extrabold text-[#003585]">Belum yakin paket mana yang pas untuk properti di {kecamatan.name}?</p>
+          <p class="mt-1 text-xs sm:text-sm text-slate-600">
+            Ceritakan jumlah penghuni atau perangkat yang akan memakai WiFi. Kami bantu rekomendasikan paket 50 atau 100 Mbps.
+          </p>
+        </div>
+        <a
+          href={heroWaUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 bg-[#15803D] hover:bg-[#166534] text-white font-bold text-sm px-5 py-3 rounded-lg transition-colors shrink-0"
+        >
+          <WhatsAppIcon class="w-4 h-4" />
+          <span>Konsultasi via WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paket -->
+  <section id="paket" class="bg-white py-16 sm:py-20 border-b border-slate-200 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10" data-reveal>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            03 · Paket &amp; Harga
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+            Paket XL SATU FWA untuk Kecamatan {kecamatan.name}.
+          </h2>
+        </div>
+        <a href="/paket" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
+          Detail perbandingan ↗
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center" data-stagger>
+        {homePackages.map((pkg) => (
+          <PackageCard pkg={pkg} source={`area-depok-${kecamatan.slug}`} areaName={`Kecamatan ${kecamatan.name}, Depok`} />
+        ))}
+      </div>
+      <p class="mt-5 text-xs text-slate-600">
+        *Pembayaran dilakukan di awal sebelum proses pemasangan. Harga sudah termasuk PPN, sewa modem, dan gratis biaya pemasangan selama periode promo.
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6" data-reveal>
+      <div class="mb-8">
+        <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+          04 · Pertanyaan Umum
+        </p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+          Pertanyaan seputar WiFi di Kecamatan {kecamatan.name}.
+        </h2>
+      </div>
+      <FaqAccordion items={localFaqs} />
+      <p class="mt-5 text-xs sm:text-sm text-slate-600">
+        Masih ada pertanyaan soal alamat spesifik di {kecamatan.name}?{' '}
+        <a href={heroWaUrl} target="_blank" rel="noopener noreferrer" class="font-bold text-[#003585] hover:text-[#005CA1] underline underline-offset-2">
+          Tanya langsung via WhatsApp
+        </a>
+        .
+      </p>
+    </div>
+  </section>
+
+  <!-- Kecamatan sekitar -->
+  <section class="bg-white py-14 sm:py-16 border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
+      <div class="flex flex-wrap items-end justify-between gap-3 mb-6">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            05 · Kecamatan Sekitar
+          </p>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-[#003585] tracking-tight">
+            Layanan WiFi di kecamatan lain dekat {kecamatan.name}.
+          </h2>
+        </div>
+        <a href="/area/depok/" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
+          Semua 11 kecamatan Depok →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {nearby.map((item) => (
+          <a
+            href={getDepokKecamatanPath(item.slug)}
+            class="group rounded-2xl bg-[#F5F8FC] border border-slate-200 hover:border-[#005CA1]/60 p-5 transition-colors"
+          >
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#0F7359]">Kec. {item.name}</span>
+            <h3 class="mt-1.5 text-base font-extrabold text-[#003585] group-hover:text-[#005CA1] tracking-tight">
+              WiFi XL SATU FWA {item.name}
+            </h3>
+            <p class="mt-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed">{item.tagline}.</p>
+            <span class="mt-3 inline-flex items-center gap-1 text-xs font-extrabold text-[#003585]">
+              <span>Lihat halaman</span>
+              <span aria-hidden="true" class="group-hover:translate-x-0.5 transition-transform">→</span>
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Panduan -->
+  <section class="bg-[#F5F8FC] py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <h2 class="text-base sm:text-lg font-extrabold text-[#003585]">Panduan sebelum pasang</h2>
+        <a href="/panduan" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1]">
+          Semua panduan →
+        </a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        {relatedGuides.map((guide) => (
+          <a
+            href={`/panduan/${guide.slug}`}
+            class="rounded-xl bg-white border border-slate-200 hover:border-[#005CA1]/50 p-4 transition-colors"
+          >
+            <span class="text-[11px] font-bold text-[#0F7359]">{guide.category}</span>
+            <h3 class="mt-1 text-sm font-extrabold text-[#003585] leading-snug">{guide.title}</h3>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -17,7 +17,7 @@ export const areas: AreaInfo[] = [
     name: 'Jakarta Selatan',
     shortName: 'Jaksel',
     group: 'Jakarta',
-    summary: 'Layanan pasang WiFi XL Wireless untuk rumah, apartemen, kos, dan kantor kecil di Jakarta Selatan.',
+    summary: 'Layanan pasang WiFi XL SATU FWA untuk rumah, apartemen, kos, dan kantor kecil di 10 kecamatan Jakarta Selatan.',
     localNote:
       'Banyak penghuni kos eksklusif dan apartemen di Jaksel memilih WiFi Wireless karena tidak perlu izin tarik kabel baru dari pengelola gedung.',
     kecamatanList: [
@@ -33,9 +33,9 @@ export const areas: AreaInfo[] = [
       'Pesanggrahan',
     ],
     popularUseCase: 'Kos, apartemen, WFH & rumah tinggal',
-    metaTitle: 'Pasang XL SATU FWA Jakarta Selatan | Cek Sinyal via WA',
+    metaTitle: 'Pasang WiFi XL SATU FWA Jakarta Selatan | 10 Kecamatan & Cek Sinyal',
     metaDescription:
-      'Cari XL SATU FWA di Jakarta Selatan? Cek ketersediaan sinyal di Tebet, Cilandak, Kebayoran, Pasar Minggu, Jagakarsa & sekitarnya langsung via WhatsApp.',
+      'Cek sinyal XL SATU FWA di 10 kecamatan Jakarta Selatan: Cilandak, Kebayoran Baru, Tebet, Setiabudi, Pasar Minggu, Jagakarsa & lainnya. Gratis via WhatsApp.',
   },
   {
     slug: 'jakarta-barat',
@@ -159,11 +159,11 @@ export const areas: AreaInfo[] = [
     name: 'Kota Depok',
     shortName: 'Depok',
     group: 'Bodetabek',
-    summary: 'Pemasangan WiFi XL Wireless cepat untuk rumah, kos mahasiswa, dan UMKM di seluruh Depok.',
+    summary: 'Pemasangan WiFi XL SATU FWA cepat untuk rumah, kos mahasiswa, cluster, dan UMKM di 11 kecamatan Kota Depok.',
     localNote:
-      'Area kampus Margonda/Beji hingga perumahan di Sawangan dan Cimanggis bisa langsung dicek sinyalnya gratis lewat chat WhatsApp.',
+      'Pilih kecamatan di halaman Kota Depok untuk melihat kelurahan, area populer, catatan sinyal, dan paket yang cocok di wilayahmu.',
     kecamatanList: [
-      'Beji / Margonda',
+      'Beji',
       'Pancoran Mas',
       'Sukmajaya',
       'Cimanggis',
@@ -175,10 +175,10 @@ export const areas: AreaInfo[] = [
       'Cinere',
       'Limo',
     ],
-    popularUseCase: 'Kos mahasiswa, rumah & UMKM',
-    metaTitle: 'Pasang WiFi XL Wireless Depok | Cek Sinyal Margonda – Sawangan',
+    popularUseCase: 'Kos mahasiswa, rumah, cluster & UMKM',
+    metaTitle: 'Pasang WiFi XL SATU FWA Depok | 11 Kecamatan & Cek Sinyal',
     metaDescription:
-      'Mau pasang XL SATU FWA di Depok? Cek jaringan area Beji, Margonda, Pancoran Mas, Sukmajaya, Cimanggis, Sawangan & Cinere lewat WhatsApp.',
+      'Cek sinyal XL SATU FWA di 11 kecamatan Kota Depok: Beji, Pancoran Mas, Sukmajaya, Cimanggis, Tapos, Sawangan, Cinere & lainnya. Gratis via WhatsApp.',
   },
   {
     slug: 'tangerang',
@@ -253,48 +253,6 @@ export const areas: AreaInfo[] = [
       'Layanan XL SATU FWA area Kota Bekasi, Jatiasih, Pondok Gede, Tambun, Cibitung & Cikarang. Cek jaringan gratis lewat WhatsApp.',
   },
   // Kawasan & Kecamatan Populer (Hyperlocal SEO)
-  {
-    slug: 'margonda-depok',
-    name: 'Margonda & Beji (Depok)',
-    shortName: 'Margonda',
-    group: 'Kawasan',
-    summary: 'Pemasangan XL SATU FWA tanpa tarik kabel untuk kos mahasiswa, apartemen, dan kafe sekitar Margonda & Beji.',
-    localNote:
-      'Kawasan kampus UI/Margonda sangat banyak kos dan apartemen yang tidak mengizinkan bor tembok — koneksi wireless 5G jadi pilihan paling praktis.',
-    kecamatanList: ['Beji', 'Margonda Raya', 'Pondok Cina', 'Kukusan', 'Kemiri Muka', 'Tanah Baru'],
-    popularUseCase: 'Kos mahasiswa, apartemen & kafe',
-    metaTitle: 'Pasang WiFi Tanpa Kabel Margonda & Beji Depok | XL SATU FWA',
-    metaDescription:
-      'Cari WiFi cepat tanpa bor tembok di Margonda, Beji, Kukusan & Pondok Cina Depok? Cek sinyal XL SATU FWA 5G gratis via WhatsApp.',
-  },
-  {
-    slug: 'cilandak',
-    name: 'Cilandak (Jaksel)',
-    shortName: 'Cilandak',
-    group: 'Kawasan',
-    summary: 'Layanan pasang XL SATU FWA untuk rumah tinggal, kos eksklusif, dan kantor kecil di kawasan Cilandak.',
-    localNote:
-      'Cocok untuk hunian sekitar Fatmawati, Cipete, dan Lebak Bulus yang membutuhkan internet stabil untuk WFH tanpa menunggu jadwal tarik kabel.',
-    kecamatanList: ['Cilandak Barat', 'Cipete Selatan', 'Gandaria Selatan', 'Lebak Bulus', 'Pondok Labu'],
-    popularUseCase: 'Rumah tinggal, kos & WFH',
-    metaTitle: 'Pasang XL SATU FWA Cilandak & Fatmawati Jaksel',
-    metaDescription:
-      'Cek jaringan XL SATU FWA tanpa tarik kabel di Cilandak Barat, Cipete, Lebak Bulus & Pondok Labu Jakarta Selatan. Gratis cek sinyal lewat WA.',
-  },
-  {
-    slug: 'tebet',
-    name: 'Tebet (Jaksel)',
-    shortName: 'Tebet',
-    group: 'Kawasan',
-    summary: 'Solusi internet rumah & usaha kuliner di Tebet dengan instalasi rapi tanpa tarik kabel fiber.',
-    localNote:
-      'Ideal untuk rumah lama, kos karyawan, hingga ruko usaha di Tebet Timur, Tebet Barat, dan Manggarai.',
-    kecamatanList: ['Tebet Barat', 'Tebet Timur', 'Menteng Dalam', 'Manggarai', 'Bukit Duri'],
-    popularUseCase: 'Kos karyawan, rumah & ruko kuliner',
-    metaTitle: 'Pasang XL SATU FWA Tebet Jakarta Selatan | Tanpa Tarik Kabel',
-    metaDescription:
-      'Mau pasang WiFi XL SATU FWA di Tebet Barat, Tebet Timur, Manggarai & Menteng Dalam? Cek sinyal 5G & promo terbaru lewat WhatsApp.',
-  },
   {
     slug: 'bsd-serpong',
     name: 'BSD Serpong (Tangsel)',
@@ -394,34 +352,6 @@ export const areas: AreaInfo[] = [
       'Pasang WiFi tanpa kabel di Kelapa Gading Barat, Timur, Pegangsaan Dua & Sunter. Cek jaringan XL SATU FWA gratis lewat WhatsApp.',
   },
   {
-    slug: 'pasar-minggu',
-    name: 'Pasar Minggu (Jaksel)',
-    shortName: 'Pasar Minggu',
-    group: 'Kawasan',
-    summary: 'Pemasangan XL SATU FWA untuk rumah tinggal, kos karyawan, dan ruko di Pasar Minggu.',
-    localNote:
-      'Praktis untuk area Pejaten, Ragunan, dan Tanjung Barat tanpa perlu ribet tarik kabel fiber.',
-    kecamatanList: ['Pasar Minggu', 'Pejaten Barat', 'Pejaten Timur', 'Ragunan', 'Tanjung Barat', 'Kebagusan'],
-    popularUseCase: 'Rumah tinggal, kos & kantor kecil',
-    metaTitle: 'Pasang XL SATU FWA Pasar Minggu, Pejaten & Ragunan Jaksel',
-    metaDescription:
-      'Cek sinyal XL SATU FWA di Pasar Minggu, Pejaten, Ragunan, Tanjung Barat & Kebagusan. WiFi 5G tanpa tarik kabel, include PPN.',
-  },
-  {
-    slug: 'jagakarsa',
-    name: 'Jagakarsa (Jaksel)',
-    shortName: 'Jagakarsa',
-    group: 'Kawasan',
-    summary: 'Internet rumah unlimited 50 & 100 Mbps untuk perumahan dan kos di area Jagakarsa.',
-    localNote:
-      'Banyak dipakai di kawasan Lenteng Agung, Srengseng Sawah, dan Ciganjur untuk rumah keluarga dan mahasiswa.',
-    kecamatanList: ['Jagakarsa', 'Lenteng Agung', 'Srengseng Sawah', 'Ciganjur', 'Cipedak', 'Tanjung Barat'],
-    popularUseCase: 'Perumahan keluarga & kos mahasiswa',
-    metaTitle: 'Pasang XL SATU FWA Jagakarsa & Lenteng Agung Jaksel',
-    metaDescription:
-      'Layanan pasang WiFi XL SATU FWA di Jagakarsa, Lenteng Agung, Srengseng Sawah & Ciganjur. Cek sinyal gratis lewat WhatsApp.',
-  },
-  {
     slug: 'kebon-jeruk',
     name: 'Kebon Jeruk (Jakbar)',
     shortName: 'Kebon Jeruk',
@@ -491,91 +421,7 @@ export const areas: AreaInfo[] = [
     metaDescription:
       'Pasang WiFi XL SATU FWA tanpa tarik kabel di Ciputat, Ciputat Timur, Rempoa & Cirendeu Tangerang Selatan. Harga include PPN.',
   },
-  {
-    slug: 'sawangan',
-    name: 'Sawangan (Depok)',
-    shortName: 'Sawangan',
-    group: 'Kawasan',
-    summary: 'Solusi WiFi rumah unlimited untuk perumahan baru dan keluarga di Sawangan & Bojongsari.',
-    localNote:
-      'Cocok bagi penghuni cluster baru di Sawangan, Pengasinan, dan Bedahan yang belum terjangkau kabel fiber.',
-    kecamatanList: ['Sawangan', 'Sawangan Baru', 'Pengasinan', 'Bedahan', 'Bojongsari', 'Kedaung'],
-    popularUseCase: 'Cluster baru & rumah keluarga',
-    metaTitle: 'Pasang XL SATU FWA Sawangan & Bojongsari Depok',
-    metaDescription:
-      'Cek jaringan XL SATU FWA di Sawangan, Pengasinan, Bedahan & Bojongsari Depok. Solusi WiFi 5G tanpa tarik kabel fiber.',
-  },
   // 50 Tambahan Area Hyperlocal (Seluruh Jabodetabek)
-  {
-    slug: 'kebayoran-baru',
-    name: 'Kebayoran Baru (Jaksel)',
-    shortName: 'Kebayoran Baru',
-    group: 'Kawasan',
-    summary: 'Layanan pasang WiFi terdekat tanpa kabel fiber untuk hunian, kos, dan kantor kreatif di Kebayoran Baru.',
-    localNote:
-      'Sangat cocok untuk apartemen, rumah, hingga studio di sekitar Senopati, Blok M, dan Gandaria tanpa izin bor tembok.',
-    kecamatanList: ['Selong', 'Gunung', 'Melawai', 'Pulo', 'Petogogan', 'Gandaria Utara', 'Cipete Utara'],
-    popularUseCase: 'Apartemen, kos & studio kreatif',
-    metaTitle: 'Pasang WiFi Terdekat Kebayoran Baru & Senopati Jaksel | XL SATU FWA',
-    metaDescription:
-      'Cari pasang WiFi terdekat di Kebayoran Baru, Blok M, Senopati & Gandaria Utara? Cek sinyal XL SATU FWA 5G gratis lewat WhatsApp.',
-  },
-  {
-    slug: 'kebayoran-lama',
-    name: 'Kebayoran Lama (Jaksel)',
-    shortName: 'Kebayoran Lama',
-    group: 'Kawasan',
-    summary: 'Pasang WiFi rumah cepat tanpa tarik kabel di Kebayoran Lama, Permata Hijau, dan Pondok Pinang.',
-    localNote:
-      'Solusi praktis untuk rumah tinggal dan kontrakan sekitar Cidodol, Grogol Selatan, dan Cipulir yang butuh internet langsung aktif.',
-    kecamatanList: ['Kebayoran Lama Utara', 'Kebayoran Lama Selatan', 'Pondok Pinang', 'Cipulir', 'Grogol Utara', 'Grogol Selatan'],
-    popularUseCase: 'Rumah tinggal, kos & usaha',
-    metaTitle: 'Pasang WiFi Terdekat Kebayoran Lama & Permata Hijau Jaksel',
-    metaDescription:
-      'Layanan pasang XL SATU FWA terdekat di Kebayoran Lama, Cipulir, Pondok Pinang & Permata Hijau. Gratis biaya pemasangan & cek sinyal.',
-  },
-  {
-    slug: 'setiabudi',
-    name: 'Setiabudi & Kuningan (Jaksel)',
-    shortName: 'Setiabudi',
-    group: 'Kawasan',
-    summary: 'Internet wireless 5G praktis untuk apartemen, kos karyawan, dan kantor kecil di Setiabudi & Kuningan.',
-    localNote:
-      'Banyak penghuni apartemen dan kos di Karet Kuningan, Pasar Manggis, dan Menteng Atas memilih WiFi tanpa kabel agar instalasi cepat.',
-    kecamatanList: ['Setiabudi', 'Karet', 'Karet Semanggi', 'Karet Kuningan', 'Kuningan Timur', 'Menteng Atas', 'Pasar Manggis'],
-    popularUseCase: 'Apartemen, kos karyawan & kantor',
-    metaTitle: 'Pasang WiFi Terdekat Setiabudi & Kuningan Jaksel | XL SATU FWA',
-    metaDescription:
-      'Butuh pasang WiFi terdekat tanpa bor tembok di Setiabudi, Kuningan & Karet? Cek jaringan XL SATU FWA 50–100 Mbps via WhatsApp.',
-  },
-  {
-    slug: 'mampang-prapatan',
-    name: 'Mampang & Kemang (Jaksel)',
-    shortName: 'Mampang',
-    group: 'Kawasan',
-    summary: 'Pasang WiFi unlimited tanpa tarik kabel untuk rumah, kos, dan kafe di Mampang Prapatan & Kemang.',
-    localNote:
-      'Cocok untuk hunian dan usaha di Bangka, Pela Mampang, dan Tegal Parang yang ingin internet cepat tanpa menunggu teknisi kabel.',
-    kecamatanList: ['Mampang Prapatan', 'Bangka', 'Pela Mampang', 'Tegal Parang', 'Kuningan Barat'],
-    popularUseCase: 'Kafe, kos & rumah tinggal',
-    metaTitle: 'Pasang WiFi Terdekat Mampang & Kemang Jaksel | XL SATU FWA',
-    metaDescription:
-      'Cek jaringan XL SATU FWA terdekat di Mampang Prapatan, Kemang, Bangka & Pela Mampang Jaksel. Include PPN & gratis pasang.',
-  },
-  {
-    slug: 'pancoran',
-    name: 'Pancoran & Kalibata (Jaksel)',
-    shortName: 'Pancoran',
-    group: 'Kawasan',
-    summary: 'Solusi WiFi cepat tanpa kabel fiber untuk apartemen Kalibata, rumah, dan kos di wilayah Pancoran.',
-    localNote:
-      'Pilihan tepat bagi penghuni apartemen dan kos sekitar Kalibata, Rawajati, dan Duren Tiga karena cukup colok listrik langsung jalan.',
-    kecamatanList: ['Pancoran', 'Kalibata', 'Rawajati', 'Duren Tiga', 'Pengadegan', 'Cikoko'],
-    popularUseCase: 'Apartemen Kalibata, kos & WFH',
-    metaTitle: 'Pasang WiFi Terdekat Pancoran & Kalibata Jaksel | XL SATU FWA',
-    metaDescription:
-      'Pasang WiFi terdekat tanpa kabel di Pancoran, Kalibata, Rawajati & Duren Tiga Jaksel. Cek sinyal XL SATU FWA gratis lewat WA.',
-  },
   {
     slug: 'grogol-petamburan',
     name: 'Grogol & Tanjung Duren (Jakbar)',
@@ -925,76 +771,6 @@ export const areas: AreaInfo[] = [
     metaTitle: 'Pasang WiFi Terdekat Cileungsi & Harvest City Bogor',
     metaDescription:
       'Pasang WiFi XL SATU FWA terdekat di Cileungsi, Harvest City, Limus Nunggal & Mekarsari. Unlimited tanpa tarik kabel fiber.',
-  },
-  {
-    slug: 'pancoran-mas',
-    name: 'Pancoran Mas (Depok)',
-    shortName: 'Pancoran Mas',
-    group: 'Kawasan',
-    summary: 'Pasang WiFi terdekat untuk rumah, ruko, dan kontrakan di Pancoran Mas & Depok Lama.',
-    localNote:
-      'Mencakup area Depok Jaya, Rangkapan Jaya, dan Mampang dengan proses cek sinyal gratis langsung lewat WhatsApp.',
-    kecamatanList: ['Pancoran Mas', 'Depok', 'Depok Jaya', 'Mampang', 'Rangkapan Jaya', 'Rangkapan Jaya Baru'],
-    popularUseCase: 'Rumah tinggal, ruko & UMKM',
-    metaTitle: 'Pasang WiFi Terdekat Pancoran Mas & Depok Lama | XL SATU FWA',
-    metaDescription:
-      'Cek sinyal XL SATU FWA terdekat di Pancoran Mas, Depok Jaya, Rangkapan Jaya & Mampang Depok. Include PPN & gratis pasang.',
-  },
-  {
-    slug: 'sukmajaya',
-    name: 'Sukmajaya (Depok)',
-    shortName: 'Sukmajaya',
-    group: 'Kawasan',
-    summary: 'Internet rumah 5G tanpa tarik kabel untuk perumahan dan kos di Sukmajaya & Depok Timur.',
-    localNote:
-      'Praktis untuk keluarga dan pekerja WFH di Mekarjaya, Abadijaya, Baktijaya, dan Cisalak.',
-    kecamatanList: ['Sukmajaya', 'Mekarjaya', 'Abadijaya', 'Baktijaya', 'Cisalak', 'Tirtajaya'],
-    popularUseCase: 'Perumahan keluarga & WFH',
-    metaTitle: 'Pasang WiFi Terdekat Sukmajaya & Depok Timur | XL SATU FWA',
-    metaDescription:
-      'Pasang WiFi XL SATU FWA terdekat di Sukmajaya, Mekarjaya, Abadijaya & Baktijaya Depok. Cek jaringan gratis via WA.',
-  },
-  {
-    slug: 'cimanggis',
-    name: 'Cimanggis (Depok)',
-    shortName: 'Cimanggis',
-    group: 'Kawasan',
-    summary: 'Solusi WiFi tanpa kabel fiber untuk rumah dan cluster di Cimanggis, Mekarsari & Harjamukti.',
-    localNote:
-      'Banyak dipakai penghuni perumahan di Tugu, Pasir Gunung Selatan, dan Curug yang butuh aktivasi internet cepat.',
-    kecamatanList: ['Harjamukti', 'Mekarsari', 'Tugu', 'Pasir Gunung Selatan', 'Curug', 'Cisalak Pasar'],
-    popularUseCase: 'Perumahan, cluster & kos',
-    metaTitle: 'Pasang WiFi Terdekat Cimanggis & Harjamukti Depok',
-    metaDescription:
-      'Cari pasang WiFi terdekat di Cimanggis, Harjamukti, Mekarsari & Tugu Depok? Cek sinyal XL SATU FWA gratis lewat WhatsApp.',
-  },
-  {
-    slug: 'cinere',
-    name: 'Cinere & Limo (Depok)',
-    shortName: 'Cinere',
-    group: 'Kawasan',
-    summary: 'Pasang WiFi unlimited tanpa bor tembok untuk rumah, townhouse, dan kos di Cinere & Limo.',
-    localNote:
-      'Cocok untuk kawasan Gandul, Pangkalan Jati, Meruyung, dan Krukut dengan kualitas jaringan dicek sebelum daftar.',
-    kecamatanList: ['Cinere', 'Gandul', 'Pangkalan Jati', 'Limo', 'Meruyung', 'Krukut'],
-    popularUseCase: 'Townhouse, rumah & WFH',
-    metaTitle: 'Pasang WiFi Terdekat Cinere, Gandul & Limo Depok',
-    metaDescription:
-      'Layanan XL SATU FWA terdekat di Cinere, Gandul, Pangkalan Jati & Limo Depok. WiFi 5G tanpa tarik kabel, include PPN.',
-  },
-  {
-    slug: 'tapos-cilodong',
-    name: 'Tapos & Cilodong (Depok)',
-    shortName: 'Tapos',
-    group: 'Kawasan',
-    summary: 'Internet rumah cepat tanpa tarik kabel untuk perumahan baru di Tapos, Cilodong & Jatimulya.',
-    localNote:
-      'Membantu warga Sukatani, Cilangkap, Kalibaru, dan Sukamaju yang belum tercover port kabel fiber.',
-    kecamatanList: ['Tapos', 'Sukatani', 'Cilangkap', 'Cilodong', 'Kalibaru', 'Jatimulya'],
-    popularUseCase: 'Perumahan baru & keluarga',
-    metaTitle: 'Pasang WiFi Terdekat Tapos & Cilodong Depok | XL SATU FWA',
-    metaDescription:
-      'Pasang WiFi XL SATU FWA terdekat di Tapos, Sukatani, Cilangkap, Cilodong & Jatimulya Depok. Gratis pasang & cek sinyal.',
   },
   {
     slug: 'cipondoh',
