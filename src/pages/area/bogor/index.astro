@@ -1,0 +1,487 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import FaqAccordion from '../../../components/FaqAccordion.astro';
+import PackageCard from '../../../components/PackageCard.astro';
+import WhatsAppIcon from '../../../components/WhatsAppIcon.astro';
+import {
+  bogorKabDesaCount,
+  bogorKabKelurahanCount,
+  bogorKabKecamatan,
+  bogorKecamatan,
+  bogorKotaKecamatan,
+  bogorKotaKelurahanCount,
+  bogorTotalWilayah,
+  getBogorKecamatanPath,
+} from '../../../data/bogor';
+import { buildPackagePriceAnswer, formatPriceNumber, homePackages, monthlyPackage } from '../../../data/packages';
+import { buildWhatsAppUrl, siteConfig } from '../../../data/site';
+
+const siteOrigin = Astro.site ?? new URL('https://wifixl.id');
+const canonicalUrl = new URL('/area/bogor/', siteOrigin).href;
+const waUrl = buildWhatsAppUrl(
+  `Halo Mas ${siteConfig.salesName}, saya mau cek jaringan XL SATU FWA di Bogor (Kota & Kabupaten). Bisa bantu cek alamat saya?`,
+);
+
+const hubFaqs = [
+  {
+    question: 'Kecamatan apa saja yang dilayani di Kota dan Kabupaten Bogor?',
+    answer: `Kami melayani pengecekan sinyal di 46 kecamatan di wilayah Bogor: 6 kecamatan Kota Bogor (${bogorKotaKecamatan
+      .map((item) => item.name)
+      .join(', ')}) dan 40 kecamatan Kabupaten Bogor (${bogorKabKecamatan
+      .map((item) => item.name)
+      .join(', ')}). Pilih halaman kecamatan untuk melihat daftar desa atau kelurahan dan area yang lebih spesifik.`,
+  },
+  {
+    question: 'Apakah semua desa dan kelurahan di Bogor bisa dipasang XL SATU FWA?',
+    answer: `Kami melayani pengecekan sinyal di ${bogorKotaKelurahanCount} kelurahan Kota Bogor serta ${bogorKabKelurahanCount} kelurahan dan ${bogorKabDesaCount} desa di Kabupaten Bogor. Ketersediaan pemasangan tergantung kualitas sinyal di titik alamat, jadi kirim share location dulu sebelum daftar.`,
+  },
+  {
+    question: 'Berapa harga paket WiFi XL SATU FWA di Bogor?',
+    answer: buildPackagePriceAnswer(),
+  },
+  {
+    question: 'Apakah bisa pasang WiFi tanpa tarik kabel untuk rumah, kos, cluster, atau ruko di Bogor?',
+    answer:
+      'Bisa. FWA tidak memerlukan tarik kabel atau bor tembok, cocok untuk rumah, kos, cluster, villa, dan ruko di Kota maupun Kabupaten Bogor. Untuk bangunan bertingkat atau area berbukit, kami cek posisi modem terbaik saat pengecekan lokasi.',
+  },
+  {
+    question: 'Berapa lama proses pemasangan di Bogor?',
+    answer:
+      'Setelah pembayaran awal terverifikasi dan perangkat siap, teknisi akan menghubungi untuk menjadwalkan pemasangan. Prosesnya biasanya lebih cepat dibanding menunggu tarik kabel fiber, tergantung antrean dan hasil cek sinyal di lokasi.',
+  },
+];
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    '@id': `${canonicalUrl}#webpage`,
+    url: canonicalUrl,
+    name: 'Pasang WiFi XL SATU FWA Bogor | 46 Kecamatan Kota & Kabupaten',
+    description:
+      'Layanan pasang WiFi XL SATU FWA di 46 kecamatan Kota dan Kabupaten Bogor. Cek sinyal gratis via WhatsApp untuk rumah, kos, cluster, villa, dan usaha.',
+    inLanguage: 'id-ID',
+    isPartOf: { '@type': 'WebSite', name: siteConfig.brandName, url: new URL('/', siteOrigin).href },
+    about: {
+      '@type': 'AdministrativeArea',
+      name: 'Kota & Kabupaten Bogor',
+      containedInPlace: { '@type': 'State', name: 'Jawa Barat' },
+    },
+    mainEntity: {
+      '@type': 'ItemList',
+      name: 'Kecamatan di Kota dan Kabupaten Bogor',
+      numberOfItems: bogorKecamatan.length,
+      itemListElement: bogorKecamatan.map((item, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: `Kecamatan ${item.name}, ${item.regionLabel}`,
+        url: new URL(getBogorKecamatanPath(item.slug), siteOrigin).href,
+      })),
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${canonicalUrl}#service`,
+    name: 'Pasang WiFi XL SATU FWA Bogor (Kota & Kabupaten)',
+    serviceType: 'Pemasangan WiFi XL SATU FWA (Fixed Wireless Access)',
+    description:
+      'Pemasangan internet rumah dan usaha XL SATU FWA tanpa tarik kabel di 46 kecamatan Kota dan Kabupaten Bogor, termasuk pengecekan sinyal gratis via WhatsApp.',
+    url: canonicalUrl,
+    provider: {
+      '@type': 'LocalBusiness',
+      '@id': new URL('/#localbusiness', siteOrigin).href,
+      name: siteConfig.brandName,
+      url: new URL('/', siteOrigin).href,
+      telephone: `+${siteConfig.whatsappNumber}`,
+      logo: new URL('/icon-512.png', siteOrigin).href,
+      image: new URL('/og-image.jpg', siteOrigin).href,
+    },
+    areaServed: [
+      { '@type': 'City', name: 'Kota Bogor', containedInPlace: { '@type': 'State', name: 'Jawa Barat' } },
+      { '@type': 'AdministrativeArea', name: 'Kabupaten Bogor', containedInPlace: { '@type': 'State', name: 'Jawa Barat' } },
+      ...bogorKotaKecamatan.map((item) => ({
+        '@type': 'AdministrativeArea',
+        name: `Kecamatan ${item.name}`,
+        containedInPlace: { '@type': 'City', name: 'Kota Bogor' },
+      })),
+      ...bogorKabKecamatan.map((item) => ({
+        '@type': 'AdministrativeArea',
+        name: `Kecamatan ${item.name}`,
+        containedInPlace: { '@type': 'AdministrativeArea', name: 'Kabupaten Bogor' },
+      })),
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: hubFaqs.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: new URL('/', siteOrigin).href },
+      { '@type': 'ListItem', position: 2, name: 'Area Jabodetabek', item: new URL('/area/', siteOrigin).href },
+      { '@type': 'ListItem', position: 3, name: 'Bogor (Kota & Kabupaten)', item: canonicalUrl },
+    ],
+  },
+];
+
+const bogorBenefits = [
+  {
+    title: 'Tanpa tarik kabel & bor tembok',
+    description:
+      'Cocok untuk rumah, kos, cluster, villa, dan ruko di Kota maupun Kabupaten Bogor yang tidak memungkinkan instalasi kabel baru.',
+  },
+  {
+    title: 'Cek sinyal dulu, baru daftar',
+    description:
+      'Kirim alamat atau share location. Kami cek kualitas sinyal di titik rumah sebelum kamu memutuskan paket, termasuk di area berbukit.',
+  },
+  {
+    title: 'Harga sudah termasuk PPN',
+    description:
+      'Paket unlimited 50–100 Mbps dengan sewa modem WiFi 5G dan gratis biaya pemasangan selama periode promo.',
+  },
+  {
+    title: 'Satu halaman per kecamatan',
+    description:
+      'Setiap dari 46 kecamatan punya halaman lengkap berisi desa/kelurahan, kode pos, area populer, catatan sinyal, dan FAQ lokal.',
+  },
+];
+
+const installationSteps = [
+  {
+    num: '01',
+    title: 'Kirim alamat atau share location',
+    description: 'Sebutkan kecamatan, desa atau kelurahan, nama jalan, dan patokan rumah atau unit.',
+  },
+  {
+    num: '02',
+    title: 'Kami cek kualitas sinyal',
+    description: 'Hasil pengecekan di titik alamat menentukan apakah layanan bisa dipasang.',
+  },
+  {
+    num: '03',
+    title: 'Pilih paket & lakukan pembayaran',
+    description: 'Pilih 50 atau 100 Mbps, bulanan atau Bayar 3 Dapat 4. Rincian dikirim lengkap.',
+  },
+  {
+    num: '04',
+    title: 'Teknisi pasang & internet aktif',
+    description: 'Router dipasang di titik terbaik, kecepatan dites, lalu internet siap dipakai.',
+  },
+];
+
+---
+
+<BaseLayout
+  title="Pasang WiFi XL SATU FWA Bogor | 46 Kecamatan Kota & Kabupaten"
+  description="Cek sinyal XL SATU FWA di 46 kecamatan Kota & Kabupaten Bogor: Cibinong, Bojonggede, Cileungsi, Gunung Putri, Bogor Tengah, Ciawi & lainnya. Gratis via WhatsApp."
+  canonicalPath="/area/bogor/"
+  source="area-bogor"
+  areaName="Bogor (Kota & Kabupaten)"
+  structuredData={structuredData}
+>
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#003585] via-[#005CA1] to-[#006FAE] text-white pt-28 sm:pt-32 pb-14 sm:pb-16">
+    <img
+      src="/hero-bg.webp"
+      alt=""
+      aria-hidden="true"
+      width="1280"
+      height="720"
+      class="absolute inset-0 w-full h-full object-cover object-center mix-blend-screen opacity-45 pointer-events-none select-none"
+      loading="eager"
+      decoding="async"
+    />
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6">
+      <nav class="flex flex-wrap items-center gap-y-1 text-xs text-blue-100 mb-5" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-white transition-colors">Beranda</a>
+        <span class="mx-2">/</span>
+        <a href="/area/" class="hover:text-white transition-colors">Area Jabodetabek</a>
+        <span class="mx-2">/</span>
+        <span class="text-white font-semibold">Bogor (Kota &amp; Kabupaten)</span>
+      </nav>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 hero-enter">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/12 border border-white/20 text-[11px] font-semibold uppercase tracking-wider text-white mb-5">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#3DE0B7]"></span>
+            <span>46 Kecamatan · {bogorTotalWilayah} Desa/Kelurahan</span>
+          </div>
+          <h1 class="text-3xl sm:text-4xl lg:text-[46px] font-extrabold tracking-tight leading-[1.08] text-white">
+            Pasang WiFi XL SATU FWA di Bogor.
+          </h1>
+          <p class="mt-4 text-sm sm:text-base text-blue-50/90 leading-relaxed max-w-2xl">
+            Melayani pengecekan sinyal gratis di 46 kecamatan Kota dan Kabupaten Bogor—dari pusat kota dan Sentul sampai Cibinong, Bojonggede, Cileungsi, Gunung Putri, Ciawi, dan Jonggol. Internet unlimited tanpa tarik kabel untuk rumah, kos, cluster, villa, ruko, dan usaha.
+          </p>
+          <p class="mt-4 text-sm text-blue-50/90 leading-relaxed lg:hidden">
+            46 kecamatan · {bogorTotalWilayah} desa/kelurahan · Paket bulanan Rp{formatPriceNumber(monthlyPackage.priceTotal)}
+          </p>
+
+          <div class="mt-7 flex flex-wrap items-center gap-4">
+            <a
+              href={waUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 bg-white hover:bg-blue-50 text-[#003585] font-extrabold text-sm px-5 py-3 rounded-lg shadow-lg shadow-black/15 transition-colors"
+            >
+              <WhatsAppIcon class="w-4 h-4 text-wa-500" />
+              <span>Cek Sinyal Alamat Saya</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#kecamatan" class="text-sm font-semibold text-white/90 hover:text-white transition-colors">
+              Pilih kecamatan ↓
+            </a>
+          </div>
+        </div>
+
+        <div class="hidden lg:block lg:col-span-5 hero-enter-delay">
+          <div class="rounded-2xl border border-white/20 bg-white text-slate-900 overflow-hidden shadow-2xl shadow-black/25">
+            <div class="px-5 py-3.5 border-b border-slate-200 bg-surface flex items-center justify-between">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-slate-600">Ringkasan Layanan</span>
+            </div>
+            <dl class="divide-y divide-slate-200 text-sm">
+              <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Kecamatan</dt>
+                <dd class="font-bold text-slate-900 text-right">6 kota + 40 kabupaten</dd>
+              </div>
+              <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Desa/Kelurahan</dt>
+                <dd class="font-bold text-slate-900 text-right">{bogorTotalWilayah} wilayah</dd>
+              </div>
+              <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Paket Bulanan</dt>
+                <dd class="font-bold text-[#003585]">Rp{formatPriceNumber(monthlyPackage.priceTotal)}</dd>
+              </div>
+              <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                <dt class="text-slate-600">Kecepatan</dt>
+                <dd class="font-bold text-slate-900 text-right">50 &amp; 100 Mbps</dd>
+              </div>
+            </dl>
+            <div class="p-5 border-t border-slate-200 bg-white">
+              <a
+                href="#kecamatan"
+                class="w-full inline-flex items-center justify-center gap-2 bg-[#003585] hover:bg-[#004799] text-white font-bold text-sm px-5 py-3 rounded-lg transition-colors"
+              >
+                <span>Lihat 46 Kecamatan</span>
+                <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kecamatan directory -->
+  <section id="kecamatan" class="defer-paint [--cv-h:1020px] lg:[--cv-h:700px] bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl mb-9" data-reveal>
+        <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+          01 · Wilayah Layanan
+        </p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+          Pilih kecamatan di Kota &amp; Kabupaten Bogor.
+        </h2>
+        <p class="mt-3 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
+          Setiap kecamatan memiliki halaman khusus berisi daftar desa atau kelurahan, kode pos, area yang sering dicek sinyalnya, dan FAQ lokal. Klik kecamatanmu untuk melihat detail dan cek jaringan via WhatsApp.
+        </p>
+      </div>
+
+      <div class="mb-8">
+        <h3 class="text-lg sm:text-xl font-extrabold text-[#003585] tracking-tight mb-4">
+          Kota Bogor <span class="text-sm font-bold text-slate-600">· 6 kecamatan</span>
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
+          {bogorKotaKecamatan.map((item) => (
+            <a
+              href={getBogorKecamatanPath(item.slug)}
+              aria-label={`Pasang WiFi XL SATU FWA Kecamatan ${item.name}, ${item.regionLabel}`}
+              class="group rounded-xl bg-white border border-slate-200 hover:border-[#005CA1]/60 px-4 py-3.5 flex items-center justify-between gap-3 transition-colors"
+            >
+              <span class="min-w-0">
+                <span class="block text-sm sm:text-[15px] font-extrabold text-[#003585] group-hover:text-[#005CA1] leading-snug">Kec. {item.name}</span>
+                <span class="block text-xs text-slate-600 mt-0.5">{item.wilayah.length} kelurahan · {item.kodePos}</span>
+              </span>
+              <span aria-hidden="true" class="text-[#003585] text-sm font-extrabold group-hover:translate-x-0.5 transition-transform">→</span>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <details class="group rounded-2xl bg-white border border-slate-200 overflow-hidden">
+        <summary class="cursor-pointer px-5 sm:px-6 py-4 flex items-center justify-between gap-4 hover:bg-slate-50/70 transition-colors">
+          <span>
+            <span class="block text-lg sm:text-xl font-extrabold text-[#003585] tracking-tight">
+              Kabupaten Bogor <span class="text-sm font-bold text-slate-600">· 40 kecamatan</span>
+            </span>
+            <span class="mt-0.5 block text-xs sm:text-sm text-slate-600">
+              Cibinong, Bojonggede, Cileungsi, Gunung Putri, Ciawi, Jonggol, dan kecamatan lainnya
+            </span>
+          </span>
+          <span class="text-xs font-extrabold text-[#003585] shrink-0">Buka daftar →</span>
+        </summary>
+        <div class="border-t border-slate-200 p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {bogorKabKecamatan.map((item) => (
+            <a
+              href={getBogorKecamatanPath(item.slug)}
+              aria-label={`Pasang WiFi XL SATU FWA Kecamatan ${item.name}, ${item.regionLabel}`}
+              class="group/card rounded-xl bg-[#F5F8FC] border border-slate-200 hover:border-[#005CA1]/60 px-4 py-3 flex items-center justify-between gap-3 transition-colors"
+            >
+              <span class="min-w-0">
+                <span class="block text-sm font-extrabold text-[#003585] group-hover/card:text-[#005CA1] leading-snug">Kec. {item.name}</span>
+                <span class="block text-xs text-slate-600 mt-0.5">{item.wilayah.length} desa/kelurahan · {item.kodePos}</span>
+              </span>
+              <span aria-hidden="true" class="text-[#003585] text-sm font-extrabold group-hover/card:translate-x-0.5 transition-transform">→</span>
+            </a>
+          ))}
+        </div>
+      </details>
+      <p class="mt-4 text-xs text-slate-600">
+        Klik nama kecamatan untuk membuka halaman berisi daftar desa/kelurahan, kode pos, area populer, catatan sinyal, dan FAQ lokal.
+      </p>
+    </div>
+  </section>
+
+  <!-- Why FWA for Bogor -->
+  <section class="defer-paint bg-white py-16 sm:py-20 border-b border-slate-200" style="--cv-h: 900px">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+        <div class="lg:col-span-5" data-reveal>
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            02 · Kenapa XL SATU FWA
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight leading-tight">
+            Internet cepat untuk hunian dan usaha di Bogor, tanpa menunggu fiber.
+          </h2>
+          <p class="mt-4 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
+            Bogor punya campuran pusat kota, perumahan baru, cluster perbukitan, kos, villa, dan kawasan industri. Di banyak titik, kabel fiber belum masuk atau slotnya penuh. XL SATU FWA memakai jaringan nirkabel 5G sehingga cukup colok listrik dan langsung bisa dipakai setelah aktivasi.
+          </p>
+          <a
+            href={waUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-7 inline-flex items-center justify-center gap-2 bg-[#15803D] hover:bg-[#166534] text-white font-bold text-sm px-5 py-3 rounded-lg transition-colors"
+          >
+            <WhatsAppIcon class="w-4 h-4" />
+            <span>Tanya Ketersediaan di Bogor</span>
+          </a>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4" data-stagger>
+          {bogorBenefits.map((benefit) => (
+            <div data-reveal class="rounded-2xl border border-slate-200 bg-[#F5F8FC] p-5">
+              <div class="w-8 h-8 rounded-lg bg-brand-50 border border-brand-100 flex items-center justify-center text-[#003585] mb-4">
+                <svg class="w-4 h-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 10.5l3.2 3.2L15 7" />
+                </svg>
+              </div>
+              <h3 class="text-base font-extrabold text-[#003585] tracking-tight">{benefit.title}</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">{benefit.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Installation steps -->
+  <section class="defer-paint bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200" style="--cv-h: 700px">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-9" data-reveal>
+        <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+          03 · Alur Pemasangan
+        </p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+          Cek sinyal dulu. Bayar kalau sudah cocok.
+        </h2>
+      </div>
+
+      <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" data-stagger>
+        {installationSteps.map((step) => (
+          <li data-reveal class="rounded-2xl bg-white border border-slate-200 p-5">
+            <span class="text-xs font-extrabold text-[#0F7359] tabular-nums">{step.num}</span>
+            <h3 class="mt-2 text-base font-extrabold text-[#003585] tracking-tight leading-snug">{step.title}</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">{step.description}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <!-- Paket -->
+  <section id="paket-bogor" class="defer-paint bg-white py-16 sm:py-20 border-b border-slate-200 scroll-mt-20" style="--cv-h: 1400px">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10" data-reveal>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            04 · Paket &amp; Harga
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+            Paket XL SATU FWA untuk warga Bogor.
+          </h2>
+        </div>
+        <a href="/paket/" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
+          Detail perbandingan ↗
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center" data-stagger>
+        {homePackages.map((pkg) => (
+          <PackageCard pkg={pkg} source="area-bogor" areaName="Bogor (Kota & Kabupaten)" />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="defer-paint bg-[#F5F8FC] py-16 sm:py-20 border-b border-slate-200" style="--cv-h: 700px">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6" data-reveal>
+      <div class="mb-8">
+        <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+          05 · Pertanyaan Umum
+        </p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+          Pertanyaan seputar pasang WiFi di Bogor.
+        </h2>
+      </div>
+      <FaqAccordion items={hubFaqs} />
+    </div>
+  </section>
+
+  <!-- Area lain -->
+  <section class="defer-paint bg-white py-12 border-t border-slate-200" style="--cv-h: 520px">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+        <h2 class="text-[11px] font-bold uppercase tracking-wider text-slate-600">
+          Area layanan di sekitar Bogor
+        </h2>
+        <a href="/area/" class="text-xs font-bold text-[#003585] hover:text-[#005CA1]">
+          Lihat semua area Jabodetabek →
+        </a>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        {[
+          { href: '/area/depok/', label: 'Kota Depok' },
+          { href: '/area/tangerang-selatan/', label: 'Tangerang Selatan' },
+          { href: '/area/jakarta-selatan/', label: 'Jakarta Selatan' },
+          { href: '/area/bekasi/', label: 'Kota & Kab. Bekasi' },
+        ].map((other) => (
+          <a
+            href={other.href}
+            class="px-3.5 py-2 rounded-lg bg-[#F5F8FC] border border-slate-200 hover:border-[#003585] text-xs sm:text-sm font-semibold text-slate-700 hover:text-[#003585] transition-colors"
+          >
+            {other.label}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

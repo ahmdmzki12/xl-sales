@@ -5,9 +5,9 @@ import tailwindcss from '@tailwindcss/vite';
 const siteUrl = 'https://wifixl.id';
 
 // Kawasan lama yang digabung ke silo kecamatan:
-// Depok -> /area/depok/<kecamatan>/, Jakarta Selatan -> /area/jakarta-selatan/<kecamatan>/.
-// Redirect ini jaga link lama tetap hidup; halaman barunya ada di src/pages/area/depok/
-// dan src/pages/area/jakarta-selatan/.
+// Depok -> /area/depok/<kecamatan>/, Jakarta Selatan -> /area/jakarta-selatan/<kecamatan>/,
+// Bogor -> /area/bogor/<kecamatan>/. Redirect ini jaga link lama tetap hidup; halaman
+// barunya ada di src/pages/area/depok/, jakarta-selatan/, dan bogor/.
 const legacyDepokSlugs = [
   'margonda-depok',
   'pancoran-mas',
@@ -30,6 +30,20 @@ const legacyJakselSlugs = [
   'pancoran',
 ];
 
+const legacyBogorSlugs = [
+  'cibinong-bojonggede',
+  'bogor-tengah',
+  'bogor-barat',
+  'bogor-utara',
+  'tanah-sareal',
+  'gunung-putri',
+  'cileungsi',
+  'sentul-city',
+  'parung-bogor',
+  'ciawi-bogor',
+  'jonggol-bogor',
+];
+
 const legacyAreaRedirects = {
   '/area/margonda-depok': '/area/depok/beji/',
   '/area/pancoran-mas': '/area/depok/pancoran-mas/',
@@ -47,6 +61,17 @@ const legacyAreaRedirects = {
   '/area/setiabudi': '/area/jakarta-selatan/setiabudi/',
   '/area/mampang-prapatan': '/area/jakarta-selatan/mampang-prapatan/',
   '/area/pancoran': '/area/jakarta-selatan/pancoran/',
+  '/area/cibinong-bojonggede': '/area/bogor/cibinong/',
+  '/area/bogor-tengah': '/area/bogor/bogor-tengah/',
+  '/area/bogor-barat': '/area/bogor/bogor-barat/',
+  '/area/bogor-utara': '/area/bogor/bogor-utara/',
+  '/area/tanah-sareal': '/area/bogor/tanah-sareal/',
+  '/area/gunung-putri': '/area/bogor/gunung-putri/',
+  '/area/cileungsi': '/area/bogor/cileungsi/',
+  '/area/sentul-city': '/area/bogor/babakan-madang/',
+  '/area/parung-bogor': '/area/bogor/parung/',
+  '/area/ciawi-bogor': '/area/bogor/ciawi/',
+  '/area/jonggol-bogor': '/area/bogor/jonggol/',
 };
 
 export default defineConfig({
@@ -56,7 +81,9 @@ export default defineConfig({
     sitemap({
       filter(page) {
         const pathname = new URL(page).pathname.replace(/\/$/, '');
-        return ![...legacyDepokSlugs, ...legacyJakselSlugs].some((slug) => pathname === `/area/${slug}`);
+        return ![...legacyDepokSlugs, ...legacyJakselSlugs, ...legacyBogorSlugs].some(
+          (slug) => pathname === `/area/${slug}`,
+        );
       },
       serialize(item) {
         item.lastmod = new Date().toISOString();

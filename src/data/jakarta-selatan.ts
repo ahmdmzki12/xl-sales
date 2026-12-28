@@ -154,6 +154,9 @@ export const jakselKecamatan: JakselKecamatan[] = [
       { name: 'Ciganjur', note: 'Hunian keluarga' },
       { name: 'Cipedak', note: 'Perumahan & kontrakan' },
       { name: 'Jagakarsa', note: 'Pusat kecamatan' },
+      { name: 'Stasiun Tanjung Barat', note: 'KRL & hunian sekitar' },
+      { name: 'Stasiun Lenteng Agung', note: 'Kos & akses kampus' },
+      { name: 'Kampus Universitas Pancasila', note: 'Kos & rumah sekitar' },
     ],
     signalNote:
       'Wilayah Jagakarsa cukup luas dengan kontur dan pepohonan yang beragam, terutama di Ciganjur dan Srengseng Sawah. Pengecekan sebaiknya dilakukan di alamat lengkap atau share location, bukan hanya nama kelurahan.',
@@ -180,6 +183,16 @@ export const jakselKecamatan: JakselKecamatan[] = [
         question: 'Paket apa yang cocok untuk keluarga di Jagakarsa?',
         answer:
           'Untuk 2–4 perangkat, paket 50 Mbps sudah cukup. Jika ada WFH, belajar online, dan streaming bersamaan, paket 100 Mbps lebih nyaman.',
+      },
+      {
+        question: 'Apakah bisa pasang WiFi di kos sekitar Stasiun Lenteng Agung dan Tanjung Barat?',
+        answer:
+          'Bisa selama sinyal di titik kamar atau bangunan mencukupi. XL SATU FWA tidak memerlukan tarik kabel atau bor dinding, sehingga cocok untuk kos di sekitar Stasiun Lenteng Agung, Stasiun Tanjung Barat, dan kampus Universitas Pancasila. Kirim nama kos, lantai, dan patokan jalan lewat WhatsApp.',
+      },
+      {
+        question: 'Apakah tersedia untuk perumahan di Ciganjur dan Srengseng Sawah?',
+        answer:
+          'Kami melayani pengecekan sinyal di Ciganjur, Cipedak, Srengseng Sawah, dan seluruh kelurahan Jagakarsa. Karena kontur dan pepohonan di sebagian perumahan bisa memengaruhi sinyal, kirim share location agar kami cek titik pemasangan modem yang paling baik.',
       },
     ],
     nearbySlugs: ['pasar-minggu', 'cilandak', 'pesanggrahan'],
@@ -747,6 +760,8 @@ export const jakselKecamatan: JakselKecamatan[] = [
       { name: 'Menteng Dalam', note: 'Kos & rumah' },
       { name: 'Kebon Baru', note: 'Hunian padat' },
       { name: 'Manggarai Selatan', note: 'Rumah & usaha' },
+      { name: 'Stasiun Tebet & Jl. Tebet Raya', note: 'Kos, ruko & akses KRL' },
+      { name: 'Jl. Dr. Saharjo', note: 'Ruko, kantor & hunian' },
     ],
     signalNote:
       'Di Tebet, gang sempit dan bangunan rapat di sekitar Manggarai serta Bukit Duri bisa meredam sinyal di lantai bawah. Kirim share location dan nomor lantai agar kami bisa menilai kebutuhan penempatan modem.',
@@ -773,6 +788,16 @@ export const jakselKecamatan: JakselKecamatan[] = [
         question: 'Berapa lama proses pemasangan di Tebet?',
         answer:
           'Setelah pembayaran awal terverifikasi dan perangkat siap, teknisi menghubungi untuk menjadwalkan pemasangan sesuai antrean dan hasil cek sinyal.',
+      },
+      {
+        question: 'Apakah bisa pasang WiFi di kos sekitar Stasiun Tebet dan Jl. Tebet Raya?',
+        answer:
+          'Bisa dicek. Kos dan kontrakan di sekitar Stasiun Tebet, Jl. Tebet Raya, dan Jl. Dr. Saharjo sering memakai XL SATU FWA karena tidak perlu izin bor atau tarik kabel. Kirim nama jalan, nomor bangunan, dan lantai kamar agar posisi modem bisa disarankan dengan tepat.',
+      },
+      {
+        question: 'Berapa paket yang cocok untuk ruko kuliner di Tebet?',
+        answer:
+          'Untuk ruko kuliner dengan kasir digital, QRIS, CCTV, dan WiFi pelanggan, paket 100 Mbps lebih nyaman. Jika hanya dipakai satu atau dua perangkat, paket 50 Mbps sudah cukup selama sinyal di titik ruko kuat.',
       },
     ],
     nearbySlugs: ['setiabudi', 'pancoran', 'pasar-minggu'],

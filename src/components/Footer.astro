@@ -3,6 +3,7 @@ import BrandMark from './BrandMark.astro';
 import { areas } from '../data/areas';
 import { depokKecamatan, getDepokKecamatanPath } from '../data/depok';
 import { getJakselKecamatanPath, jakselKecamatan } from '../data/jakarta-selatan';
+import { bogorKecamatan, getBogorKecamatanPath } from '../data/bogor';
 import { siteConfig } from '../data/site';
 
 interface Props {
@@ -18,6 +19,11 @@ const toAreaItems = (list: typeof areas) =>
 const footerAreaGroups = [
   { id: 'jakarta', label: 'DKI Jakarta', items: toAreaItems(areas.filter((a) => a.group === 'Jakarta')) },
   { id: 'bodetabek', label: 'Bodetabek', items: toAreaItems(areas.filter((a) => a.group === 'Bodetabek')) },
+  {
+    id: 'bogor',
+    label: 'Kecamatan Bogor',
+    items: bogorKecamatan.map((kec) => ({ label: kec.name, href: getBogorKecamatanPath(kec.slug) })),
+  },
   {
     id: 'depok',
     label: 'Kecamatan Depok',
@@ -109,6 +115,9 @@ const footerAreaGroups = [
           </a>
           <a href="/area/jakarta-selatan/" class="text-[#003585] hover:text-[#005CA1]">
             Jakarta Selatan · 10 kecamatan →
+          </a>
+          <a href="/area/bogor/" class="text-[#003585] hover:text-[#005CA1]">
+            Bogor · 46 kecamatan →
           </a>
         </div>
       </div>

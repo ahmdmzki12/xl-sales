@@ -8,6 +8,7 @@ import { homePackages, monthlyPackage, packages } from '../data/packages';
 import { areas } from '../data/areas';
 import { depokKecamatan, getDepokKecamatanPath } from '../data/depok';
 import { getJakselKecamatanPath, jakselKecamatan } from '../data/jakarta-selatan';
+import { bogorKecamatan, getBogorKecamatanPath } from '../data/bogor';
 import { faqs } from '../data/faqs';
 import { buildDefaultWaMessage, buildWhatsAppUrl, siteConfig } from '../data/site';
 
@@ -99,6 +100,14 @@ const structuredData = [
         '@type': 'AdministrativeArea',
         name: `Kecamatan ${kec.name}`,
         containedInPlace: { '@type': 'City', name: 'Jakarta Selatan' },
+      })),
+      ...bogorKecamatan.map((kec) => ({
+        '@type': 'AdministrativeArea',
+        name: `Kecamatan ${kec.name}`,
+        containedInPlace:
+          kec.region === 'kota'
+            ? { '@type': 'City', name: 'Kota Bogor' }
+            : { '@type': 'AdministrativeArea', name: 'Kabupaten Bogor' },
       })),
     ],
     description: siteConfig.meta.defaultDescription,
@@ -481,6 +490,43 @@ const structuredData = [
             </span>
             <span class="mt-1 block text-[11px] text-slate-600 leading-snug">
               {kec.kelurahan.length} kelurahan · {kec.character}
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Kecamatan Bogor -->
+  <section id="kecamatan-bogor" class="defer-paint [--cv-h:1950px] sm:[--cv-h:1280px] lg:[--cv-h:980px] py-14 sm:py-16 bg-white border-t border-slate-200 scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8" data-reveal>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            Jangkauan Detail
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+            46 kecamatan di Kota &amp; Kabupaten Bogor.
+          </h2>
+          <p class="mt-2 text-sm text-slate-600 max-w-2xl">
+            6 kecamatan Kota Bogor dan 40 kecamatan Kabupaten Bogor, lengkap dengan daftar desa/kelurahan, kode pos, kawasan populer, dan catatan sinyal.
+          </p>
+        </div>
+        <a href="/area/bogor/" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
+          Halaman Bogor →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5" data-stagger>
+        {bogorKecamatan.map((kec) => (
+          <a
+            data-reveal
+            href={getBogorKecamatanPath(kec.slug)}
+            class="group rounded-xl bg-[#F5F8FC] border border-slate-200 hover:border-[#003585] hover:bg-brand-50 px-3.5 py-3 transition-colors"
+          >
+            <span class="block text-sm font-extrabold text-[#003585] leading-snug">Kec. {kec.name}</span>
+            <span class="mt-0.5 block text-[11px] text-slate-600 leading-snug">
+              {kec.wilayah.length} {kec.region === 'kota' ? 'kelurahan' : 'desa/kel.'} · {kec.regionShort}
             </span>
           </a>
         ))}

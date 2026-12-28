@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { areas } from '../../data/areas';
 import { depokKelurahanCount, depokKecamatan, getDepokKecamatanPath } from '../../data/depok';
+import { bogorKecamatan, bogorTotalWilayah, getBogorKecamatanPath } from '../../data/bogor';
 import {
   getJakselKecamatanPath,
   jakselKelurahanCount,
@@ -10,9 +11,9 @@ import {
 import { siteConfig } from '../../data/site';
 
 const siteOrigin = Astro.site ?? new URL('https://wifixl.id');
-const pageTitle = 'Area Layanan XL SATU FWA Jabodetabek & 21 Kecamatan Depok–Jaksel';
+const pageTitle = 'Area Layanan XL SATU FWA Jabodetabek | 46 Kecamatan Bogor, 11 Depok & 10 Jaksel';
 const pageDescription =
-  'Cari area pemasangan WiFi XL SATU FWA di Jabodetabek: DKI Jakarta, Bogor, Depok (11 kecamatan), Jakarta Selatan (10 kecamatan), Tangerang, Tangsel, Bekasi, dan kawasan populer. Cek sinyal via WhatsApp.';
+  'Cari area pemasangan WiFi XL SATU FWA di Jabodetabek: DKI Jakarta, Bogor (46 kecamatan Kota & Kabupaten), Depok (11 kecamatan), Jakarta Selatan (10 kecamatan), Tangerang, Tangsel, Bekasi, dan kawasan populer. Cek sinyal via WhatsApp.';
 
 const jakartaAreas = areas.filter((a) => a.group === 'Jakarta');
 const bodetabekAreas = areas.filter((a) => a.group === 'Bodetabek');
@@ -31,6 +32,22 @@ const depokSilo = {
     character: kec.character,
     popularUseCase: kec.popularUseCase,
     kelurahan: kec.kelurahan,
+  })),
+};
+
+const bogorSilo = {
+  hubPath: '/area/bogor/',
+  hubLinkText: `Lihat halaman Bogor (6 kecamatan Kota + 40 kecamatan Kabupaten & ${bogorTotalWilayah} desa/kelurahan) →`,
+  entries: bogorKecamatan.map((kec) => ({
+    name: kec.name,
+    href: getBogorKecamatanPath(kec.slug),
+    slug: kec.slug,
+    city: kec.regionLabel.toLowerCase(),
+    kodePos: kec.kodePos,
+    tagline: kec.tagline,
+    character: kec.character,
+    popularUseCase: kec.popularUseCase,
+    kelurahan: kec.wilayah.map((item) => ({ name: item.name, kodePos: item.kodePos || '' })),
   })),
 };
 
@@ -66,6 +83,14 @@ const regionGroups = [
     items: bodetabekAreas,
     defaultOpen: false,
     silo: null,
+  },
+  {
+    id: 'bogor',
+    title: 'Kecamatan di Kota & Kabupaten Bogor',
+    subtitle: '46 kecamatan · 6 kecamatan Kota Bogor (Bogor Tengah, Bogor Utara, Bogor Barat, Bogor Timur, Bogor Selatan, Tanah Sareal) & 40 kecamatan Kabupaten Bogor (Cibinong, Bojonggede, Cileungsi, Gunung Putri, Ciawi, Jonggol & lainnya)',
+    items: [],
+    defaultOpen: false,
+    silo: bogorSilo,
   },
   {
     id: 'depok',
@@ -123,6 +148,12 @@ const structuredData = [
           position: areas.length + depokKecamatan.length + index + 1,
           name: `Kecamatan ${item.name}, Jakarta Selatan`,
           url: new URL(getJakselKecamatanPath(item.slug), siteOrigin).href,
+        })),
+        ...bogorKecamatan.map((item, index) => ({
+          '@type': 'ListItem',
+          position: areas.length + depokKecamatan.length + jakselKecamatan.length + index + 1,
+          name: `Kecamatan ${item.name}, ${item.regionLabel}`,
+          url: new URL(getBogorKecamatanPath(item.slug), siteOrigin).href,
         })),
       ],
     },
@@ -208,7 +239,14 @@ const structuredData = [
             <span>Jakarta Selatan · 10 kecamatan</span>
             <span aria-hidden="true">→</span>
           </a>
-          <span class="text-blue-100/80">atau ketik nama kelurahan di kolom pencarian.</span>
+          <a
+            href="/area/bogor/"
+            class="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/25 px-3 py-1.5 hover:bg-white/20 transition-colors"
+          >
+            <span>Bogor · 46 kecamatan</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <span class="text-blue-100/80">atau ketik nama kelurahan/desa di kolom pencarian.</span>
         </div>
       </div>
     </div>
@@ -372,6 +410,55 @@ const structuredData = [
           </template>
         </div>
       ))}
+
+      <details class="rounded-2xl bg-white border border-slate-200 shadow-xs overflow-hidden">
+        <summary class="cursor-pointer px-5 sm:px-7 py-4 flex items-center justify-between gap-3 hover:bg-slate-50/70 transition-colors">
+          <span class="text-sm sm:text-base font-extrabold text-[#003585]">Indeks lengkap area &amp; kecamatan</span>
+          <span class="text-xs font-bold text-[#003585] shrink-0">Buka daftar →</span>
+        </summary>
+        <div class="border-t border-slate-200 px-5 sm:px-7 py-5 space-y-4 text-xs">
+          <div>
+            <p class="font-bold uppercase tracking-wider text-slate-600 mb-2">Wilayah &amp; Kawasan Jabodetabek</p>
+            <div class="flex flex-wrap gap-x-3 gap-y-1.5">
+              {areas.map((area) => (
+                <a href={`/area/${area.slug}/`} class="font-semibold text-[#003585] hover:underline">
+                  {area.name}
+                </a>
+              ))}
+            </div>
+          </div>
+          <div>
+            <p class="font-bold uppercase tracking-wider text-slate-600 mb-2">Kecamatan Kota Depok ({depokKecamatan.length})</p>
+            <div class="flex flex-wrap gap-x-3 gap-y-1.5">
+              {depokKecamatan.map((item) => (
+                <a href={getDepokKecamatanPath(item.slug)} class="font-semibold text-[#003585] hover:underline">
+                  {item.name}
+                </a>
+              ))}
+            </div>
+          </div>
+          <div>
+            <p class="font-bold uppercase tracking-wider text-slate-600 mb-2">Kecamatan Jakarta Selatan ({jakselKecamatan.length})</p>
+            <div class="flex flex-wrap gap-x-3 gap-y-1.5">
+              {jakselKecamatan.map((item) => (
+                <a href={getJakselKecamatanPath(item.slug)} class="font-semibold text-[#003585] hover:underline">
+                  {item.name}
+                </a>
+              ))}
+            </div>
+          </div>
+          <div>
+            <p class="font-bold uppercase tracking-wider text-slate-600 mb-2">Kecamatan Kota &amp; Kabupaten Bogor ({bogorKecamatan.length})</p>
+            <div class="flex flex-wrap gap-x-3 gap-y-1.5">
+              {bogorKecamatan.map((item) => (
+                <a href={getBogorKecamatanPath(item.slug)} class="font-semibold text-[#003585] hover:underline">
+                  {item.name}
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
+      </details>
 
       <div id="area-empty" class="hidden rounded-2xl bg-white border border-slate-200 p-8 text-center">
         <p class="text-sm font-bold text-slate-900">Area belum ditemukan di daftar.</p>

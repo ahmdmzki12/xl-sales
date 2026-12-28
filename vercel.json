@@ -5,38 +5,276 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "redirects": [
-    { "source": "/area/margonda-depok", "destination": "/area/depok/beji/", "statusCode": 301 },
-    { "source": "/area/margonda-depok/", "destination": "/area/depok/beji/", "statusCode": 301 },
-    { "source": "/area/pancoran-mas", "destination": "/area/depok/pancoran-mas/", "statusCode": 301 },
-    { "source": "/area/pancoran-mas/", "destination": "/area/depok/pancoran-mas/", "statusCode": 301 },
-    { "source": "/area/sukmajaya", "destination": "/area/depok/sukmajaya/", "statusCode": 301 },
-    { "source": "/area/sukmajaya/", "destination": "/area/depok/sukmajaya/", "statusCode": 301 },
-    { "source": "/area/cimanggis", "destination": "/area/depok/cimanggis/", "statusCode": 301 },
-    { "source": "/area/cimanggis/", "destination": "/area/depok/cimanggis/", "statusCode": 301 },
-    { "source": "/area/cinere", "destination": "/area/depok/cinere/", "statusCode": 301 },
-    { "source": "/area/cinere/", "destination": "/area/depok/cinere/", "statusCode": 301 },
-    { "source": "/area/tapos-cilodong", "destination": "/area/depok/tapos/", "statusCode": 301 },
-    { "source": "/area/tapos-cilodong/", "destination": "/area/depok/tapos/", "statusCode": 301 },
-    { "source": "/area/sawangan", "destination": "/area/depok/sawangan/", "statusCode": 301 },
-    { "source": "/area/sawangan/", "destination": "/area/depok/sawangan/", "statusCode": 301 },
-    { "source": "/area/cilandak", "destination": "/area/jakarta-selatan/cilandak/", "statusCode": 301 },
-    { "source": "/area/cilandak/", "destination": "/area/jakarta-selatan/cilandak/", "statusCode": 301 },
-    { "source": "/area/tebet", "destination": "/area/jakarta-selatan/tebet/", "statusCode": 301 },
-    { "source": "/area/tebet/", "destination": "/area/jakarta-selatan/tebet/", "statusCode": 301 },
-    { "source": "/area/pasar-minggu", "destination": "/area/jakarta-selatan/pasar-minggu/", "statusCode": 301 },
-    { "source": "/area/pasar-minggu/", "destination": "/area/jakarta-selatan/pasar-minggu/", "statusCode": 301 },
-    { "source": "/area/jagakarsa", "destination": "/area/jakarta-selatan/jagakarsa/", "statusCode": 301 },
-    { "source": "/area/jagakarsa/", "destination": "/area/jakarta-selatan/jagakarsa/", "statusCode": 301 },
-    { "source": "/area/kebayoran-baru", "destination": "/area/jakarta-selatan/kebayoran-baru/", "statusCode": 301 },
-    { "source": "/area/kebayoran-baru/", "destination": "/area/jakarta-selatan/kebayoran-baru/", "statusCode": 301 },
-    { "source": "/area/kebayoran-lama", "destination": "/area/jakarta-selatan/kebayoran-lama/", "statusCode": 301 },
-    { "source": "/area/kebayoran-lama/", "destination": "/area/jakarta-selatan/kebayoran-lama/", "statusCode": 301 },
-    { "source": "/area/setiabudi", "destination": "/area/jakarta-selatan/setiabudi/", "statusCode": 301 },
-    { "source": "/area/setiabudi/", "destination": "/area/jakarta-selatan/setiabudi/", "statusCode": 301 },
-    { "source": "/area/mampang-prapatan", "destination": "/area/jakarta-selatan/mampang-prapatan/", "statusCode": 301 },
-    { "source": "/area/mampang-prapatan/", "destination": "/area/jakarta-selatan/mampang-prapatan/", "statusCode": 301 },
-    { "source": "/area/pancoran", "destination": "/area/jakarta-selatan/pancoran/", "statusCode": 301 },
-    { "source": "/area/pancoran/", "destination": "/area/jakarta-selatan/pancoran/", "statusCode": 301 }
+    {
+      "source": "/area/margonda-depok",
+      "destination": "/area/depok/beji/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/margonda-depok/",
+      "destination": "/area/depok/beji/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/pancoran-mas",
+      "destination": "/area/depok/pancoran-mas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/pancoran-mas/",
+      "destination": "/area/depok/pancoran-mas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/sukmajaya",
+      "destination": "/area/depok/sukmajaya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/sukmajaya/",
+      "destination": "/area/depok/sukmajaya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/cimanggis",
+      "destination": "/area/depok/cimanggis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/cimanggis/",
+      "destination": "/area/depok/cimanggis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/cinere",
+      "destination": "/area/depok/cinere/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/cinere/",
+      "destination": "/area/depok/cinere/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/tapos-cilodong",
+      "destination": "/area/depok/tapos/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/tapos-cilodong/",
+      "destination": "/area/depok/tapos/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/sawangan",
+      "destination": "/area/depok/sawangan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/sawangan/",
+      "destination": "/area/depok/sawangan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/cilandak",
+      "destination": "/area/jakarta-selatan/cilandak/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/cilandak/",
+      "destination": "/area/jakarta-selatan/cilandak/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/tebet",
+      "destination": "/area/jakarta-selatan/tebet/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/tebet/",
+      "destination": "/area/jakarta-selatan/tebet/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/pasar-minggu",
+      "destination": "/area/jakarta-selatan/pasar-minggu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/pasar-minggu/",
+      "destination": "/area/jakarta-selatan/pasar-minggu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/jagakarsa",
+      "destination": "/area/jakarta-selatan/jagakarsa/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/jagakarsa/",
+      "destination": "/area/jakarta-selatan/jagakarsa/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/kebayoran-baru",
+      "destination": "/area/jakarta-selatan/kebayoran-baru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/kebayoran-baru/",
+      "destination": "/area/jakarta-selatan/kebayoran-baru/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/kebayoran-lama",
+      "destination": "/area/jakarta-selatan/kebayoran-lama/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/kebayoran-lama/",
+      "destination": "/area/jakarta-selatan/kebayoran-lama/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/setiabudi",
+      "destination": "/area/jakarta-selatan/setiabudi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/setiabudi/",
+      "destination": "/area/jakarta-selatan/setiabudi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/mampang-prapatan",
+      "destination": "/area/jakarta-selatan/mampang-prapatan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/mampang-prapatan/",
+      "destination": "/area/jakarta-selatan/mampang-prapatan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/pancoran",
+      "destination": "/area/jakarta-selatan/pancoran/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/pancoran/",
+      "destination": "/area/jakarta-selatan/pancoran/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/cibinong-bojonggede",
+      "destination": "/area/bogor/cibinong/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/cibinong-bojonggede/",
+      "destination": "/area/bogor/cibinong/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/bogor-tengah",
+      "destination": "/area/bogor/bogor-tengah/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/bogor-tengah/",
+      "destination": "/area/bogor/bogor-tengah/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/bogor-barat",
+      "destination": "/area/bogor/bogor-barat/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/bogor-barat/",
+      "destination": "/area/bogor/bogor-barat/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/bogor-utara",
+      "destination": "/area/bogor/bogor-utara/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/bogor-utara/",
+      "destination": "/area/bogor/bogor-utara/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/tanah-sareal",
+      "destination": "/area/bogor/tanah-sareal/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/tanah-sareal/",
+      "destination": "/area/bogor/tanah-sareal/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/gunung-putri",
+      "destination": "/area/bogor/gunung-putri/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/gunung-putri/",
+      "destination": "/area/bogor/gunung-putri/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/cileungsi",
+      "destination": "/area/bogor/cileungsi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/cileungsi/",
+      "destination": "/area/bogor/cileungsi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/sentul-city",
+      "destination": "/area/bogor/babakan-madang/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/sentul-city/",
+      "destination": "/area/bogor/babakan-madang/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/parung-bogor",
+      "destination": "/area/bogor/parung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/parung-bogor/",
+      "destination": "/area/bogor/parung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/ciawi-bogor",
+      "destination": "/area/bogor/ciawi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/ciawi-bogor/",
+      "destination": "/area/bogor/ciawi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/jonggol-bogor",
+      "destination": "/area/bogor/jonggol/",
+      "statusCode": 301
+    },
+    {
+      "source": "/area/jonggol-bogor/",
+      "destination": "/area/bogor/jonggol/",
+      "statusCode": 301
+    }
   ],
   "headers": [
     {
