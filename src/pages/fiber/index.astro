@@ -1,0 +1,449 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FiberPromoBanner from '../../components/FiberPromoBanner.astro';
+import FaqAccordion from '../../components/FaqAccordion.astro';
+import WhatsAppIcon from '../../components/WhatsAppIcon.astro';
+import { areas } from '../../data/areas';
+import {
+  fiberEntryPackage,
+  fiberFaqs,
+  fiberPackages,
+  fiberStats,
+  fwaVsFiberRows,
+} from '../../data/fiber';
+import { formatPriceNumber, formatRupiah } from '../../data/packages';
+import { buildFiberWaMessage, buildWhatsAppUrl, siteConfig } from '../../data/site';
+
+const siteOrigin = Astro.site ?? new URL('https://wifixl.id');
+const canonicalPath = '/fiber/';
+const canonicalUrl = new URL(canonicalPath, siteOrigin).href;
+const pageTitle = 'Pasang XL Home Fiber (FTTH) Jabodetabek | 250–500 Mbps Gratis Instalasi';
+const pageDescription =
+  'Daftar paket XL Home Fiber (FTTH) kabel fiber optic Jabodetabek: 250 Mbps Rp254.190, 300 Mbps Rp265.290, 400 Mbps Rp331.890, 500 Mbps Rp442.890. Gratis biaya instalasi, cek coverage via WhatsApp.';
+
+const heroWaUrl = buildWhatsAppUrl(buildFiberWaMessage('fiber-hero'));
+const bottomWaUrl = buildWhatsAppUrl(buildFiberWaMessage('fiber-cta-bawah'));
+const mainAreas = areas.filter((a) => a.group !== 'Kawasan');
+
+const steps = [
+  {
+    num: '01',
+    title: 'Kirim share location lewat WhatsApp',
+    desc: 'Tulis alamat lengkap atau titik lokasi rumah. Kami bantu cek ketersediaan jalur kabel fiber (ODP) di area kamu secara gratis.',
+  },
+  {
+    num: '02',
+    title: 'Pilih kecepatan 250–500 Mbps',
+    desc: 'Kalau jalur fiber tersedia, pilih paket 250, 300, 400, atau 500 Mbps sesuai jumlah perangkat dan kebutuhan di rumah.',
+  },
+  {
+    num: '03',
+    title: 'Verifikasi data & jadwal teknisi',
+    desc: 'Siapkan foto KTP, nomor WhatsApp aktif, dan email. Teknisi akan menghubungi untuk konfirmasi jadwal tarik kabel ke rumah.',
+  },
+  {
+    num: '04',
+    title: 'Pasang fiber, tes kecepatan, aktif',
+    desc: 'Gratis biaya instalasi selama promo. Koneksi dites stabil dulu sebelum internet tanpa batas siap digunakan sekeluarga.',
+  },
+];
+
+const structuredData = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': `${canonicalUrl}#webpage`,
+    url: canonicalUrl,
+    name: pageTitle,
+    description: pageDescription,
+    inLanguage: 'id-ID',
+    isPartOf: { '@type': 'WebSite', name: siteConfig.brandName, url: new URL('/', siteOrigin).href },
+    mainEntity: { '@id': `${canonicalUrl}#service` },
+    breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${canonicalUrl}#service`,
+    name: 'Pasang XL Home Fiber (FTTH) Jabodetabek',
+    serviceType: 'Pemasangan Internet Fiber Optic (FTTH)',
+    description: pageDescription,
+    url: canonicalUrl,
+    provider: {
+      '@type': 'LocalBusiness',
+      '@id': new URL('/#localbusiness', siteOrigin).href,
+      name: siteConfig.brandName,
+      url: new URL('/', siteOrigin).href,
+      telephone: `+${siteConfig.whatsappNumber}`,
+      logo: new URL('/icon-512.png', siteOrigin).href,
+      image: new URL('/og-image.jpg', siteOrigin).href,
+    },
+    areaServed: mainAreas.map((a) => ({ '@type': 'AdministrativeArea', name: a.name })),
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Paket XL Home Fiber (FTTH) Jabodetabek',
+      itemListElement: fiberPackages.map((pkg) => ({
+        '@type': 'Offer',
+        name: pkg.name,
+        price: pkg.priceTotal,
+        priceCurrency: 'IDR',
+        availability: 'https://schema.org/InStock',
+      })),
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: fiberFaqs.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    '@id': `${canonicalUrl}#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Beranda', item: new URL('/', siteOrigin).href },
+      { '@type': 'ListItem', position: 2, name: 'XL Home Fiber (FTTH)', item: canonicalUrl },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonicalPath={canonicalPath}
+  source="halaman-fiber"
+  preloadHero={true}
+  structuredData={structuredData}
+>
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#00235e] via-[#003d8f] to-[#0066a4] text-white pt-28 sm:pt-32 lg:pt-36 pb-14 sm:pb-18">
+    <img
+      src="/hero-bg.webp"
+      alt=""
+      aria-hidden="true"
+      width="1280"
+      height="720"
+      fetchpriority="high"
+      class="absolute inset-0 w-full h-full object-cover object-center mix-blend-screen opacity-50 pointer-events-none select-none"
+      loading="eager"
+      decoding="async"
+    />
+    <div
+      class="absolute -right-24 top-10 h-72 w-72 rounded-full bg-[#38bdf8]/25 blur-3xl pointer-events-none"
+      aria-hidden="true"
+    ></div>
+
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6">
+      <nav class="text-xs text-blue-100 mb-5" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-white transition-colors">Beranda</a>
+        <span class="mx-2">/</span>
+        <span class="text-white font-semibold">XL Home Fiber (FTTH)</span>
+      </nav>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <div class="lg:col-span-7 hero-enter">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/12 border border-white/25 text-[11px] font-bold uppercase tracking-wider text-white mb-5">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#3DE0B7]"></span>
+            <span>XL Home Fiber · FTTH {siteConfig.regionLabel}</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-[-0.025em] leading-[1.1] text-white text-balance">
+            Internet Fiber Optic (FTTH) dengan Kecepatan Super.
+          </h1>
+
+          <p class="mt-4 text-[15px] sm:text-base text-blue-50/90 leading-relaxed max-w-xl">
+            Koneksi stabil dan tanpa batas mulai <strong class="text-white">{formatRupiah(fiberEntryPackage.priceTotal)}/bulan</strong> untuk 250 Mbps hingga 500 Mbps. Gratis biaya instalasi selama periode promo di area Jabodetabek yang sudah tercover jalur fiber.
+          </p>
+
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a
+              href={heroWaUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 bg-white hover:bg-blue-50 text-[#003585] font-extrabold text-sm sm:text-[15px] px-5 py-3 rounded-xl shadow-lg shadow-black/15 transition-colors"
+            >
+              <WhatsAppIcon class="w-4 h-4 text-wa-500 shrink-0" />
+              <span>Cek Coverage Fiber</span>
+            </a>
+            <a
+              href="#paket-ftth"
+              class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/18 text-white border border-white/30 font-bold text-sm sm:text-[15px] px-5 py-3 rounded-xl transition-colors"
+            >
+              <span>Lihat 4 Paket</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 hero-enter-delay">
+          <div class="rounded-3xl bg-white/10 border border-white/20 backdrop-blur-sm p-6 sm:p-7 shadow-2xl shadow-black/25">
+            <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#7ff0d4]">
+              Highlight Promo FTTH
+            </p>
+            <div class="mt-4 flex items-end justify-between gap-4 border-b border-white/15 pb-4">
+              <div>
+                <p class="text-xs text-blue-100">Mulai dari</p>
+                <p class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight tabular-nums">
+                  Rp{formatPriceNumber(fiberEntryPackage.priceTotal)}
+                </p>
+                <p class="text-xs text-blue-100 mt-0.5">/bulan · 250 Mbps</p>
+              </div>
+              <div class="text-right">
+                <span class="inline-flex rounded-full bg-[#2cc7a2] px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-[#00235e]">
+                  Gratis Pasang
+                </span>
+                <p class="text-[11px] text-blue-100 mt-2">300 Mbps hanya<br /><strong class="text-white">Rp265.290/bln</strong></p>
+              </div>
+            </div>
+            <ul class="mt-4 space-y-2 text-xs sm:text-[13px] text-blue-50">
+              <li class="flex items-center gap-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-[#5eead4] shrink-0"></span>
+                <span>Kabel fiber optic langsung ke rumah</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-[#5eead4] shrink-0"></span>
+                <span>Koneksi stabil, ping rendah &amp; unlimited</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="h-1.5 w-1.5 rounded-full bg-[#5eead4] shrink-0"></span>
+                <span>Belum dilewati fiber? Cek <a href="/paket" class="underline font-bold text-white hover:text-[#7ff0d4]">XL SATU FWA</a></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5-Cell Stats Band -->
+  <section class="py-6 sm:py-8 bg-[#F5F8FC] border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-px bg-slate-200 border border-slate-200 rounded-2xl overflow-hidden shadow-xs" data-stagger>
+        {fiberStats.map((stat, idx) => (
+          <div
+            data-reveal
+            class:list={[
+              'bg-white px-4 py-5 sm:px-5 sm:py-6',
+              idx === fiberStats.length - 1 ? 'col-span-2 sm:col-span-2 lg:col-span-1 text-center lg:text-left' : '',
+            ]}
+          >
+            <div class="text-lg sm:text-xl font-extrabold text-[#003585] tracking-tight tabular-nums">
+              {stat.value}
+            </div>
+            <div class="text-xs text-slate-600 mt-1 leading-snug">{stat.label}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 FTTH Visual Promo Banners -->
+  <section id="paket-ftth" class="py-16 sm:py-20 bg-[#F5F8FC] scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="mb-10 max-w-2xl" data-reveal>
+        <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+          01 · Daftar Paket FTTH
+        </p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+          Pilih kecepatan XL Home Fiber sesuai kebutuhan rumah.
+        </h2>
+        <p class="mt-2.5 text-sm sm:text-[15px] text-slate-600 leading-relaxed">
+          Semua paket di bawah menggunakan jaringan fiber optic (FTTH) dengan gratis biaya instalasi selama periode promo.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6" data-stagger>
+        {fiberPackages.map((pkg) => (
+          <div data-reveal class="h-full">
+            <FiberPromoBanner pkg={pkg} source="fiber-paket" />
+          </div>
+        ))}
+      </div>
+
+      <p class="mt-6 text-xs text-slate-600">
+        *Nominal harga mengikuti flyer promo resmi XL Home Fiber (setara tarif dasar + PPN 11%) dan sudah gratis biaya instalasi. Ketersediaan jalur kabel fiber (ODP) &amp; syarat promo dikonfirmasi ulang lewat WhatsApp sebelum jadwal pemasangan.
+      </p>
+    </div>
+  </section>
+
+  <!-- Comparison Table: XL Home Fiber vs XL SATU FWA -->
+  <section class="py-16 sm:py-20 bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8" data-reveal>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            02 · Bandingkan Pilihan
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+            XL Home Fiber (FTTH) vs XL SATU FWA.
+          </h2>
+        </div>
+        <a href="/paket" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
+          Lihat paket FWA tanpa kabel →
+        </a>
+      </div>
+
+      <div class="overflow-x-auto border border-slate-200 rounded-2xl bg-white shadow-xs" data-reveal>
+        <table class="w-full text-left border-collapse min-w-[640px]">
+          <thead class="bg-[#F5F8FC] border-b border-slate-200">
+            <tr>
+              <th class="px-6 py-4 text-[11px] font-bold uppercase tracking-wider text-slate-600 w-[26%]">Aspek</th>
+              <th class="px-6 py-4 text-[11px] font-bold uppercase tracking-wider text-[#003585] bg-[#EDF4FC] w-[37%]">XL Home Fiber (FTTH)</th>
+              <th class="px-6 py-4 text-[11px] font-bold uppercase tracking-wider text-slate-700 w-[37%]">XL SATU FWA (Wireless)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-sm">
+            {fwaVsFiberRows.map((row) => (
+              <tr class="hover:bg-slate-50/60 transition-colors">
+                <td class="px-6 py-4 font-bold text-slate-800">{row.aspect}</td>
+                <td class="px-6 py-4 font-medium text-[#003585] bg-[#F5FAFF]">{row.fiber}</td>
+                <td class="px-6 py-4 text-slate-600">{row.fwa}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alur Pemasangan FTTH -->
+  <section class="py-16 sm:py-20 bg-[#F5F8FC] border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14" data-reveal>
+        <div class="lg:col-span-5">
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-3">
+            03 · Alur Pasang
+          </p>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-[#003585] tracking-[-0.03em] leading-[1.12] text-balance">
+            Cek coverage ODP dulu sebelum dijadwalkan.
+          </h2>
+          <p class="mt-4 text-sm sm:text-[15px] text-slate-600 leading-relaxed max-w-md">
+            Karena FTTH membutuhkan jalur kabel fiber di depan rumah, cukup kirim titik lokasi lewat WhatsApp. Gratis tanpa kewajiban daftar.
+          </p>
+          <a
+            href={heroWaUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-7 inline-flex items-center justify-center gap-2 bg-[#003585] hover:bg-[#004799] text-white text-sm font-bold px-5 py-3 rounded-xl shadow-sm transition-colors"
+          >
+            <WhatsAppIcon class="w-4 h-4 shrink-0" />
+            <span>Kirim Share Location</span>
+          </a>
+        </div>
+
+        <div class="lg:col-span-7">
+          <ol class="border-t border-slate-200">
+            {steps.map((step) => (
+              <li class="grid grid-cols-[2.25rem_1fr] sm:grid-cols-[3rem_1fr] gap-x-4 sm:gap-x-6 border-b border-slate-200 py-5 sm:py-6">
+                <span class="text-sm font-extrabold text-[#0F7359] tabular-nums leading-6">{step.num}</span>
+                <div>
+                  <h3 class="text-base sm:text-lg font-extrabold text-[#003585] tracking-tight leading-snug">
+                    {step.title}
+                  </h3>
+                  <p class="mt-1.5 text-sm sm:text-[15px] text-slate-600 leading-relaxed">{step.desc}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Area Links (No Duplicate URLs — cross-link to existing city hubs) -->
+  <section class="py-14 sm:py-16 bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8" data-reveal>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
+            04 · Wilayah Layanan
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#003585] tracking-tight">
+            Cek coverage XL Home Fiber di Jabodetabek.
+          </h2>
+        </div>
+        <a href="/area" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
+          Lihat direktori area →
+        </a>
+      </div>
+
+      <div class="flex flex-wrap gap-2.5" data-reveal>
+        {mainAreas.map((area) => (
+          <a
+            href={`/area/${area.slug}/`}
+            class="inline-flex items-center gap-1.5 rounded-full bg-[#F5F8FC] border border-slate-200 hover:border-[#003585] hover:bg-brand-50 px-4 py-2 text-xs sm:text-sm font-semibold text-[#003585] transition-colors"
+          >
+            <span>{area.name}</span>
+            <span aria-hidden="true" class="text-slate-400">→</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 sm:py-20 bg-[#F5F8FC] border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6" data-reveal>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight text-center mb-10">
+        Pertanyaan Umum XL Home Fiber
+      </h2>
+      <FaqAccordion items={fiberFaqs} />
+    </div>
+  </section>
+
+  <!-- Pre-Footer CTA -->
+  <section class="py-16 sm:py-20 bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
+      <div class="relative rounded-3xl bg-gradient-to-br from-[#00235e] via-[#003d8f] to-[#0066a4] text-white shadow-[0_24px_60px_-24px_rgba(0,53,133,0.45)] overflow-hidden">
+        <img
+          src="/hero-bg.webp"
+          alt=""
+          aria-hidden="true"
+          width="1280"
+          height="720"
+          class="absolute inset-0 w-full h-full object-cover object-center mix-blend-screen opacity-30 pointer-events-none select-none"
+          loading="lazy"
+          decoding="async"
+        />
+
+        <div class="relative z-10 p-6 sm:p-11 lg:p-14 flex flex-col lg:flex-row lg:items-center justify-between gap-7 sm:gap-8">
+          <div class="max-w-2xl">
+            <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#5EEAD4] mb-3">
+              Cek Jalur Fiber Gratis
+            </p>
+            <h2 class="text-2xl sm:text-[36px] font-extrabold text-white tracking-[-0.025em] leading-[1.15] text-balance">
+              Mau tahu apakah alamat rumahmu sudah tercover XL Home Fiber?
+            </h2>
+            <p class="mt-4 text-sm sm:text-base text-blue-50/90 leading-relaxed max-w-xl">
+              Kirim alamat lengkap atau share location ke Mas {siteConfig.salesName}. Kami bantu cek jalur fiber FTTH sekaligus opsi XL SATU FWA jika belum tercover.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end gap-3.5 shrink-0">
+            <a
+              href={bottomWaUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-blue-50 text-[#003585] font-extrabold text-sm sm:text-[15px] px-7 py-3.5 rounded-xl shadow-lg shadow-black/15 transition-all hover:-translate-y-0.5 whitespace-nowrap"
+            >
+              <WhatsAppIcon class="w-4 h-4 text-wa-500 shrink-0" />
+              <span>Chat WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a
+              href="/paket"
+              class="inline-flex items-center gap-1.5 text-sm font-bold text-white/90 hover:text-white transition-colors"
+            >
+              <span>Lihat paket FWA tanpa kabel</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

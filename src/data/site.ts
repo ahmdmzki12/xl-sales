@@ -28,3 +28,10 @@ export function buildDefaultWaMessage(_source: string, area?: string, pkg?: stri
   if (area) parts.push(`di daerah ${area}`);
   return `${parts.join(' ')}. Bisa bantu cek jaringannya?`;
 }
+
+export function buildFiberWaMessage(_source: string, area?: string, pkg?: string): string {
+  const parts = [`Halo Mas ${siteConfig.salesName}, saya mau tanya pemasangan XL Home Fiber (FTTH)`];
+  if (pkg) parts.push(`untuk paket ${pkg}`);
+  if (area) parts.push(`di daerah ${area}`);
+  return `${parts.join(' ')}. Bisa bantu cek coverage kabel fiber di alamat saya?`;
+}

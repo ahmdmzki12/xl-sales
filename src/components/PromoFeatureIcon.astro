@@ -1,6 +1,6 @@
 ---
 interface Props {
-  name: 'cable' | 'signal' | 'stable' | 'install';
+  name: 'cable' | 'signal' | 'stable' | 'install' | 'fiber' | 'speed' | 'shield' | 'leaf';
   class?: string;
 }
 
@@ -36,5 +36,35 @@ const { name, class: className = 'w-4 h-4' } = Astro.props;
   <svg class={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <circle cx="12" cy="12" r="3.2" />
     <path d="M12 3.5v2.2M12 18.3v2.2M3.5 12h2.2M18.3 12h2.2M6 6l1.6 1.6M16.4 16.4 18 18M18 6l-1.6 1.6M7.6 16.4 6 18" />
+  </svg>
+)}
+
+{name === 'fiber' && (
+  <svg class={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M4 17c4 0 4-10 8-10s4 10 8 10" />
+    <path d="M4 12h2M18 12h2" />
+    <circle cx="12" cy="7" r="1.4" fill="currentColor" stroke="none" />
+  </svg>
+)}
+
+{name === 'speed' && (
+  <svg class={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M5 17a8 8 0 1 1 14 0" />
+    <path d="m12 13 4-4" />
+    <circle cx="12" cy="13" r="1.2" fill="currentColor" stroke="none" />
+  </svg>
+)}
+
+{name === 'shield' && (
+  <svg class={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 3 5 6v5.5c0 4.5 3 8.2 7 9.5 4-1.3 7-5 7-9.5V6l-7-3Z" />
+    <path d="m9 12 2 2 4-4" />
+  </svg>
+)}
+
+{name === 'leaf' && (
+  <svg class={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M5 19c8 0 14-5 14-14-9 0-14 6-14 14Z" />
+    <path d="M5 19c3.5-3.5 6.5-6.5 10-10" />
   </svg>
 )}

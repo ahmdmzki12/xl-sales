@@ -526,4 +526,84 @@ export const guides: GuideArticle[] = [
       },
     ],
   },
+  {
+    slug: 'xl-home-fiber-vs-xl-satu-fwa',
+    title: 'XL Home Fiber (FTTH) vs XL SATU FWA: Mana Lebih Cocok?',
+    metaTitle: 'XL Home Fiber (FTTH) vs XL SATU FWA: Bandingkan Sebelum Pasang',
+    metaDescription:
+      'Bandingkan XL Home Fiber (kabel fiber optic 250–500 Mbps mulai Rp254.190) dengan XL SATU FWA (wireless tanpa kabel 50–100 Mbps) agar tidak salah pilih.',
+    category: 'Perbandingan',
+    readTime: '3 menit baca',
+    excerpt:
+      'Bingung pilih jalur kabel fiber FTTH atau wireless FWA? Simak perbedaan kecepatan, harga, dan kecocokan lokasinya di sini.',
+    sections: [
+      {
+        heading: 'Perbedaan Utama Teknologi',
+        paragraphs: [
+          'XL Home Fiber (FTTH / Fiber to the Home) mengalirkan internet lewat kabel serat optik langsung ke dalam rumah, sedangkan XL SATU FWA (Fixed Wireless Access) menangkap sinyal nirkabel 4G/5G tanpa tarik kabel.',
+        ],
+        bullets: [
+          'XL Home Fiber (FTTH): 250 Mbps (Rp254.190), 300 Mbps (Rp265.290), 400 Mbps (Rp331.890), 500 Mbps (Rp442.890) · Gratis biaya instalasi.',
+          'XL SATU FWA: 50 Mbps & 100 Mbps · Tanpa tarik kabel & tanpa bor tembok.',
+        ],
+      },
+      {
+        heading: 'Kapan Pilih Fiber (FTTH), Kapan Pilih FWA?',
+        paragraphs: [
+          'Pilih XL Home Fiber jika alamat rumah kamu sudah dilewati jaringan kabel fiber XL dan kamu butuh kecepatan tinggi (250–500 Mbps), ping rendah untuk gaming, serta kestabilan maksimal.',
+          'Pilih XL SATU FWA jika tinggal di kos, apartemen, kontrakan, atau perumahan baru yang belum dilewati kabel fiber XL maupun port ODP sedang penuh.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'paket-xl-home-fiber-ftth-jabodetabek',
+    title: 'Daftar Harga Paket XL Home Fiber (FTTH) Terbaru Jabodetabek',
+    metaTitle: 'Harga Paket XL Home Fiber (FTTH) Jabodetabek 250–500 Mbps',
+    metaDescription:
+      'Info lengkap harga paket XL Home Fiber (FTTH) Jabodetabek: 250 Mbps Rp254.190, 300 Mbps Rp265.290, 400 Mbps Rp331.890, 500 Mbps Rp442.890. Gratis instalasi.',
+    category: 'Promo',
+    readTime: '2 menit baca',
+    excerpt:
+      'Ringkasan 4 pilihan kecepatan XL Home Fiber (FTTH) dengan koneksi stabil, internet tanpa batas, dan gratis biaya instalasi.',
+    sections: [
+      {
+        heading: 'Pilihan Kecepatan & Harga per Bulan',
+        paragraphs: [
+          'Seluruh paket XL Home Fiber (FTTH) di Jabodetabek sudah gratis biaya instalasi selama periode promo:',
+        ],
+        bullets: [
+          '250 Mbps: Rp254.190/bulan — ideal untuk rumah keluarga, WFH, dan streaming 4K.',
+          '300 Mbps: Rp265.290/bulan — opsi paling hemat (selisih hanya Rp11.100 dari 250 Mbps).',
+          '400 Mbps: Rp331.890/bulan — pas untuk rumah 2 lantai, CCTV, dan upload file besar.',
+          '500 Mbps: Rp442.890/bulan — cocok untuk kantor kecil, studio konten, dan live streaming.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'cara-cek-coverage-xl-home-fiber',
+    title: 'Cara Cek Coverage & Daftar XL Home Fiber (FTTH) di Jabodetabek',
+    metaTitle: 'Cara Cek Coverage XL Home Fiber (FTTH) Jabodetabek via WA',
+    metaDescription:
+      'Panduan cepat mengecek ketersediaan jalur kabel fiber (ODP) XL Home Fiber di alamat rumah Jakarta, Bogor, Depok, Tangerang, dan Bekasi.',
+    category: 'Panduan',
+    readTime: '2 menit baca',
+    excerpt:
+      'Langkah mudah memastikan rumah kamu sudah dilewati jaringan fiber optik XL Home sebelum menjadwalkan instalasi teknisi.',
+    sections: [
+      {
+        heading: 'Langkah Cek Coverage Gratis',
+        paragraphs: [
+          'Karena layanan FTTH memerlukan ketersediaan jalur kabel fiber dan port ODP terdekat, pengecekan dilakukan langsung berdasarkan titik alamat:',
+        ],
+        bullets: [
+          '1. Kirim alamat lengkap atau share location rumah lewat WhatsApp.',
+          '2. Tim kami cek apakah titik rumah kamu sudah masuk jangkauan XL Home Fiber.',
+          '3. Jika tersedia, pilih paket 250 / 300 / 400 / 500 Mbps lalu lanjutkan jadwal teknisi (gratis biaya instalasi).',
+          '4. Jika belum tercover fiber, kamu tetap bisa menggunakan alternatif XL SATU FWA tanpa tarik kabel.',
+        ],
+      },
+    ],
+  },
 ];
