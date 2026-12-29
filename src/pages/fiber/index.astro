@@ -134,7 +134,8 @@ const structuredData = [
       decoding="async"
     />
     <div
-      class="absolute -right-24 top-10 h-72 w-72 rounded-full bg-[#38bdf8]/25 blur-3xl pointer-events-none"
+      class="absolute inset-0 pointer-events-none"
+      style="background: radial-gradient(420px circle at 90% 22%, rgba(56, 189, 248, 0.24), transparent 70%);"
       aria-hidden="true"
     ></div>
 
@@ -180,7 +181,7 @@ const structuredData = [
         </div>
 
         <div class="lg:col-span-5 hero-enter-delay">
-          <div class="rounded-3xl bg-white/10 border border-white/20 backdrop-blur-sm p-6 sm:p-7 shadow-2xl shadow-black/25">
+          <div class="rounded-3xl bg-white/12 border border-white/25 p-6 sm:p-7 shadow-2xl shadow-black/25">
             <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#7ff0d4]">
               Highlight Promo FTTH
             </p>
@@ -220,7 +221,7 @@ const structuredData = [
   </section>
 
   <!-- 5-Cell Stats Band -->
-  <section class="py-6 sm:py-8 bg-[#F5F8FC] border-b border-slate-200">
+  <section class="defer-paint [--cv-h:380px] py-6 sm:py-8 bg-[#F5F8FC] border-b border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-px bg-slate-200 border border-slate-200 rounded-2xl overflow-hidden shadow-xs" data-stagger>
         {fiberStats.map((stat, idx) => (
@@ -242,7 +243,7 @@ const structuredData = [
   </section>
 
   <!-- 4 FTTH Visual Promo Banners -->
-  <section id="paket-ftth" class="py-16 sm:py-20 bg-[#F5F8FC] scroll-mt-16">
+  <section id="paket-ftth" class="defer-paint [--cv-h:1700px] md:[--cv-h:900px] py-16 sm:py-20 bg-[#F5F8FC] scroll-mt-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="mb-10 max-w-2xl" data-reveal>
         <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-[#0F7359] mb-2">
@@ -258,7 +259,7 @@ const structuredData = [
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6" data-stagger>
         {fiberPackages.map((pkg) => (
-          <div data-reveal class="h-full">
+          <div data-reveal class="defer-paint h-full [--cv-h:370px] sm:[--cv-h:380px]">
             <FiberPromoBanner pkg={pkg} source="fiber-paket" />
           </div>
         ))}
@@ -271,7 +272,7 @@ const structuredData = [
   </section>
 
   <!-- Comparison Table: XL Home Fiber vs XL SATU FWA -->
-  <section class="py-16 sm:py-20 bg-white border-t border-slate-200">
+  <section class="defer-paint [--cv-h:620px] py-16 sm:py-20 bg-white border-t border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8" data-reveal>
         <div>
@@ -311,7 +312,7 @@ const structuredData = [
   </section>
 
   <!-- Alur Pemasangan FTTH -->
-  <section class="py-16 sm:py-20 bg-[#F5F8FC] border-t border-slate-200">
+  <section class="defer-paint [--cv-h:880px] lg:[--cv-h:520px] py-16 sm:py-20 bg-[#F5F8FC] border-t border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14" data-reveal>
         <div class="lg:col-span-5">
@@ -355,7 +356,7 @@ const structuredData = [
   </section>
 
   <!-- Area Links (No Duplicate URLs — cross-link to existing city hubs) -->
-  <section class="py-14 sm:py-16 bg-white border-t border-slate-200">
+  <section class="defer-paint [--cv-h:320px] py-14 sm:py-16 bg-white border-t border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8" data-reveal>
         <div>
@@ -378,7 +379,7 @@ const structuredData = [
             class="inline-flex items-center gap-1.5 rounded-full bg-[#F5F8FC] border border-slate-200 hover:border-[#003585] hover:bg-brand-50 px-4 py-2 text-xs sm:text-sm font-semibold text-[#003585] transition-colors"
           >
             <span>{area.name}</span>
-            <span aria-hidden="true" class="text-slate-400">→</span>
+            <span aria-hidden="true" class="text-slate-600">→</span>
           </a>
         ))}
       </div>
@@ -386,7 +387,7 @@ const structuredData = [
   </section>
 
   <!-- FAQ -->
-  <section class="py-16 sm:py-20 bg-[#F5F8FC] border-t border-slate-200">
+  <section class="defer-paint [--cv-h:720px] py-16 sm:py-20 bg-[#F5F8FC] border-t border-slate-200">
     <div class="max-w-4xl mx-auto px-4 sm:px-6" data-reveal>
       <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight text-center mb-10">
         Pertanyaan Umum XL Home Fiber
@@ -396,7 +397,7 @@ const structuredData = [
   </section>
 
   <!-- Pre-Footer CTA -->
-  <section class="py-16 sm:py-20 bg-white border-t border-slate-200">
+  <section class="defer-paint [--cv-h:380px] py-16 sm:py-20 bg-white border-t border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
       <div class="relative rounded-3xl bg-gradient-to-br from-[#00235e] via-[#003d8f] to-[#0066a4] text-white shadow-[0_24px_60px_-24px_rgba(0,53,133,0.45)] overflow-hidden">
         <img

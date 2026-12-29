@@ -280,7 +280,7 @@ const structuredData = [
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5" data-stagger>
         {fiberPackages.map((pkg) => (
-          <div data-reveal class="h-full">
+          <div data-reveal class="defer-paint h-full [--cv-h:370px] sm:[--cv-h:380px]">
             <FiberPromoBanner pkg={pkg} source="beranda-fiber" />
           </div>
         ))}

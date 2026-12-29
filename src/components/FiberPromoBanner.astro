@@ -18,6 +18,8 @@ const waUrl = buildWhatsAppUrl(
   buildFiberWaMessage(source, areaName, `${pkg.name} (${formatRupiah(pkg.priceTotal)}/bulan)`),
 );
 const headingId = `fiber-${pkg.id}`;
+const lineGrad1 = `ftth-line-1-${pkg.id}`;
+const lineGrad2 = `ftth-line-2-${pkg.id}`;
 
 const features = [
   { icon: 'speed' as const, title: 'Super Cepat', desc: `Hingga ${pkg.speedValue} Mbps` },
@@ -40,14 +42,6 @@ const features = [
 
   <!-- Fiber light background accents -->
   <div class="fiber-grid pointer-events-none absolute inset-0 -z-10" aria-hidden="true"></div>
-  <div
-    class="pointer-events-none absolute -right-12 -top-10 -z-10 h-44 w-44 rounded-full bg-[#38bdf8]/30 blur-2xl"
-    aria-hidden="true"
-  ></div>
-  <div
-    class="pointer-events-none absolute -left-16 bottom-12 -z-10 h-36 w-36 rounded-full bg-[#2cc7a2]/25 blur-2xl"
-    aria-hidden="true"
-  ></div>
 
   <!-- Decorative glowing fiber optic arcs sweeping toward the router -->
   <svg
@@ -59,13 +53,13 @@ const features = [
   >
     <path
       d="M-10 155 C 120 140, 210 75, 410 38"
-      stroke="url(#ftth-line-1)"
+      stroke={`url(#${lineGrad1})`}
       stroke-width="3"
       stroke-linecap="round"
     />
     <path
       d="M-10 172 C 140 152, 240 96, 410 62"
-      stroke="url(#ftth-line-2)"
+      stroke={`url(#${lineGrad2})`}
       stroke-width="1.8"
       stroke-linecap="round"
     />
@@ -76,12 +70,12 @@ const features = [
       stroke-dasharray="4 6"
     />
     <defs>
-      <linearGradient id="ftth-line-1" x1="0" y1="160" x2="400" y2="40" gradientUnits="userSpaceOnUse">
+      <linearGradient id={lineGrad1} x1="0" y1="160" x2="400" y2="40" gradientUnits="userSpaceOnUse">
         <stop stop-color="#2cc7a2" stop-opacity="0" />
         <stop offset="0.5" stop-color="#5eead4" stop-opacity="0.95" />
         <stop offset="1" stop-color="#bae6fd" stop-opacity="0.2" />
       </linearGradient>
-      <linearGradient id="ftth-line-2" x1="0" y1="170" x2="400" y2="62" gradientUnits="userSpaceOnUse">
+      <linearGradient id={lineGrad2} x1="0" y1="170" x2="400" y2="62" gradientUnits="userSpaceOnUse">
         <stop stop-color="#38bdf8" stop-opacity="0" />
         <stop offset="0.55" stop-color="#7dd3fc" stop-opacity="0.85" />
         <stop offset="1" stop-color="#ffffff" stop-opacity="0" />

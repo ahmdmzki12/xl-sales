@@ -12,6 +12,7 @@ const waUrl = buildWhatsAppUrl(buildDefaultWaMessage('panduan-index'));
   description="Kumpulan panduan lengkap seputar XL SATU FWA: perbedaan dengan WiFi fiber, arti promo Bayar 3 Dapat 4, syarat daftar, dan tips sinyal di Jabodetabek."
   canonicalPath="/panduan"
   source="panduan-index"
+  preloadHero={true}
 >
   <section class="relative overflow-hidden bg-gradient-to-br from-[#003585] via-[#005CA1] to-[#006FAE] text-white pt-28 sm:pt-32 pb-14 sm:pb-16">
     <img
@@ -20,6 +21,7 @@ const waUrl = buildWhatsAppUrl(buildDefaultWaMessage('panduan-index'));
       aria-hidden="true"
       width="1280"
       height="720"
+      fetchpriority="high"
       class="absolute inset-0 w-full h-full object-cover object-center mix-blend-screen opacity-45 pointer-events-none select-none"
       loading="eager"
       decoding="async"
@@ -42,11 +44,14 @@ const waUrl = buildWhatsAppUrl(buildDefaultWaMessage('panduan-index'));
   <section class="defer-paint bg-[#F5F8FC] py-16 sm:py-20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" data-stagger>
-        {guides.map((guide) => (
+        {guides.map((guide, idx) => (
           <a
             data-reveal
             href={`/panduan/${guide.slug}`}
-            class="group rounded-2xl bg-white border border-slate-200 hover:border-[#005CA1]/50 hover:-translate-y-1 p-6 flex flex-col justify-between transition-all duration-300 shadow-xs"
+            class:list={[
+              'group rounded-2xl bg-white border border-slate-200 hover:border-[#005CA1]/50 hover:-translate-y-1 p-6 flex flex-col justify-between transition-all duration-300 shadow-xs',
+              idx >= 2 ? 'defer-paint [--cv-h:240px]' : '',
+            ]}
           >
             <div>
               <div class="flex items-center justify-between gap-2 mb-4">
