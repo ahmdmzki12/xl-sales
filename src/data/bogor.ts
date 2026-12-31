@@ -44,7 +44,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kota',
     regionLabel: 'Kota Bogor',
     regionShort: 'Kota Bogor',
-    kodePos: '16111?16119',
+    kodePos: '16111–16119',
     wilayah: [
       { name: 'Balungbangjaya', type: 'Kelurahan', kodePos: '16116' },
       { name: 'Bubulak', type: 'Kelurahan', kodePos: '16115' },
@@ -70,16 +70,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Kos mahasiswa, rumah & WFH',
     useCases: [
       {
-        title: 'Rumah & keluarga di Semplak',
-        description: 'Hunian di Semplak dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Bogor Barat sebagai kawasan kampus & perumahan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Kos & kontrakan sekitar Semplak sampai Bubulak',
+        description: 'Mahasiswa dan pekerja yang ngekos di Sindangbarang, Loji, atau Bubulak bisa pasang WiFi sendiri tanpa minta izin bor dinding ke pemilik kos. Router cukup dicolok ke stopkontak dekat jendela.',
       },
       {
-        title: 'Usaha & ruko di Sindangbarang',
-        description: 'Ruko dan usaha di sekitar Sindangbarang dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Bogor Barat.',
+        title: 'Rumah keluarga & WFH di Cilendek dan Situgede',
+        description: 'Keluarga dengan beberapa gawai sekaligus terbantu dengan koneksi unlimited 50–100 Mbps untuk rapat daring, tugas sekolah, dan tayangan TV pintar tanpa berebut kuota HP.',
       },
       {
-        title: 'Kos & hunian sewa di Loji',
-        description: 'Pemilik kos dan kontrakan di Loji bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Warung kopi, laundry & ruko sepanjang akses kampus',
+        description: 'Pelaku usaha lokal di koridor Bogor Barat memakai jaringan nirkabel untuk mesin kasir digital, pembayaran QRIS, dan CCTV toko tanpa harus menunggu penarikan kabel baru.',
       },
     ],
     localAreas: [
@@ -95,20 +95,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Bogor Barat, Kota Bogor tanpa tarik kabel. Cek sinyal gratis di Semplak, Sindangbarang, Loji & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Bogor Barat?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Bogor Barat, Kota Bogor. Kami melayani pengecekan sinyal gratis di Semplak, Sindangbarang, Loji, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah XL SATU FWA tersedia untuk kos dan rumah di Bogor Barat?',
+        answer: 'Pengecekan jaringan mencakup seluruh 16 kelurahan di Kecamatan Bogor Barat, mulai dari Semplak, Sindangbarang, Loji, Cilendek, Bubulak, hingga Situgede. Aktivasi dilakukan setelah titik lokasi dipastikan menangkap sinyal stabil.',
       },
       {
-        question: 'Kelurahan apa saja di Kecamatan Bogor Barat?',
-        answer: 'Kecamatan Bogor Barat memiliki 16 kelurahan dengan kode pos wilayah 16111?16119: Balungbangjaya, Bubulak, Cilendek Barat, Cilendek Timur, Curug, Curugmekar, Gunungbatu, Loji, Margajaya, Menteng, Pasirjaya, Pasirkuda, Pasirmulya, Semplak, Sindangbarang, Situgede. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Bagaimana cara cek cakupan per kelurahan di Bogor Barat?',
+        answer: 'Kirim nama kelurahan (kode pos 16111–16119), alamat jalan, dan share location lewat WhatsApp. Untuk kamar kos lantai dua atau kontrakan dalam gang, tambahkan patokan lantai agar estimasi posisi router lebih tepat.',
       },
       {
-        question: 'Apakah cocok untuk kos mahasiswa, rumah & wfh di Bogor Barat?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk kos mahasiswa, rumah & wfh di Sindangbarang, Loji, dan Cilendek. Sinyal di Bogor Barat perlu dicek di kamar kos yang rapat, rumah di gang sempit, dan bangunan dua lantai di sekitar Semplak. Kirim alamat lengkap atau share location untuk pengecekan awal.',
+        question: 'Lebih baik pilih 50 Mbps atau 100 Mbps untuk kebutuhan WFH dan kos?',
+        answer: 'Paket 50 Mbps umumnya cukup untuk 1–4 perangkat kerja dan hiburan harian. Jika satu rumah atau kontrakan dipakai bersama 5 perangkat ke atas dengan rapat video rutin, opsi 100 Mbps lebih lega.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Semplak dan area Bogor Barat lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Bogor Barat perlu dicek di kamar kos yang rapat, rumah di gang sempit, dan bangunan dua lantai di sekitar Semplak. Kirim alamat lengkap atau share location untuk pengecekan awal.',
+        question: 'Apakah pemasangan di kamar kos perlu menarik kabel fiber?',
+        answer: 'Tidak perlu. Perangkat XL SATU FWA berbasis nirkabel 5G sehingga tanpa tarik kabel luar maupun pelubangan tembok, aman untuk hunian sewa.',
       },
     ],
     nearbySlugs: ['bogor-tengah', 'bogor-utara', 'tanah-sareal', 'dramaga', 'bogor-selatan', 'ciampea'],
@@ -119,7 +119,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kota',
     regionLabel: 'Kota Bogor',
     regionShort: 'Kota Bogor',
-    kodePos: '16131?16139',
+    kodePos: '16131–16139',
     wilayah: [
       { name: 'Batutulis', type: 'Kelurahan', kodePos: '16131' },
       { name: 'Bojongkerta', type: 'Kelurahan', kodePos: '16139' },
@@ -145,16 +145,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah keluarga, kos & cluster',
     useCases: [
       {
-        title: 'Rumah & keluarga di Batutulis',
-        description: 'Hunian di Batutulis dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Bogor Selatan sebagai kawasan heritage & perbukitan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Hunian cluster di Rancamaya & Pamoyanan',
+        description: 'Kawasan perumahan berkontur di Bogor Selatan cocok memakai jaringan nirkabel bila slot ODP fiber belum masuk atau sedang penuh. Penempatan modem diarahkan ke sisi rumah yang terbuka.',
       },
       {
-        title: 'Usaha & ruko di Empang',
-        description: 'Ruko dan usaha di sekitar Empang dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Bogor Selatan.',
+        title: 'Rumah keluarga & usaha lokal di Empang dan Batutulis',
+        description: 'Dari rumah tinggal di kawasan heritage hingga toko dan bengkel di sekitar Empang, internet tanpa batas membantu aktivitas pembayaran digital, komunikasi WhatsApp bisnis, dan pemantauan kamera keamanan.',
       },
       {
-        title: 'Kos & hunian sewa di Rancamaya',
-        description: 'Pemilik kos dan kontrakan di Rancamaya bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Kos pekerja & rumah sewa di Cipaku dan Lawanggintung',
+        description: 'Penyewa kontrakan di akses selatan Kota Bogor dapat menikmati WiFi rumah cepat dengan proses pasang ringkas tanpa merusak tembok atau mengubah instalasi bangunan.',
       },
     ],
     localAreas: [
@@ -170,20 +170,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Bogor Selatan, Kota Bogor tanpa tarik kabel. Cek sinyal gratis di Batutulis, Empang, Rancamaya & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Bogor Selatan?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Bogor Selatan, Kota Bogor. Kami melayani pengecekan sinyal gratis di Batutulis, Empang, Rancamaya, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah wilayah berbukit di Bogor Selatan bisa dicek sinyalnya?',
+        answer: 'Bisa. Kami melayani cek jaringan gratis di seluruh 16 kelurahan Bogor Selatan termasuk Batutulis, Empang, Rancamaya, Pamoyanan, Cipaku, dan Lawanggintung. Pengaruh kontur dan pepohonan dicek langsung dari titik alamatmu.',
       },
       {
-        question: 'Kelurahan apa saja di Kecamatan Bogor Selatan?',
-        answer: 'Kecamatan Bogor Selatan memiliki 16 kelurahan dengan kode pos wilayah 16131?16139: Batutulis, Bojongkerta, Bondongan, Cikaret, Cipaku, Empang, Genteng, Harjasari, Kertamaya, Lawanggintung, Muarasari, Mulyaharja, Pakuan, Pamoyanan, Rancamaya, Ranggamekar. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Kode pos mana saja yang termasuk cakupan Bogor Selatan?',
+        answer: 'Seluruh kelurahan di Kecamatan Bogor Selatan berada di rentang kode pos 16131–16139. Kamu cukup sebutkan kelurahan dan patokan jalan terdekat saat mengirim pesan WhatsApp.',
       },
       {
-        question: 'Apakah cocok untuk rumah keluarga, kos & cluster di Bogor Selatan?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah keluarga, kos & cluster di Empang, Rancamaya, dan Pamoyanan. Kontur berbukit di Rancamaya dan Kertamaya bisa memengaruhi kekuatan sinyal di dalam rumah. Kami sarankan cek titik lokasi dan lantai bangunan sebelum menentukan penempatan modem.',
+        question: 'Apakah ada pilihan kabel fiber optic kalau jalur ODP tersedia di rumah saya?',
+        answer: 'Ada. Selain XL SATU FWA nirkabel, kamu juga bisa menanyakan ketersediaan jalur XL Home Fiber (FTTH) berkecepatan 250–500 Mbps di halaman Fiber.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Batutulis dan area Bogor Selatan lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Kontur berbukit di Rancamaya dan Kertamaya bisa memengaruhi kekuatan sinyal di dalam rumah. Kami sarankan cek titik lokasi dan lantai bangunan sebelum menentukan penempatan modem.',
+        question: 'Perlu menyiapkan apa sebelum teknisi datang ke lokasi?',
+        answer: 'Setelah hasil cek sinyal dinyatakan layak dan paket dipilih, siapkan KTP, nomor WhatsApp aktif, serta titik colokan listrik dekat jendela atau ruang depan untuk hasil tangkapan sinyal optimal.',
       },
     ],
     nearbySlugs: ['bogor-tengah', 'bogor-barat', 'bogor-timur', 'ciomas', 'tamansari', 'cijeruk'],
@@ -194,7 +194,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kota',
     regionLabel: 'Kota Bogor',
     regionShort: 'Kota Bogor',
-    kodePos: '16121?16129',
+    kodePos: '16121–16129',
     wilayah: [
       { name: 'Babakan', type: 'Kelurahan', kodePos: '16128' },
       { name: 'Babakanpasar', type: 'Kelurahan', kodePos: '16126' },
@@ -215,16 +215,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Kos, kafe, kantor & hunian kota',
     useCases: [
       {
-        title: 'Rumah & keluarga di Kebun Raya Bogor',
-        description: 'Hunian di Kebun Raya Bogor dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Bogor Tengah sebagai pusat kota & kawasan heritage membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Kafe, restoran & bisnis di Jl. Pajajaran dan Pasar Bogor',
+        description: 'Koneksi unlimited mendukung transaksi kasir online, layar pesanan, WiFi tamu, dan kamera keamanan di area komersial ramai pusat kota tanpa perlu membongkar interior ruko lama.',
       },
       {
-        title: 'Usaha & ruko di Istana Bogor',
-        description: 'Ruko dan usaha di sekitar Istana Bogor dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Bogor Tengah.',
+        title: 'Kantor kecil & studio kreatif dekat Kebun Raya Bogor',
+        description: 'Tim kecil di sekitar Taman Sempur maupun Istana Bogor mendapatkan akses rapat video dan unggah file yang stabil dengan aktivasi lebih cepat dibanding antre tarik kabel.',
       },
       {
-        title: 'Kos & hunian sewa di Stasiun Bogor',
-        description: 'Pemilik kos dan kontrakan di Stasiun Bogor bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Kos & apartemen komuter sekitar Stasiun Bogor',
+        description: 'Pekerja KRL yang tinggal di hunian padat pusat kota bisa memasang modem nirkabel sendiri di kamar atau unit sewa tanpa khawatir soal aturan bor dinding.',
       },
     ],
     localAreas: [
@@ -240,20 +240,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Bogor Tengah, Kota Bogor tanpa tarik kabel. Cek sinyal gratis di Kebun Raya Bogor, Istana Bogor, Stasiun Bogor & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Bogor Tengah?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Bogor Tengah, Kota Bogor. Kami melayani pengecekan sinyal gratis di Kebun Raya Bogor, Istana Bogor, Stasiun Bogor, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Bisakah pasang XL SATU FWA di gedung tua atau ruko area Bogor Tengah?',
+        answer: 'Bisa dicek untuk 11 kelurahan pusat kota (kode pos 16121–16129), termasuk sekitar Stasiun Bogor, Jl. Pajajaran, Taman Sempur, dan Pasar Bogor. Bangunan berdinding tebal tetap dicek kekuatan sinyalnya di sisi jendela terlebih dahulu.',
       },
       {
-        question: 'Kelurahan apa saja di Kecamatan Bogor Tengah?',
-        answer: 'Kecamatan Bogor Tengah memiliki 11 kelurahan dengan kode pos wilayah 16121?16129: Babakan, Babakanpasar, Cibogor, Ciwaringin, Gudang, Kebonkelapa, Pabaton, Paledang, Panaragan, Sempur, Tegallega. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah cocok untuk WiFi tamu kafe atau warung kopi di Pajajaran?',
+        answer: 'Cocok untuk usaha skala kecil hingga menengah. Untuk kebutuhan tamu yang terhubung bersamaan, kami biasanya menyarankan paket 100 Mbps supaya lalu lintas kasir dan transaksi QRIS tetap lancar.',
       },
       {
-        question: 'Apakah cocok untuk kos, kafe, kantor & hunian kota di Bogor Tengah?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk kos, kafe, kantor & hunian kota di Istana Bogor, Stasiun Bogor, dan Taman Sempur. Di Bogor Tengah, sinyal perlu dicek di lantai atas bangunan lama, ruko rapat, dan kos yang tertutup gedung tinggi. Kirim share location dan nomor lantai agar posisi modem bisa diestimasi sebelum teknisi datang.',
+        question: 'Bagaimana prosedur pemasangan untuk unit kos dekat Stasiun Bogor?',
+        answer: 'Kirim nama jalan, lantai kamar, dan share location lewat WhatsApp. Setelah sinyal dinyatakan oke dan pembayaran awal selesai, tim akan mengatur jadwal pasang ke lokasi.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Kebun Raya Bogor dan area Bogor Tengah lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Bogor Tengah, sinyal perlu dicek di lantai atas bangunan lama, ruko rapat, dan kos yang tertutup gedung tinggi. Kirim share location dan nomor lantai agar posisi modem bisa diestimasi sebelum teknisi datang.',
+        question: 'Apa bedanya FWA dengan XL Home Fiber di pusat Kota Bogor?',
+        answer: 'FWA memakai sinyal nirkabel tanpa tarik kabel luar, jadi praktis untuk penyewa dan bangunan heritage. Jika alamatmu bisa ditarik kabel dan membutuhkan kecepatan 250–500 Mbps, XL Home Fiber bisa dijadikan pembanding.',
       },
     ],
     nearbySlugs: ['bogor-utara', 'bogor-barat', 'bogor-selatan', 'bogor-timur', 'tanah-sareal'],
@@ -264,7 +264,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kota',
     regionLabel: 'Kota Bogor',
     regionShort: 'Kota Bogor',
-    kodePos: '16141?16146',
+    kodePos: '16141–16146',
     wilayah: [
       { name: 'Baranangsiang', type: 'Kelurahan', kodePos: '16143' },
       { name: 'Katulampa', type: 'Kelurahan', kodePos: '16144' },
@@ -280,16 +280,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Kos, ruko & usaha kuliner',
     useCases: [
       {
-        title: 'Rumah & keluarga di Baranangsiang',
-        description: 'Hunian di Baranangsiang dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Bogor Timur sebagai kawasan katulampa & kampus membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Ruko kuliner & toko ritel sepanjang koridor Tajur',
+        description: 'Deretan usaha di Tajur dan Sukasari terbantu dengan koneksi cepat untuk aplikasi pesan-antar, pembayaran non-tunai, serta CCTV kasir tanpa repot urusan jalur kabel udara.',
       },
       {
-        title: 'Usaha & ruko di Katulampa',
-        description: 'Ruko dan usaha di sekitar Katulampa dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Bogor Timur.',
+        title: 'Hunian keluarga & rumah sewa di Katulampa dan Baranangsiang',
+        description: 'Posisi dekat pusat kota dan akses tol membuat banyak keluarga di Baranangsiang dan Katulampa mengandalkan WiFi rumah yang siap dipakai bekerja hybrid dan belajar daring.',
       },
       {
-        title: 'Kos & hunian sewa di Tajur',
-        description: 'Pemilik kos dan kontrakan di Tajur bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Kos karyawan & mahasiswa di Sindangrasa dan Sindangsari',
+        description: 'Tanpa biaya instalasi dan tanpa pelubangan tembok, penghuni kos di Bogor Timur dapat memiliki internet pribadi yang mudah dipindahkan bila masa sewa berakhir.',
       },
     ],
     localAreas: [
@@ -305,20 +305,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Bogor Timur, Kota Bogor tanpa tarik kabel. Cek sinyal gratis di Baranangsiang, Katulampa, Tajur & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Bogor Timur?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Bogor Timur, Kota Bogor. Kami melayani pengecekan sinyal gratis di Baranangsiang, Katulampa, Tajur, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Kelurahan mana saja yang masuk area cek sinyal Bogor Timur?',
+        answer: 'Keenam kelurahan di Kecamatan Bogor Timur — Baranangsiang, Katulampa, Sukasari, Tajur, Sindangrasa, dan Sindangsari (kode pos 16141–16146) — seluruhnya bisa dicek sinyalnya gratis via WhatsApp.',
       },
       {
-        question: 'Kelurahan apa saja di Kecamatan Bogor Timur?',
-        answer: 'Kecamatan Bogor Timur memiliki 6 kelurahan dengan kode pos wilayah 16141?16146: Baranangsiang, Katulampa, Sindangrasa, Sindangsari, Sukasari, Tajur. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah jaringan stabil untuk toko yang menerima order online di Tajur?',
+        answer: 'Selama titik ruko mendapat sinyal memadai saat pengecekan, koneksi unlimited 50–100 Mbps nyaman dipakai untuk tablet order online, mesin EDC/QRIS, dan kamera pengawas.',
       },
       {
-        question: 'Apakah cocok untuk kos, ruko & usaha kuliner di Bogor Timur?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk kos, ruko & usaha kuliner di Katulampa, Tajur, dan Sukasari. Di sekitar Katulampa dan Tajur, kondisi bangunan dan pepohonan bisa memengaruhi sinyal. Kirim titik lokasi agar kami bisa memperkirakan posisi modem terbaik di rumah atau ruko.',
+        question: 'Berapa lama estimasi aktivasi setelah alamat lolos pengecekan?',
+        answer: 'Setelah data verifikasi dan pembayaran awal dikonfirmasi, jadwal pemasangan oleh teknisi disesuaikan antrean hari tersebut sehingga umumnya lebih cepat dari proses penarikan kabel fiber.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Baranangsiang dan area Bogor Timur lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di sekitar Katulampa dan Tajur, kondisi bangunan dan pepohonan bisa memengaruhi sinyal. Kirim titik lokasi agar kami bisa memperkirakan posisi modem terbaik di rumah atau ruko.',
+        question: 'Bisa cek dulu apakah alamat di Katulampa lebih cocok FWA atau fiber?',
+        answer: 'Bisa. Kirimkan satu share location saja ke WhatsApp, kami bantu cek kelayakan sinyal XL SATU FWA sekaligus ketersediaan jalur kabel XL Home Fiber di titik rumahmu.',
       },
     ],
     nearbySlugs: ['bogor-tengah', 'bogor-utara', 'bogor-selatan', 'sukaraja', 'babakan-madang', 'ciawi'],
@@ -329,7 +329,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kota',
     regionLabel: 'Kota Bogor',
     regionShort: 'Kota Bogor',
-    kodePos: '16151?16158',
+    kodePos: '16151–16158',
     wilayah: [
       { name: 'Bantarjati', type: 'Kelurahan', kodePos: '16153' },
       { name: 'Cibuluh', type: 'Kelurahan', kodePos: '16151' },
@@ -347,16 +347,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Perumahan keluarga & kos',
     useCases: [
       {
-        title: 'Rumah & keluarga di Bantarjati',
-        description: 'Hunian di Bantarjati dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Bogor Utara sebagai kawasan perumahan & akses tol membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Perumahan keluarga di Bantarjati, Tanahbaru & Cimahpar',
+        description: 'Hunian tapak di sekitar akses tol Bogor Utara cocok memakai XL SATU FWA sebagai internet utama rumah tangga untuk rapat jarak jauh, streaming keluarga, hingga perangkat rumah pintar.',
       },
       {
-        title: 'Usaha & ruko di Tanahbaru',
-        description: 'Ruko dan usaha di sekitar Tanahbaru dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Bogor Utara.',
+        title: 'Hunian sewa & kontrakan dekat Kedunghalang dan Ciparigi',
+        description: 'Pekerja harian di jalur utara Bogor membutuhkan WiFi praktis tanpa komitmen instalasi rumit di dinding rumah kontrakan. Sewa modem sudah masuk harga paket.',
       },
       {
-        title: 'Kos & hunian sewa di Cibuluh',
-        description: 'Pemilik kos dan kontrakan di Cibuluh bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Usaha jasa, bengkel & mini market sekitar Cibuluh',
+        description: 'Jaringan tanpa batas memastikan sistem stok, absensi karyawan, kamera keamanan, dan transaksi nontunai di sepanjang koridor Cibuluh berjalan tanpa kendala kuota.',
       },
     ],
     localAreas: [
@@ -372,20 +372,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Bogor Utara, Kota Bogor tanpa tarik kabel. Cek sinyal gratis di Bantarjati, Tanahbaru, Cibuluh & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Bogor Utara?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Bogor Utara, Kota Bogor. Kami melayani pengecekan sinyal gratis di Bantarjati, Tanahbaru, Cibuluh, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah 8 kelurahan di Bogor Utara bisa pasang XL SATU FWA?',
+        answer: 'Semua kelurahan di Kecamatan Bogor Utara (kode pos 16151–16158), termasuk Bantarjati, Tanahbaru, Cibuluh, Cimahpar, Kedunghalang, dan Ciparigi, dapat dicek ketersediaan sinyalnya sebelum mendaftar.',
       },
       {
-        question: 'Kelurahan apa saja di Kecamatan Bogor Utara?',
-        answer: 'Kecamatan Bogor Utara memiliki 8 kelurahan dengan kode pos wilayah 16151?16158: Bantarjati, Cibuluh, Ciluar, Cimahpar, Ciparigi, Kedunghalang, Tanahbaru, Tegalgundil. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Rumah saya dua lantai di Cimahpar, apakah sinyalnya tetap merata?',
+        answer: 'Penempatan router biasanya disarankan dekat jendela menghadap arah menara terdekat. Untuk rumah bertingkat yang luas, tambahan extender internal bisa dipertimbangkan setelah kecepatan di titik modem dites.',
       },
       {
-        question: 'Apakah cocok untuk perumahan keluarga & kos di Bogor Utara?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk perumahan keluarga & kos di Tanahbaru, Cibuluh, dan Cimahpar. Sinyal di Bogor Utara perlu dicek di blok perumahan yang tertutup atap beton dan rumah di ujung gang. Sertakan nama perumahan, blok, dan lantai saat kirim lokasi lewat WhatsApp.',
+        question: 'Apakah ada biaya tambahan di luar harga paket bulanan?',
+        answer: 'Harga paket yang tertera sudah mencakup PPN, sewa perangkat modem WiFi, dan promo gratis biaya pemasangan. Tidak ada biaya tarik kabel tambahan.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Bantarjati dan area Bogor Utara lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Bogor Utara perlu dicek di blok perumahan yang tertutup atap beton dan rumah di ujung gang. Sertakan nama perumahan, blok, dan lantai saat kirim lokasi lewat WhatsApp.',
+        question: 'Langkah apa yang harus dilakukan untuk mulai cek jaringan?',
+        answer: 'Cukup kirimkan nama jalan, blok rumah/nomor, atau share location Google Maps lewat WhatsApp agar tim kami segera memeriksa kualitas sinyal di sekitarmu.',
       },
     ],
     nearbySlugs: ['bogor-tengah', 'bogor-barat', 'tanah-sareal', 'babakan-madang', 'citeureup', 'sukaraja'],
@@ -396,7 +396,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kota',
     regionLabel: 'Kota Bogor',
     regionShort: 'Kota Bogor',
-    kodePos: '16161?16169',
+    kodePos: '16161–16169',
     wilayah: [
       { name: 'Cibadak', type: 'Kelurahan', kodePos: '16166' },
       { name: 'Kayumanis', type: 'Kelurahan', kodePos: '16169' },
@@ -417,16 +417,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Cluster, ruko & rumah keluarga',
     useCases: [
       {
-        title: 'Rumah & keluarga di Taman Yasmin',
-        description: 'Hunian di Taman Yasmin dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Tanah Sareal sebagai perumahan yasmin & pusat hunian membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Cluster modern di Taman Yasmin & Kedungbadak',
+        description: 'Penghuni perumahan besar maupun cluster baru di koridor Yasmin sering memilih FWA saat tidak ingin menunggu perluasan port fiber atau ingin pasang rapi tanpa kabel melintang di fasad.',
       },
       {
-        title: 'Usaha & ruko di Kedungbadak',
-        description: 'Ruko dan usaha di sekitar Kedungbadak dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Tanah Sareal.',
+        title: 'Ruko perkantoran & usaha kuliner sepanjang jalur Sholeh Iskandar',
+        description: 'Akses bisnis yang padat di Tanah Sareal membutuhkan konektivitas stabil untuk software kasir, telepon VoIP/WhatsApp kerja, serta perangkat CCTV resolusi tinggi.',
       },
       {
-        title: 'Kos & hunian sewa di Kayumanis',
-        description: 'Pemilik kos dan kontrakan di Kayumanis bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Rumah keluarga di Kayumanis, Cibadak, Mekarwangi & Kencana',
+        description: 'Aktivitas hybrid working orang tua dan sekolah daring anak berjalan bersamaan dengan tenang menggunakan paket unlimited 50 Mbps atau 100 Mbps.',
       },
     ],
     localAreas: [
@@ -442,20 +442,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Tanah Sareal, Kota Bogor tanpa tarik kabel. Cek sinyal gratis di Taman Yasmin, Kedungbadak, Kayumanis & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Tanah Sareal?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Tanah Sareal, Kota Bogor. Kami melayani pengecekan sinyal gratis di Taman Yasmin, Kedungbadak, Kayumanis, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah area perumahan Taman Yasmin dan Kencana masuk jangkauan cek sinyal?',
+        answer: 'Ya, kami memeriksa seluruh 11 kelurahan di Kecamatan Tanah Sareal (kode pos 16161–16169) mulai dari Taman Yasmin, Kedungbadak, Kayumanis, Cibadak, Mekarwangi, hingga Kencana.',
       },
       {
-        question: 'Kelurahan apa saja di Kecamatan Tanah Sareal?',
-        answer: 'Kecamatan Tanah Sareal memiliki 11 kelurahan dengan kode pos wilayah 16161?16169: Cibadak, Kayumanis, Kebonpedes, Kedungbadak, Kedungjaya, Kedungwaringin, Kencana, Mekarwangi, Sukadamai, Sukaresmi, Tanahsareal. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Kapan sebaiknya memilih XL SATU FWA dibanding fiber di Tanah Sareal?',
+        answer: 'Pilih FWA bila rumahmu berada di blok baru yang slot kabelnya penuh atau kamu ingin instalasi bersih tanpa bor tembok. Bila ODP fiber tepat di depan rumah dan kamu butuh 250–500 Mbps, XL Home Fiber jadi opsi ideal.',
       },
       {
-        question: 'Apakah cocok untuk cluster, ruko & rumah keluarga di Tanah Sareal?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk cluster, ruko & rumah keluarga di Kedungbadak, Kayumanis, dan Cibadak. Di perumahan seperti Yasmin dan Kedungbadak, sinyal bisa berbeda antar blok karena posisi menghadap gedung atau pohon. Kirim share location agar rekomendasi titik modem lebih tepat.',
+        question: 'Apakah paket 100 Mbps cocok untuk keluarga besar yang sering streaming 4K?',
+        answer: 'Ya, opsi 100 Mbps memberi ruang bandwidth lebih lapang untuk beberapa TV pintar, rapat video simultan, serta unduhan file kerja berukuran besar.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Taman Yasmin dan area Tanah Sareal lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di perumahan seperti Yasmin dan Kedungbadak, sinyal bisa berbeda antar blok karena posisi menghadap gedung atau pohon. Kirim share location agar rekomendasi titik modem lebih tepat.',
+        question: 'Bagaimana cara memastikan sinyal di dalam rumah blok dalam?',
+        answer: 'Kirim titik lokasi persis blok atau nomor rumah via WhatsApp. Saat kunjungan pemasangan, teknisi juga membantu mencari sudut jendela dengan pembacaan sinyal paling kuat.',
       },
     ],
     nearbySlugs: ['bogor-barat', 'bogor-utara', 'bogor-tengah', 'dramaga', 'sukaraja', 'bojonggede'],
@@ -466,7 +466,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16861?16869',
+    kodePos: '16861–16869',
     wilayah: [
       { name: 'Babakan Madang', type: 'Desa' },
       { name: 'Bojong Koneng', type: 'Desa' },
@@ -485,16 +485,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Cluster, villa & rumah perbukitan',
     useCases: [
       {
-        title: 'Rumah & keluarga di Sentul City',
-        description: 'Hunian di Sentul City dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Babakan Madang sebagai sentul & cluster perbukitan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Cluster perbukitan Sentul City & Sumur Batu',
+        description: 'Topografi naik-turun di Sentul City dan Sumur Batu kerap membuat proses tarik kabel memakan waktu panjang. Solusi nirkabel menjadi alternatif praktis untuk penghuni baru maupun rumah kedua.',
       },
       {
-        title: 'Usaha & ruko di Sentul',
-        description: 'Ruko dan usaha di sekitar Sentul dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Babakan Madang.',
+        title: 'Villa & rumah peristirahatan di Bojong Koneng dan Citaringgul',
+        description: 'Pemilik villa yang menyewakan unit untuk keluarga atau acara kantor membutuhkan WiFi cepat untuk tamu sekaligus sistem CCTV jarak jauh selama properti sedang kosong.',
       },
       {
-        title: 'Kos & hunian sewa di Cipambuan',
-        description: 'Pemilik kos dan kontrakan di Cipambuan bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Rumah warga & usaha lokal di Cipambuan dan Sentul',
+        description: 'Kedai kopi, minimarket lokal, hingga hunian tetap di sekitar akses tol Sentul terbantu dengan koneksi unlimited tanpa kuota harian untuk operasional setiap hari.',
       },
     ],
     localAreas: [
@@ -510,20 +510,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Babakan Madang, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Sentul City, Sentul, Cipambuan & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Babakan Madang?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Babakan Madang, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Sentul City, Sentul, Cipambuan, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah XL SATU FWA bisa menjangkau villa di Bojong Koneng atau Sentul City?',
+        answer: 'Seluruh 9 desa di Kecamatan Babakan Madang (kode pos 16861–16869) termasuk Sentul City, Cipambuan, Sumur Batu, Citaringgul, dan Bojong Koneng bisa dicek sinyalnya gratis. Kontur lereng membuat pengecekan titik akurat sangat penting.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Babakan Madang?',
-        answer: 'Kecamatan Babakan Madang memiliki 9 desa dan kelurahan dengan kode pos wilayah 16861?16869: Babakan Madang, Bojong Koneng, Cijayanti, Cipambuan, Citaringgul, Kadumangu, Karang Tengah, Sentul, Sumur Batu. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Bagaimana jika villa saya tertutup pepohonan atau menghadap lembah?',
+        answer: 'Kirimkan share location tepat di titik bangunan, foto arah jendela jika memungkinkan, serta posisi lantai. Kami evaluasi apakah sinyal di koordinat tersebut cukup baik sebelum kamu membayar.',
       },
       {
-        question: 'Apakah cocok untuk cluster, villa & rumah perbukitan di Babakan Madang?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk cluster, villa & rumah perbukitan di Sentul, Cipambuan, dan Sumur Batu. Sinyal di Babakan Madang sangat bergantung pada kontur dan posisi rumah di lembah. Kirim titik lokasi untuk memastikan apakah diperlukan penempatan modem di lantai atas atau dekat jendela.',
+        question: 'Apakah koneksi cukup untuk CCTV dan WiFi tamu villa sekaligus?',
+        answer: 'Untuk villa dengan beberapa kamera keamanan aktif dan tamu yang sering streaming, paket 100 Mbps sangat direkomendasikan agar performa tetap stabil.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Sentul City dan area Babakan Madang lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Babakan Madang sangat bergantung pada kontur dan posisi rumah di lembah. Kirim titik lokasi untuk memastikan apakah diperlukan penempatan modem di lantai atas atau dekat jendela.',
+        question: 'Apakah pembayaran baru dilakukan setelah sinyal dipastikan oke?',
+        answer: 'Benar. Pengecekan jaringan via WhatsApp bersifat gratis. Pembayaran awal hanya dilakukan setelah kamu menyetujui paket dan lokasi dinyatakan layak pasang.',
       },
     ],
     nearbySlugs: ['citeureup', 'sukaraja', 'cibinong', 'bogor-utara', 'gunung-putri'],
@@ -534,7 +534,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16921?16929',
+    kodePos: '16921–16929',
     wilayah: [
       { name: 'Pabuaran', type: 'Kelurahan' },
       { name: 'Bojong Baru', type: 'Desa' },
@@ -553,16 +553,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Kos komuter, kontrakan & rumah',
     useCases: [
       {
-        title: 'Rumah & keluarga di Stasiun Bojonggede',
-        description: 'Hunian di Stasiun Bojonggede dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Bojonggede sebagai penyangga depok & simpul krl membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Kontrakan & kos pekerja KRL sekitar Stasiun Bojonggede',
+        description: 'Area komuter padat di Bojong Baru, Waringin Jaya, dan sekitar stasiun sangat pas memakai WiFi tanpa tarik kabel karena penghuni bisa langsung pakai setelah modem dicolok listrik.',
       },
       {
-        title: 'Usaha & ruko di Pabuaran',
-        description: 'Ruko dan usaha di sekitar Pabuaran dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Bojonggede.',
+        title: 'Perumahan keluarga di Pabuaran, Susukan & Rawa Panjang',
+        description: 'Bagi keluarga penyangga Depok–Bogor yang rutin bekerja remote sebagian hari dalam seminggu, koneksi tanpa batas 50–100 Mbps menjaga rapat daring tetap lancar.',
       },
       {
-        title: 'Kos & hunian sewa di Susukan',
-        description: 'Pemilik kos dan kontrakan di Susukan bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Usaha ritel, laundry & kuliner di koridor utama Bojonggede',
+        description: 'Toko harian dan gerai makanan di dekat jalur lintasan komuter membutuhkan internet stabil sepanjang hari untuk QRIS, aplikasi pengiriman, dan kamera pengawas.',
       },
     ],
     localAreas: [
@@ -578,20 +578,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Bojonggede, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Stasiun Bojonggede, Pabuaran, Susukan & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Bojonggede?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Bojonggede, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Stasiun Bojonggede, Pabuaran, Susukan, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Desa mana saja di Bojonggede yang bisa dicek jaringannya?',
+        answer: 'Seluruh 9 desa/kelurahan di Kecamatan Bojonggede (kode pos 16921–16929), mulai dari Pabuaran, Susukan, Waringin Jaya, Bojong Baru, hingga Rawa Panjang, dilayani pengecekan sinyalnya.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Bojonggede?',
-        answer: 'Kecamatan Bojonggede memiliki 9 desa dan kelurahan dengan kode pos wilayah 16921?16929: Pabuaran, Bojong Baru, Bojonggede, Cimanggis, Kedung Waringin, Ragajaya, Rawa Panjang, Susukan, Waringin Jaya. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Di gang sempit dekat Stasiun Bojonggede apakah tetap bisa dipasang?',
+        answer: 'Bisa selama titik sinyal di dalam atau dekat jendela mencukupi. Karena tidak butuh jalur tiang kabel baru, akses gang sempit umumnya bukan hambatan untuk instalasi FWA.',
       },
       {
-        question: 'Apakah cocok untuk kos komuter, kontrakan & rumah di Bojonggede?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk kos komuter, kontrakan & rumah di Pabuaran, Susukan, dan Waringin Jaya. Karena bangunan rapat dan banyak kos bertingkat di sekitar stasiun, cek sinyal perlu mempertimbangkan lantai dan arah jendela. Kirim share location agar modem bisa ditempatkan optimal.',
+        question: 'Paket apa yang paling pas untuk keluarga yang juga dipakai streaming malam hari?',
+        answer: 'Jika pengguna aktif 3–5 orang dengan 1–2 TV pintar, paket 50 Mbps sudah nyaman. Untuk rumah lebih ramai atau pemakaian kerja berat, pertimbangkan 100 Mbps.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Stasiun Bojonggede dan area Bojonggede lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Karena bangunan rapat dan banyak kos bertingkat di sekitar stasiun, cek sinyal perlu mempertimbangkan lantai dan arah jendela. Kirim share location agar modem bisa ditempatkan optimal.',
+        question: 'Bisa dibandingkan dengan paket XL Home Fiber di perumahan Bojonggede?',
+        answer: 'Bisa banget. Sebutkan nama perumahan saat chat WhatsApp agar kami cek sekaligus apakah tersedia jalur kabel FTTH 250–500 Mbps di blok rumahmu.',
       },
     ],
     nearbySlugs: ['cibinong', 'tajurhalang', 'parung', 'sukaraja', 'gunung-putri'],
@@ -602,7 +602,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16731?16739',
+    kodePos: '16731–16739',
     wilayah: [
       { name: 'Pasir Buncir', type: 'Desa' },
       { name: 'Caringin', type: 'Desa' },
@@ -624,16 +624,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah desa, homestay & usaha',
     useCases: [
       {
-        title: 'Rumah & keluarga di Cimande',
-        description: 'Hunian di Cimande dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Caringin sebagai kawasan cimande & kaki gunung salak membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Homestay, villa & penginapan sekitar Pancawati dan Cimande',
+        description: 'Pengunjung wisata alam di kaki Gunung Salak tetap membutuhkan koneksi internet lancar untuk komunikasi, navigasi, dan bekerja sejenak selama menginap di akhir pekan.',
       },
       {
-        title: 'Usaha & ruko di Pancawati',
-        description: 'Ruko dan usaha di sekitar Pancawati dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Caringin.',
+        title: 'Rumah warga di Tangkil, Ciderum & Pasir Buncir',
+        description: 'Banyak permukiman di wilayah Caringin belum terlewati jalur fiber rapat, sehingga modem FWA nirkabel menawarkan internet rumah unlimited tanpa menunggu ekspansi kabel.',
       },
       {
-        title: 'Kos & hunian sewa di Tangkil',
-        description: 'Pemilik kos dan kontrakan di Tangkil bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Warung wisata, kafe kebun & usaha keluarga di Cimande Hilir',
+        description: 'Pelaku usaha lokal dapat mengaktifkan pembayaran non-tunai, mempromosikan dagangan di media sosial, serta memasang CCTV tanpa perlu renovasi bangunan.',
       },
     ],
     localAreas: [
@@ -649,20 +649,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Caringin, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Cimande, Pancawati, Tangkil & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Caringin?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Caringin, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Cimande, Pancawati, Tangkil, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah XL SATU FWA bisa dipasang di daerah Pancawati dan kaki Salak?',
+        answer: 'Bisa kami cek untuk seluruh 12 desa di Kecamatan Caringin (kode pos 16731–16739), termasuk Cimande, Pancawati, Tangkil, Ciderum, Cimande Hilir, dan Pasir Buncir. Kondisi lereng membuat cek titik presisi sangat disarankan.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Caringin?',
-        answer: 'Kecamatan Caringin memiliki 12 desa dan kelurahan dengan kode pos wilayah 16731?16739: Pasir Buncir, Caringin, Ciderum, Ciherang Pondok, Cimande, Cimande Hilir, Cinagara, Lemah Duhur, Muara Jaya, Pancawati, Pasir Muncang, Tangkil. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apa saja info yang perlu dikirim untuk cek jaringan di Caringin?',
+        answer: 'Cukup kirimkan share location Google Maps, nama desa, dan keterangan apakah lokasi berada di pinggir jalan utama atau agak masuk lembah/perbukitan.',
       },
       {
-        question: 'Apakah cocok untuk rumah desa, homestay & usaha di Caringin?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah desa, homestay & usaha di Pancawati, Tangkil, dan Ciderum. Kontur bukit dan pepohonan di Caringin bisa menghalangi sinyal di titik tertentu. Kirim lokasi rumah atau usaha agar kami cek kualitas sinyal sebelum aktivasi.',
+        question: 'Apakah cocok untuk tamu penginapan yang suka video call dan streaming?',
+        answer: 'Ya, terutama dengan opsi 100 Mbps agar beberapa kamar homestay dapat terhubung bersamaan tanpa saling memperlambat koneksi.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Cimande dan area Caringin lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Kontur bukit dan pepohonan di Caringin bisa menghalangi sinyal di titik tertentu. Kirim lokasi rumah atau usaha agar kami cek kualitas sinyal sebelum aktivasi.',
+        question: 'Jika sinyal belum memenuhi syarat, apakah saya tetap dikenakan biaya?',
+        answer: 'Tidak ada biaya sama sekali. Pengecekan jaringan dilakukan gratis sebelum proses pendaftaran dan pembayaran.',
       },
     ],
     nearbySlugs: ['ciawi', 'cigombong', 'cijeruk', 'ciampea', 'sukaraja'],
@@ -673,7 +673,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16841?16849',
+    kodePos: '16841–16849',
     wilayah: [
       { name: 'Babakan Raden', type: 'Desa' },
       { name: 'Bantar Kuning', type: 'Desa' },
@@ -693,16 +693,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, warung & usaha pertanian',
     useCases: [
       {
-        title: 'Rumah & keluarga di Cariu',
-        description: 'Hunian di Cariu dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Cariu sebagai kawasan pertanian & perbukitan timur membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Rumah tinggal di pusat Cariu dan jalur Bantar Kuning',
+        description: 'Akses internet kabel di kawasan timur Bogor belum merata. Koneksi nirkabel unlimited membantu keluarga di rumah tetap terhubung untuk sekolah daring, komunikasi, dan hiburan harian.',
       },
       {
-        title: 'Usaha & ruko di Cibatu Tiga',
-        description: 'Ruko dan usaha di sekitar Cibatu Tiga dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Cariu.',
+        title: 'Warung sembako, agen & usaha pertanian sekitar Karya Mekar',
+        description: 'Transaksi QRIS, pencatatan stok grosir, dan pemesanan pasokan lewat WhatsApp berjalan lebih praktis saat toko memiliki koneksi WiFi khusus yang aktif seharian.',
       },
       {
-        title: 'Kos & hunian sewa di Sukajadi',
-        description: 'Pemilik kos dan kontrakan di Sukajadi bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Hunian & kebun di Cibatu Tiga, Sukajadi serta Tegal Panjang',
+        description: 'Bagi rumah yang berjauhan dari jalur utama desa, router XL SATU FWA tidak bergantung pada ketersediaan tiang fiber di depan pagar.',
       },
     ],
     localAreas: [
@@ -718,20 +718,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Cariu, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Cariu, Cibatu Tiga, Sukajadi & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Cariu?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Cariu, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Cariu, Cibatu Tiga, Sukajadi, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah seluruh desa di Kecamatan Cariu bisa dicek ketersediaan XL SATU FWA?',
+        answer: 'Kami melayani cek sinyal gratis di 10 desa Kecamatan Cariu (kode pos 16841–16849): Babakan Raden, Bantar Kuning, Cariu, Cibatu Tiga, Cikutamahi, Karya Mekar, Kuta Mekar, Mekarwangi, Sukajadi, dan Tegal Panjang.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Cariu?',
-        answer: 'Kecamatan Cariu memiliki 10 desa dan kelurahan dengan kode pos wilayah 16841?16849: Babakan Raden, Bantar Kuning, Cariu, Cibatu Tiga, Cikutamahi, Karya Mekar, Kuta Mekar, Mekarwangi, Sukajadi, Tegal Panjang. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Mengapa cek titik lokasi sangat penting di wilayah perbukitan timur Bogor?',
+        answer: 'Jarak antar kampung dan kontur bukit di Cariu memengaruhi kualitas tangkapan sinyal. Dengan memeriksa share location terlebih dulu, kami menghindari pemasangan di titik yang kurang optimal.',
       },
       {
-        question: 'Apakah cocok untuk rumah, warung & usaha pertanian di Cariu?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, warung & usaha pertanian di Cibatu Tiga, Sukajadi, dan Karya Mekar. Di Cariu, kekuatan sinyal bervariasi antar kampung dan bisa terhalang bukit. Sebutkan nama desa dan patokan jalan saat kirim lokasi agar pengecekan lebih akurat.',
+        question: 'Apakah perangkat cukup dicolok ke listrik rumah biasa?',
+        answer: 'Ya, modem menggunakan adaptor listrik standar rumahan dengan konsumsi daya rendah. Setelah terpasang di sudut sinyal terkuat, WiFi siap dipakai seluruh penghuni.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Cariu dan area Cariu lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Cariu, kekuatan sinyal bervariasi antar kampung dan bisa terhalang bukit. Sebutkan nama desa dan patokan jalan saat kirim lokasi agar pengecekan lebih akurat.',
+        question: 'Bisakah saya bertanya dulu tanpa langsung mendaftar?',
+        answer: 'Tentu. Hubungi lewat WhatsApp untuk menanyakan estimasi paket, kecocokan perangkat, dan hasil cek jaringan di desa Anda tanpa kewajiban daftar.',
       },
     ],
     nearbySlugs: ['jonggol', 'sukamakmur', 'tanjungsari', 'cileungsi'],
@@ -742,7 +742,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16621?16629',
+    kodePos: '16621–16629',
     wilayah: [
       { name: 'Bojong Jengkol', type: 'Desa' },
       { name: 'Bojong Rangkas', type: 'Desa' },
@@ -765,16 +765,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Kos mahasiswa, ruko & rumah',
     useCases: [
       {
-        title: 'Rumah & keluarga di Ciampea',
-        description: 'Hunian di Ciampea dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Ciampea sebagai kawasan kuliner & dekat ipb membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Kos mahasiswa di Cibanteng & jalur penyangga kampus IPB',
+        description: 'Banyak mahasiswa mencari hunian lebih terjangkau di Ciampea namun tetap butuh koneksi cepat untuk riset, kuliah online, dan unggah tugas besar.',
       },
       {
-        title: 'Usaha & ruko di Bojong Rangkas',
-        description: 'Ruko dan usaha di sekitar Bojong Rangkas dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Ciampea.',
+        title: 'Rumah makan, kafe & toko kuliner di pusat Ciampea',
+        description: 'Koneksi unlimited mendukung operasional pesan-antar daring, mesin kasir digital, hingga WiFi pelanggan di koridor ramai Bojong Rangkas dan Ciampea.',
       },
       {
-        title: 'Kos & hunian sewa di Cibanteng',
-        description: 'Pemilik kos dan kontrakan di Cibanteng bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Hunian keluarga di Cihideung, Tegal Waru & Cinangka',
+        description: 'Praktis tanpa proses tarik kabel udara; modem cukup ditempatkan di ruang depan atau dekat jendela untuk dipakai seluruh anggota keluarga.',
       },
     ],
     localAreas: [
@@ -790,20 +790,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Ciampea, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Ciampea, Bojong Rangkas, Cibanteng & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Ciampea?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Ciampea, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Ciampea, Bojong Rangkas, Cibanteng, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah XL SATU FWA bisa dipasang di sekitar Cibanteng dan Ciampea?',
+        answer: 'Ya, pengecekan jaringan tersedia untuk seluruh 13 desa di Kecamatan Ciampea (kode pos 16621–16629), termasuk Ciampea, Bojong Rangkas, Cibanteng, Cihideung, Tegal Waru, dan Cinangka.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Ciampea?',
-        answer: 'Kecamatan Ciampea memiliki 13 desa dan kelurahan dengan kode pos wilayah 16621?16629: Bojong Jengkol, Bojong Rangkas, Benteng, Ciampea, Ciampea Udik, Cibadak, Cibanteng, Cibuntu, Cicadas, Cihideung Ilir, Cihideung Udik, Cinangka, Tegal Waru. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Cocokkah untuk kontrakan yang diisi 4–5 mahasiswa sekaligus?',
+        answer: 'Cocok. Kami biasanya merekomendasikan opsi 100 Mbps untuk kontrakan ramai agar kegiatan kuliah daring, panggilan video, dan hiburan tetap berjalan mulus bersamaan.',
       },
       {
-        question: 'Apakah cocok untuk kos mahasiswa, ruko & rumah di Ciampea?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk kos mahasiswa, ruko & rumah di Bojong Rangkas, Cibanteng, dan Cihideung. Di sekitar Ciampea kota dan jalur utama, bangunan rapat bisa memengaruhi sinyal di lantai bawah. Kirim alamat atau share location untuk mengecek kebutuhan penempatan modem.',
+        question: 'Apakah ada batasan kuota harian atau FUP ketat?',
+        answer: 'Paket XL SATU FWA dirancang unlimited untuk pemakaian harian rumah, kos, maupun usaha kecil tanpa harus repot isi ulang kuota mingguan.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Ciampea dan area Ciampea lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di sekitar Ciampea kota dan jalur utama, bangunan rapat bisa memengaruhi sinyal di lantai bawah. Kirim alamat atau share location untuk mengecek kebutuhan penempatan modem.',
+        question: 'Bagaimana alur pendaftaran bagi pemilik usaha di Bojong Rangkas?',
+        answer: 'Kirim nama desa dan titik lokasi toko lewat WhatsApp. Setelah sinyal diverifikasi baik, pilih paket bulanan atau Bayar 3 Dapat 4 sebelum teknisi dijadwalkan.',
       },
     ],
     nearbySlugs: ['dramaga', 'cibungbulang', 'rancabungur', 'tenjolaya', 'cijeruk', 'tamansari'],
@@ -814,7 +814,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16721?16729',
+    kodePos: '16721–16729',
     wilayah: [
       { name: 'Banjar Sari', type: 'Desa' },
       { name: 'Banjar Wangi', type: 'Desa' },
@@ -837,16 +837,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Ruko, restoran & rumah',
     useCases: [
       {
-        title: 'Rumah & keluarga di Ciawi',
-        description: 'Hunian di Ciawi dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Ciawi sebagai gerbang puncak & simpul ekonomi membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Restoran, oleh-oleh & ruko gerbang Puncak di Ciawi',
+        description: 'Kawasan lintasan wisata yang ramai setiap akhir pekan butuh internet andal untuk transaksi EDC/QRIS, sistem kasir, serta kamera keamanan di sekitar Bendungan dan Ciawi.',
       },
       {
-        title: 'Usaha & ruko di Bendungan',
-        description: 'Ruko dan usaha di sekitar Bendungan dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Ciawi.',
+        title: 'Hunian keluarga & perumahan di Teluk Pinang dan Citapen',
+        description: 'Keluarga yang beraktivitas harian di koridor selatan Bogor mendapatkan internet tanpa batas 50–100 Mbps tanpa harus menunggu instalasi kabel panjang.',
       },
       {
-        title: 'Kos & hunian sewa di Teluk Pinang',
-        description: 'Pemilik kos dan kontrakan di Teluk Pinang bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Usaha jasa & penginapan transit di Banjar Wangi dan Banjar Waru',
+        description: 'Aktivasi ringkas membantu pelaku bisnis kecil menyediakan akses WiFi tamu dan komunikasi pemesanan dengan lebih cepat.',
       },
     ],
     localAreas: [
@@ -862,20 +862,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Ciawi, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Ciawi, Bendungan, Teluk Pinang & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Ciawi?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Ciawi, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Ciawi, Bendungan, Teluk Pinang, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah 13 desa di Kecamatan Ciawi masuk area pengecekan jaringan?',
+        answer: 'Seluruh desa di Ciawi (kode pos 16721–16729) termasuk Bendungan, Teluk Pinang, Citapen, Banjar Wangi, dan Banjar Waru dapat kami cek kelayakan sinyalnya gratis.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Ciawi?',
-        answer: 'Kecamatan Ciawi memiliki 13 desa dan kelurahan dengan kode pos wilayah 16721?16729: Banjar Sari, Banjar Wangi, Banjar Waru, Bendungan, Bitung Sari, Bojong Murni, Ciawi, Cibedug, Cileungsi, Citapen, Jambu Luwuk, Pandansari, Teluk Pinang. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Ruko saya sering padat transaksi saat weekend, paket mana yang disarankan?',
+        answer: 'Paket 100 Mbps lebih ideal untuk ruko, rumah makan, atau toko oleh-oleh di jalur Ciawi–Puncak agar sistem kasir tetap responsif walau banyak perangkat terhubung.',
       },
       {
-        question: 'Apakah cocok untuk ruko, restoran & rumah di Ciawi?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk ruko, restoran & rumah di Bendungan, Teluk Pinang, dan Citapen. Di kawasan padat Ciawi dan sekitar pasar, sinyal di lantai dasar bisa terhalang bangunan. Kirim share location dan lantai bangunan agar titik modem optimal.',
+        question: 'Apakah posisi di dekat simpang tol atau kontur menanjak memengaruhi sinyal?',
+        answer: 'Bisa saja ada perbedaan antar sisi jalan karena gedung dan kontur. Pengiriman share location tepat di titik bangunan membantu tim menilai kelayakannya secara akurat.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Ciawi dan area Ciawi lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di kawasan padat Ciawi dan sekitar pasar, sinyal di lantai dasar bisa terhalang bangunan. Kirim share location dan lantai bangunan agar titik modem optimal.',
+        question: 'Bisa sekalian cek ketersediaan XL Home Fiber di perumahan Ciawi?',
+        answer: 'Bisa. Jika alamat berada di jalur yang sudah dilewati kabel fiber, kami juga dapat membandingkan paket XL Home Fiber 250–500 Mbps untuk Anda.',
       },
     ],
     nearbySlugs: ['caringin', 'megamendung', 'cisarua', 'cigombong', 'sukaraja'],
@@ -886,7 +886,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16911?16919',
+    kodePos: '16911–16919',
     wilayah: [
       { name: 'Cibinong', type: 'Kelurahan' },
       { name: 'Cirimekar', type: 'Kelurahan' },
@@ -909,16 +909,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, kos & ruko kota',
     useCases: [
       {
-        title: 'Rumah & keluarga di Pakansari',
-        description: 'Hunian di Pakansari dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Cibinong sebagai pusat pemerintahan & kota mandiri membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Perumahan keluarga & cluster sekitar Pakansari dan Sukahati',
+        description: 'Sebagai pusat pemerintahan Kabupaten Bogor, kawasan sekitar Pakansari terus berkembang pesat. FWA jadi pilihan cepat untuk hunian baru maupun rumah lama tanpa repot tarik kabel.',
       },
       {
-        title: 'Usaha & ruko di Cibinong',
-        description: 'Ruko dan usaha di sekitar Cibinong dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Cibinong.',
+        title: 'Ruko perkantoran, klinik & kafe di Tengah dan Karadenan',
+        description: 'Bisnis yang melayani publik sepanjang hari memerlukan WiFi stabil untuk antrean digital, sistem kasir, CCTV, dan layanan pelanggan tanpa gangguan kuota.',
       },
       {
-        title: 'Kos & hunian sewa di Sukahati',
-        description: 'Pemilik kos dan kontrakan di Sukahati bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Kos pegawai & kontrakan di Nanggewer dan Cibinong',
+        description: 'Penyewa kamar atau rumah petak bisa menikmati koneksi mandiri yang sudah mencakup sewa modem, mudah dipakai dan tanpa izin renovasi dinding.',
       },
     ],
     localAreas: [
@@ -934,20 +934,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Cibinong, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Pakansari, Cibinong, Sukahati & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Cibinong?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Cibinong, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Pakansari, Cibinong, Sukahati, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Kelurahan mana saja di Cibinong yang dilayani pengecekan XL SATU FWA?',
+        answer: 'Seluruh 13 kelurahan di Kecamatan Cibinong (kode pos 16911–16919), termasuk Pakansari, Sukahati, Karadenan, Tengah, dan Nanggewer, masuk area layanan cek sinyal gratis.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Cibinong?',
-        answer: 'Kecamatan Cibinong memiliki 13 desa dan kelurahan dengan kode pos wilayah 16911?16919: Cibinong, Cirimekar, Ciriung, Harapan Jaya, Karadenan, Nanggewer, Nanggewer Mekar, Pabuaran, Pabuaran Mekar, Pakansari, Pondok Rajeg, Sukahati, Tengah. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah tersedia opsi kabel fiber optic di Cibinong?',
+        answer: 'Di sejumlah perumahan dan ruas utama Cibinong, jalur XL Home Fiber (FTTH) dapat dicek. Kirim share location lewat WhatsApp agar kami bantu cek sekaligus opsi FWA dan FTTH.',
       },
       {
-        question: 'Apakah cocok untuk rumah, kos & ruko kota di Cibinong?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, kos & ruko kota di Cibinong, Sukahati, dan Karadenan. Di Cibinong, sinyal perlu dicek di kos bertingkat, ruko rapat, dan rumah di blok perumahan yang tertutup gedung. Kirim alamat lengkap dan lantai untuk pengecekan awal.',
+        question: 'Cocokkah untuk kebutuhan WFH dengan meeting Zoom atau Google Meet seharian?',
+        answer: 'Sangat cocok selama sinyal titik lokasi bagus. Paket 50 Mbps memadai untuk 1–2 pekerja remote, sementara 100 Mbps nyaman bila seluruh anggota keluarga aktif online bersamaan.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Pakansari dan area Cibinong lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Cibinong, sinyal perlu dicek di kos bertingkat, ruko rapat, dan rumah di blok perumahan yang tertutup gedung. Kirim alamat lengkap dan lantai untuk pengecekan awal.',
+        question: 'Berapa harga paket bulanan XL SATU FWA di Cibinong?',
+        answer: 'Harga sama rata untuk seluruh area Jabodetabek, sudah termasuk PPN, sewa modem WiFi, dan promo gratis biaya instalasi. Rincian lengkap tercantum pada bagian Paket di halaman ini.',
       },
     ],
     nearbySlugs: ['bojonggede', 'citeureup', 'sukaraja', 'babakan-madang', 'gunung-putri', 'tajurhalang'],
@@ -958,7 +958,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16631?16639',
+    kodePos: '16631–16639',
     wilayah: [
       { name: 'Cemplang', type: 'Desa' },
       { name: 'Ciaruteun Ilir', type: 'Desa' },
@@ -983,16 +983,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, warung & usaha tani',
     useCases: [
       {
-        title: 'Rumah & keluarga di Ciaruteun',
-        description: 'Hunian di Ciaruteun dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Cibungbulang sebagai kawasan pertanian & situs sejarah membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Hunian warga sekitar Ciaruteun, Galuga & Cemplang',
+        description: 'Di kawasan yang memadukan permukiman desa dan lahan pertanian, koneksi nirkabel memberi solusi internet rumah tanpa ketergantungan pada tiang kabel fiber.',
       },
       {
-        title: 'Usaha & ruko di Cimanggu',
-        description: 'Ruko dan usaha di sekitar Cimanggu dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Cibungbulang.',
+        title: 'Warung, toko bangunan & usaha tani di Cibatok dan Cimanggu',
+        description: 'Internet unlimited memudahkan transaksi pembayaran digital, pemesanan barang grosir, dan operasional komunikasi harian bagi pedagang setempat.',
       },
       {
-        title: 'Kos & hunian sewa di Galuga',
-        description: 'Pemilik kos dan kontrakan di Galuga bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Rumah keluarga & kebutuhan belajar di Situ Ilir',
+        description: 'Anak sekolah dan orang tua tidak perlu lagi berbagi hotspot HP yang cepat habis kuota ketika ada tugas daring dan kebutuhan hiburan di rumah.',
       },
     ],
     localAreas: [
@@ -1008,20 +1008,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Cibungbulang, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Ciaruteun, Cimanggu, Galuga & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Cibungbulang?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Cibungbulang, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Ciaruteun, Cimanggu, Galuga, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah XL SATU FWA mencakup seluruh 15 desa di Cibungbulang?',
+        answer: 'Ya, pengecekan jaringan terbuka untuk seluruh 15 desa di Kecamatan Cibungbulang (kode pos 16631–16639), termasuk Ciaruteun, Cimanggu, Galuga, Cibatok, Situ Ilir, dan Cemplang.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Cibungbulang?',
-        answer: 'Kecamatan Cibungbulang memiliki 15 desa dan kelurahan dengan kode pos wilayah 16631?16639: Cemplang, Ciaruteun Ilir, Ciaruteun Udik, Cibatok 1, Cibatok 2, Cijujung, Cimanggu 1, Cimanggu 2, Dukuh, Galuga, Girimulya, Leuweung Kolot, Situ Ilir, Situ Udik, Sukamaju. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Bagaimana cara cek sinyal kalau rumah tidak berada di pinggir jalan raya?',
+        answer: 'Buka Google Maps dari rumah lalu kirim share location lewat WhatsApp beserta nama desa. Tim kami memverifikasi kekuatan jaringan di koordinat spesifik tersebut.',
       },
       {
-        question: 'Apakah cocok untuk rumah, warung & usaha tani di Cibungbulang?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, warung & usaha tani di Cimanggu, Galuga, dan Cibatok. Sinyal di Cibungbulang bisa berbeda antar desa karena jarak ke pemancar dan kontur lahan. Sebutkan nama desa dan patokan agar pengecekan lebih tepat.',
+        question: 'Apakah bisa digunakan untuk beberapa HP dan satu Smart TV di rumah?',
+        answer: 'Bisa. Paket 50 Mbps sudah cukup nyaman untuk penggunaan harian 4–6 perangkat ringan hingga menengah seperti HP, laptop sekolah, dan TV pintar.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Ciaruteun dan area Cibungbulang lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Cibungbulang bisa berbeda antar desa karena jarak ke pemancar dan kontur lahan. Sebutkan nama desa dan patokan agar pengecekan lebih tepat.',
+        question: 'Berapa lama masa tunggu sebelum router dipasang?',
+        answer: 'Karena tanpa tarik kabel luar yang panjang, jadwal pasang biasanya lebih ringkas setelah sinyal dinyatakan oke dan pembayaran awal selesai diproses.',
       },
     ],
     nearbySlugs: ['ciampea', 'dramaga', 'leuwiliang', 'pamijahan', 'rancabungur'],
@@ -1032,7 +1032,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16741?16749',
+    kodePos: '16741–16749',
     wilayah: [
       { name: 'Ciadeg', type: 'Desa' },
       { name: 'Ciburayut', type: 'Desa' },
@@ -1051,16 +1051,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, villa & usaha kuliner',
     useCases: [
       {
-        title: 'Rumah & keluarga di Cigombong',
-        description: 'Hunian di Cigombong dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Cigombong sebagai kaki gunung salak & ciburuy membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Villa & rumah singgah sekitar Ciburuy dan kaki Salak',
+        description: 'Properti liburan yang disewakan ke keluarga atau rombongan memerlukan WiFi andal untuk tamu serta koneksi CCTV jarak jauh agar keamanan tetap terpantau.',
       },
       {
-        title: 'Usaha & ruko di Ciburuy',
-        description: 'Ruko dan usaha di sekitar Ciburuy dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Cigombong.',
+        title: 'Usaha kuliner & warung wisata di Cigombong dan Srogol',
+        description: 'Koridor lintas selatan Bogor–Sukabumi terbantu dengan koneksi cepat untuk pembayaran nontunai, aplikasi pesan online, dan layanan WiFi bagi pengunjung.',
       },
       {
-        title: 'Kos & hunian sewa di Srogol',
-        description: 'Pemilik kos dan kontrakan di Srogol bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Rumah keluarga di Watesjaya, Ciadeg & Cisalada',
+        description: 'Penghuni area perbukitan tetap dapat menikmati internet unlimited praktis di rumah tanpa harus menunggu jalur kabel fiber menjangkau desa.',
       },
     ],
     localAreas: [
@@ -1076,20 +1076,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Cigombong, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Cigombong, Ciburuy, Srogol & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Cigombong?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Cigombong, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Cigombong, Ciburuy, Srogol, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah area Ciburuy, Watesjaya, dan Ciadeg bisa dipasang WiFi XL?',
+        answer: 'Kami memeriksa seluruh 9 desa di Kecamatan Cigombong (kode pos 16741–16749), termasuk Cigombong, Ciburuy, Srogol, Watesjaya, Ciadeg, dan Cisalada. Kelayakan akhir ditentukan dari hasil cek sinyal lokasi.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Cigombong?',
-        answer: 'Kecamatan Cigombong memiliki 9 desa dan kelurahan dengan kode pos wilayah 16741?16749: Ciadeg, Ciburayut, Ciburuy, Cigombong, Cisalada, Pasirjaya, Srogol, Tugujaya, Watesjaya. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah cuaca berkabut atau lereng bukit memengaruhi proses pengecekan?',
+        answer: 'Ya, topografi kaki Gunung Salak bisa memengaruhi arah sinyal terbaik. Karena itu pengecekan titik dilakukan terlebih dahulu dan posisi modem dipilih di sisi jendela paling terbuka.',
       },
       {
-        question: 'Apakah cocok untuk rumah, villa & usaha kuliner di Cigombong?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, villa & usaha kuliner di Ciburuy, Srogol, dan Watesjaya. Di Cigombong, posisi rumah di lembah atau tertutup bukit bisa menurunkan sinyal. Kirim share location untuk memastikan titik pemasangan yang paling baik.',
+        question: 'Paket mana yang pas untuk villa dengan CCTV aktif 24 jam?',
+        answer: 'Jika villa juga dipakai tamu untuk streaming dan panggilan video, sebaiknya pilih 100 Mbps agar unggahan rekaman CCTV dan aktivitas tamu tidak saling berebut kecepatan.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Cigombong dan area Cigombong lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Cigombong, posisi rumah di lembah atau tertutup bukit bisa menurunkan sinyal. Kirim share location untuk memastikan titik pemasangan yang paling baik.',
+        question: 'Bagaimana cara booking jadwal cek jaringan di Cigombong?',
+        answer: 'Cukup klik tombol WhatsApp di halaman ini, lampirkan share location properti, dan sebutkan jenis bangunan (rumah tinggal, ruko, atau villa).',
       },
     ],
     nearbySlugs: ['cijeruk', 'caringin', 'ciawi', 'tamansari', 'ciampea'],
@@ -1100,7 +1100,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16661?16669',
+    kodePos: '16661–16669',
     wilayah: [
       { name: 'Argapura', type: 'Desa' },
       { name: 'Bangunjaya', type: 'Desa' },
@@ -1125,16 +1125,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah desa, warung & usaha',
     useCases: [
       {
-        title: 'Rumah & keluarga di Cigudeg',
-        description: 'Hunian di Cigudeg dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Cigudeg sebagai perbukitan & pertanian barat membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Rumah tangga di pusat Cigudeg, Bunar & Sukaraksa',
+        description: 'Di kawasan barat Kabupaten Bogor yang didominasi permukiman dan perbukitan, WiFi nirkabel menawarkan internet rumah unlimited tanpa harus menunggu ekspansi tiang fiber.',
       },
       {
-        title: 'Usaha & ruko di Bunar',
-        description: 'Ruko dan usaha di sekitar Bunar dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Cigudeg.',
+        title: 'Toko kelontong, bengkel & usaha lokal di Banyu Resmi',
+        description: 'Membantu kelancaran transaksi QRIS, pembukuan daring, hingga kamera CCTV di area usaha sepanjang jalur penghubung desa.',
       },
       {
-        title: 'Kos & hunian sewa di Sukaraksa',
-        description: 'Pemilik kos dan kontrakan di Sukaraksa bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Kebutuhan belajar & kerja dari rumah di Cintamanik dan Tegalega',
+        description: 'Dengan satu koneksi WiFi rumah, seluruh anggota keluarga bisa mengakses kelas daring dan komunikasi kerja secara bersamaan tanpa boros paket data seluler.',
       },
     ],
     localAreas: [
@@ -1150,20 +1150,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Cigudeg, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Cigudeg, Bunar, Sukaraksa & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Cigudeg?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Cigudeg, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Cigudeg, Bunar, Sukaraksa, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Berapa desa di Cigudeg yang dapat dicek jaringannya?',
+        answer: 'Seluruh 15 desa di Kecamatan Cigudeg (kode pos 16661–16669) — termasuk Cigudeg, Bunar, Sukaraksa, Banyu Resmi, Cintamanik, dan Tegalega — bisa dicek ketersediaannya secara gratis.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Cigudeg?',
-        answer: 'Kecamatan Cigudeg memiliki 15 desa dan kelurahan dengan kode pos wilayah 16661?16669: Argapura, Bangunjaya, Banyu Asih, Banyu Resmi, Banyu Wangi, Batu Jajar, Bunar, Cigudeg, Cintamanik, Mekarjaya, Rengasjajar, Sukamaju, Sukaraksa, Tegalega, Wargajaya. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Bagaimana memastikan rumah di wilayah perbukitan barat Bogor dapat sinyal baik?',
+        answer: 'Kirimkan titik GPS lewat WhatsApp dan cantumkan patokan dekat jalan atau fasilitas umum. Kami akan menginformasikan secara jujur apakah lokasinya siap pasang.',
       },
       {
-        question: 'Apakah cocok untuk rumah desa, warung & usaha di Cigudeg?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah desa, warung & usaha di Bunar, Sukaraksa, dan Banyu Resmi. Di Cigudeg, kekuatan sinyal berbeda antar kampung dan dapat terhalang bukit. Kirim nama desa dan titik lokasi agar kami bisa cek sebelum pembelian.',
+        question: 'Apakah modem disediakan oleh XL atau harus beli sendiri?',
+        answer: 'Perangkat router WiFi sudah termasuk dalam skema sewa paket bulanan, jadi tidak perlu membeli modem tambahan untuk mulai menggunakan layanan.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Cigudeg dan area Cigudeg lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Cigudeg, kekuatan sinyal berbeda antar kampung dan dapat terhalang bukit. Kirim nama desa dan titik lokasi agar kami bisa cek sebelum pembelian.',
+        question: 'Apa bedanya bayar bulanan dengan promo Bayar 3 Dapat 4?',
+        answer: 'Paket bulanan dibayar setiap bulan, sedangkan promo Bayar 3 Dapat 4 memberi masa aktif 4 bulan dengan pembayaran 3 bulan di awal sehingga biaya rata-rata per bulan lebih hemat.',
       },
     ],
     nearbySlugs: ['jasinga', 'nanggung', 'leuwiliang', 'sukajaya', 'parung-panjang'],
@@ -1174,7 +1174,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16781?16789',
+    kodePos: '16781–16789',
     wilayah: [
       { name: 'Cibalung', type: 'Desa' },
       { name: 'Cijeruk', type: 'Desa' },
@@ -1193,16 +1193,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Villa, homestay & rumah',
     useCases: [
       {
-        title: 'Rumah & keluarga di Cijeruk',
-        description: 'Hunian di Cijeruk dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Cijeruk sebagai wisata & pertanian kaki salak membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Homestay, glamping & villa wisata di Cipelang dan Palasari',
+        description: 'Tamu yang menginap di kaki Gunung Salak tetap membutuhkan akses internet stabil untuk hiburan dan komunikasi kerja tanpa mengganggu suasana alami penginapan.',
       },
       {
-        title: 'Usaha & ruko di Cipelang',
-        description: 'Ruko dan usaha di sekitar Cipelang dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Cijeruk.',
+        title: 'Kafe alam & usaha wisata di Warung Menteng dan Cibalung',
+        description: 'Koneksi tanpa batas membantu transaksi nontunai, update media sosial pengelola, serta pemantauan keamanan di area parkir maupun resepsionis.',
       },
       {
-        title: 'Kos & hunian sewa di Warung Menteng',
-        description: 'Pemilik kos dan kontrakan di Warung Menteng bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Rumah warga di Cijeruk dan Tanjung Sari',
+        description: 'Bagi keluarga yang tinggal di desa dengan pilihan ISP kabel terbatas, jaringan nirkabel 5G memberi kemudahan pasang tanpa tarik kabel jauh.',
       },
     ],
     localAreas: [
@@ -1218,20 +1218,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Cijeruk, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Cijeruk, Cipelang, Warung Menteng & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Cijeruk?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Cijeruk, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Cijeruk, Cipelang, Warung Menteng, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah kawasan wisata Cipelang dan Palasari bisa dipasang XL SATU FWA?',
+        answer: 'Ya, pengecekan jaringan mencakup 9 desa di Kecamatan Cijeruk (kode pos 16781–16789): Cijeruk, Cipelang, Warung Menteng, Cibalung, Tanjung Sari, Palasari, dan sekitarnya.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Cijeruk?',
-        answer: 'Kecamatan Cijeruk memiliki 9 desa dan kelurahan dengan kode pos wilayah 16781?16789: Cibalung, Cijeruk, Cipelang, Cipicung, Palasari, Sukaharja, Tajur Halang, Tanjung Sari, Warung Menteng. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah ada solusi untuk villa dengan halaman luas dan dua lantai?',
+        answer: 'Modem utama diletakkan di area dengan tangkapan sinyal paling kuat. Jika ada kamar yang jauh dari ruang tamu, kamu bisa menambahkan penguat sinyal WiFi internal di dalam bangunan.',
       },
       {
-        question: 'Apakah cocok untuk villa, homestay & rumah di Cijeruk?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk villa, homestay & rumah di Cipelang, Warung Menteng, dan Cibalung. Kontur dan pepohonan di Cijeruk bisa menghalangi sinyal di titik tertentu. Kirim lokasi villa atau rumah agar kami rekomendasikan penempatan modem terbaik.',
+        question: 'Berapa kecepatan yang disarankan untuk kafe atau penginapan di Cijeruk?',
+        answer: 'Untuk lebih dari 5–8 perangkat pengunjung aktif bersamaan, paket 100 Mbps memberi pengalaman browsing dan panggilan video yang lebih stabil.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Cijeruk dan area Cijeruk lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Kontur dan pepohonan di Cijeruk bisa menghalangi sinyal di titik tertentu. Kirim lokasi villa atau rumah agar kami rekomendasikan penempatan modem terbaik.',
+        question: 'Apakah ada biaya pengecekan kalau rumah saya masuk area agak dalam?',
+        answer: 'Gratis. Pengecekan sinyal dilakukan secara daring melalui WhatsApp dari koordinat Google Maps yang kamu kirim.',
       },
     ],
     nearbySlugs: ['cigombong', 'caringin', 'tamansari', 'ciomas', 'bogor-selatan', 'ciawi'],
@@ -1242,7 +1242,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16821?16829',
+    kodePos: '16821–16829',
     wilayah: [
       { name: 'Cileungsi', type: 'Desa' },
       { name: 'Cileungsi Kidul', type: 'Desa' },
@@ -1264,16 +1264,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Perumahan, kos & ruko industri',
     useCases: [
       {
-        title: 'Rumah & keluarga di Cileungsi',
-        description: 'Hunian di Cileungsi dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Cileungsi sebagai kawasan industri & perumahan besar membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Perumahan besar & cluster di Mampir, Cipenjo & Gandoang',
+        description: 'Tingginya pertumbuhan hunian di timur Bogor kerap membuat port kabel fiber di beberapa blok penuh. XL SATU FWA hadir sebagai opsi cepat tanpa antre pemasangan tiang.',
       },
       {
-        title: 'Usaha & ruko di Mampir',
-        description: 'Ruko dan usaha di sekitar Mampir dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Cileungsi.',
+        title: 'Kos karyawan & kontrakan sekitar kawasan industri Cileungsi',
+        description: 'Pekerja shift membutuhkan koneksi rumah yang stabil kapan saja — siang maupun malam — tanpa perlu izin renovasi dinding atau kontrak tarik kabel rumit.',
       },
       {
-        title: 'Kos & hunian sewa di Cipenjo',
-        description: 'Pemilik kos dan kontrakan di Cipenjo bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Ruko grosir, bengkel & gudang kecil di Dayeuh dan Cileungsi Kidul',
+        description: 'Operasional harian seperti cetak resi, software kasir, QRIS, dan CCTV toko berjalan lancar dengan paket unlimited tanpa khawatir kuota cepat habis.',
       },
     ],
     localAreas: [
@@ -1289,20 +1289,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Cileungsi, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Cileungsi, Mampir, Cipenjo & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Cileungsi?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Cileungsi, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Cileungsi, Mampir, Cipenjo, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Desa mana saja di Cileungsi yang bisa dicek jaringannya?',
+        answer: 'Seluruh 12 desa di Kecamatan Cileungsi (kode pos 16821–16829), mulai dari Cileungsi, Mampir, Cipenjo, Gandoang, Dayeuh, hingga Cileungsi Kidul, bisa dicek ketersediaan sinyalnya.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Cileungsi?',
-        answer: 'Kecamatan Cileungsi memiliki 12 desa dan kelurahan dengan kode pos wilayah 16821?16829: Cileungsi, Cileungsi Kidul, Cipenjo, Cipeucang, Dayeuh, Gandoang, Jatisari, Limus Nunggal, Mampir, Mekarsari, Pasir Angin, Setu Sari. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Slot fiber di blok perumahan saya penuh — bisakah langsung pindah ke FWA?',
+        answer: 'Bisa. Inilah salah satu alasan paling umum warga Cileungsi memilih XL SATU FWA, karena tidak membutuhkan port ODP kosong di tiang jalan.',
       },
       {
-        question: 'Apakah cocok untuk perumahan, kos & ruko industri di Cileungsi?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk perumahan, kos & ruko industri di Mampir, Cipenjo, dan Gandoang. Di Cileungsi, sinyal perlu dicek di rumah yang berada di antara gedung tinggi atau gudang. Kirim share location dan lantai untuk memastikan titik modem yang baik.',
+        question: 'Kalau jalur XL Home Fiber ternyata tersedia di rumah saya, bisa ikut dicek?',
+        answer: 'Bisa. Kirim nama perumahan dan blok rumah lewat WhatsApp, kami bantu cek kedua opsi (FWA nirkabel dan FTTH fiber 250–500 Mbps) supaya kamu bebas memilih.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Cileungsi dan area Cileungsi lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Cileungsi, sinyal perlu dicek di rumah yang berada di antara gedung tinggi atau gudang. Kirim share location dan lantai untuk memastikan titik modem yang baik.',
+        question: 'Berapa banyak perangkat yang cocok terhubung pada paket 100 Mbps?',
+        answer: 'Paket 100 Mbps ideal untuk rumah tangga padat, kontrakan karyawan, maupun ruko yang aktif memakai 6–12 perangkat harian seperti HP, laptop, kasir, dan kamera CCTV.',
       },
     ],
     nearbySlugs: ['gunung-putri', 'klapanunggal', 'jonggol', 'cariu', 'citeureup'],
@@ -1313,7 +1313,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16611?16619',
+    kodePos: '16611–16619',
     wilayah: [
       { name: 'Padasuka', type: 'Kelurahan' },
       { name: 'Ciapus', type: 'Desa' },
@@ -1334,16 +1334,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, kos & usaha',
     useCases: [
       {
-        title: 'Rumah & keluarga di Ciomas',
-        description: 'Hunian di Ciomas dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Ciomas sebagai penyangga kota bogor & perumahan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Rumah keluarga & komuter penyangga Kota Bogor di Laladon dan Pagelaran',
+        description: 'Akses dekat ke pusat Kota Bogor membuat banyak penghuni Ciomas bekerja hybrid. Paket unlimited 50–100 Mbps menjaga kestabilan meeting dan hiburan keluarga di rumah.',
       },
       {
-        title: 'Usaha & ruko di Padasuka',
-        description: 'Ruko dan usaha di sekitar Padasuka dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Ciomas.',
+        title: 'Kos & kontrakan di Padasuka dan Kota Batu',
+        description: 'Instalasi nirkabel tanpa bor dinding memudahkan pemilik kos maupun penyewa menikmati WiFi cepat dengan proses aktivasi yang ringkas.',
       },
       {
-        title: 'Kos & hunian sewa di Kota Batu',
-        description: 'Pemilik kos dan kontrakan di Kota Batu bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Usaha ritel, kuliner & bengkel di Ciapus dan Ciomas',
+        description: 'Koneksi rumah tanpa batas kuota sangat membantu aplikasi kasir, pemesanan online, dan sistem CCTV agar usaha lokal tetap terpantau setiap saat.',
       },
     ],
     localAreas: [
@@ -1359,20 +1359,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Ciomas, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Ciomas, Padasuka, Kota Batu & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Ciomas?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Ciomas, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Ciomas, Padasuka, Kota Batu, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah seluruh 11 desa/kelurahan di Ciomas bisa dicek sinyalnya?',
+        answer: 'Ya, pengecekan mencakup semua wilayah di Kecamatan Ciomas (kode pos 16611–16619), termasuk Ciomas, Padasuka, Kota Batu, Laladon, Pagelaran, dan Ciapus.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Ciomas?',
-        answer: 'Kecamatan Ciomas memiliki 11 desa dan kelurahan dengan kode pos wilayah 16611?16619: Padasuka, Ciapus, Ciomas, Ciomas Rahayu, Kota Batu, Laladon, Mekarjaya, Pagelaran, Parakan, Sukaharja, Sukamakmur. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Rumah saya di gang padat area Ciomas, apakah pemasangan FWA aman dilakukan?',
+        answer: 'Aman dan praktis karena tidak memerlukan tiang baru atau penarikan kabel panjang di atas atap tetangga. Cukup pastikan titik jendela menangkap sinyal dengan baik.',
       },
       {
-        question: 'Apakah cocok untuk rumah, kos & usaha di Ciomas?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, kos & usaha di Padasuka, Kota Batu, dan Laladon. Sinyal di Ciomas perlu dicek di gang padat dan rumah bertingkat yang tertutup bangunan lain. Kirim alamat lengkap atau share location untuk cek awal.',
+        question: 'Apakah harga paket sudah termasuk sewa router WiFi dan PPN?',
+        answer: 'Sudah. Nominal harga yang ditampilkan sudah mencakup PPN, sewa perangkat modem, serta promo gratis biaya pemasangan.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Ciomas dan area Ciomas lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Ciomas perlu dicek di gang padat dan rumah bertingkat yang tertutup bangunan lain. Kirim alamat lengkap atau share location untuk cek awal.',
+        question: 'Kapan waktu terbaik untuk mengirim share location cek jaringan?',
+        answer: 'Kapan saja selama jam layanan WhatsApp. Sertakan nama desa atau perumahan agar kami bisa langsung memproses pengecekan titikmu.',
       },
     ],
     nearbySlugs: ['bogor-selatan', 'bogor-tengah', 'tamansari', 'cijeruk', 'dramaga'],
@@ -1383,7 +1383,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16751?16759',
+    kodePos: '16751–16759',
     wilayah: [
       { name: 'Cisarua', type: 'Kelurahan' },
       { name: 'Batu Layang', type: 'Desa' },
@@ -1403,16 +1403,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Villa, hotel & usaha wisata',
     useCases: [
       {
-        title: 'Rumah & keluarga di Cisarua',
-        description: 'Hunian di Cisarua dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Cisarua sebagai kawasan wisata puncak membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Villa, penginapan & hotel kecil di Cibeureum, Tugu Selatan & Citeko',
+        description: 'Menyediakan WiFi tamu yang stabil menjadi nilai tambah penting di jalur wisata Puncak. Koneksi nirkabel juga praktis untuk mengoperasikan kamera CCTV sepanjang minggu.',
       },
       {
-        title: 'Usaha & ruko di Taman Safari Indonesia',
-        description: 'Ruko dan usaha di sekitar Taman Safari Indonesia dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Cisarua.',
+        title: 'Restoran, kafe & usaha wisata sekitar Taman Safari Indonesia dan Cilember',
+        description: 'Pembayaran non-tunai, mesin kasir digital, serta sistem reservasi online tetap berjalan lancar saat arus pengunjung meningkat tajam pada libur akhir pekan.',
       },
       {
-        title: 'Kos & hunian sewa di Cibeureum',
-        description: 'Pemilik kos dan kontrakan di Cibeureum bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Rumah tinggal & tempat kerja jarak jauh di kawasan sejuk Cisarua',
+        description: 'Pekerja kreatif maupun keluarga yang menetap di Puncak bisa mendapatkan internet unlimited tanpa terhambat minimnya jalur kabel fiber di jalan kecil.',
       },
     ],
     localAreas: [
@@ -1428,20 +1428,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Cisarua, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Cisarua, Taman Safari Indonesia, Cibeureum & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Cisarua?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Cisarua, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Cisarua, Taman Safari Indonesia, Cibeureum, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah XL SATU FWA menjangkau area villa di Cisarua dan Tugu Selatan?',
+        answer: 'Kami melayani cek jaringan di seluruh 10 desa/kelurahan Kecamatan Cisarua (kode pos 16751–16759), termasuk sekitar Taman Safari Indonesia, Cibeureum, Tugu Selatan, Citeko, dan Cilember.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Cisarua?',
-        answer: 'Kecamatan Cisarua memiliki 10 desa dan kelurahan dengan kode pos wilayah 16751?16759: Cisarua, Batu Layang, Cibeureum, Cilember, Citeko, Jogjogan, Kopo, Leuwimalang, Tugu Selatan, Tugu Utara. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah cocok untuk villa yang ramai hanya di akhir pekan?',
+        answer: 'Sangat cocok. Selain melayani tamu di hari libur, koneksi tetap aktif sepanjang hari kerja untuk memantau CCTV, lampu pintar, maupun komunikasi penjaga villa.',
       },
       {
-        question: 'Apakah cocok untuk villa, hotel & usaha wisata di Cisarua?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk villa, hotel & usaha wisata di Taman Safari Indonesia, Cibeureum, dan Tugu Selatan. Di Cisarua, posisi lembah dan pepohonan lebat bisa memengaruhi sinyal. Kirim share location dan lantai bangunan agar kami bisa cek titik modem terbaik.',
+        question: 'Apa yang membedakan kebutuhan paket 50 Mbps dan 100 Mbps untuk penginapan?',
+        answer: 'Villa kecil 2–3 kamar cukup dengan 50 Mbps. Untuk properti lebih besar, penginapan keluarga ramai, atau kafe wisata, opsi 100 Mbps memberikan ruang kecepatan jauh lebih lega.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Cisarua dan area Cisarua lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Cisarua, posisi lembah dan pepohonan lebat bisa memengaruhi sinyal. Kirim share location dan lantai bangunan agar kami bisa cek titik modem terbaik.',
+        question: 'Apakah medan pegunungan Puncak butuh pengecekan lokasi lebih teliti?',
+        answer: 'Benar. Karena kontur lembah dan vegetasi tebal dapat memengaruhi sinyal, pengiriman koordinat presisi sangat membantu memastikan kualitas koneksi sebelum kamu membayar.',
       },
     ],
     nearbySlugs: ['megamendung', 'ciawi', 'sukamakmur', 'cariu'],
@@ -1452,7 +1452,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16381?16389',
+    kodePos: '16381–16389',
     wilayah: [
       { name: 'Babakan', type: 'Desa' },
       { name: 'Cibeuteung Muara', type: 'Desa' },
@@ -1472,16 +1472,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, warung & usaha rumahan',
     useCases: [
       {
-        title: 'Rumah & keluarga di Ciseeng',
-        description: 'Hunian di Ciseeng dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Ciseeng sebagai kawasan pertanian & permukiman membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Rumah keluarga & perumahan berkembang di Putat Nutug dan Cibentang',
+        description: 'Wilayah penghubung utara Kabupaten Bogor terus tumbuh dengan banyak hunian baru yang belum tersentuh kabel fiber. Modem FWA siap dipakai setelah dicolok ke listrik.',
       },
       {
-        title: 'Usaha & ruko di Putat Nutug',
-        description: 'Ruko dan usaha di sekitar Putat Nutug dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Ciseeng.',
+        title: 'Usaha rumahan, toko & kolam/pertanian di Parigi Mekar dan Kuripan',
+        description: 'Aktivitas jual-beli online, komunikasi pelanggan, serta penggunaan QRIS terasa lebih tenang dengan WiFi unlimited tanpa takut kuota habis di tengah bulan.',
       },
       {
-        title: 'Kos & hunian sewa di Cibentang',
-        description: 'Pemilik kos dan kontrakan di Cibentang bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Kebutuhan sekolah & hiburan harian di Cibeuteung dan Ciseeng',
+        description: 'Satu jaringan WiFi di rumah bisa dibagi ke HP, laptop belajar, dan Smart TV tanpa perlu isi ulang paket data di masing-masing perangkat.',
       },
     ],
     localAreas: [
@@ -1497,20 +1497,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Ciseeng, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Ciseeng, Putat Nutug, Cibentang & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Ciseeng?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Ciseeng, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Ciseeng, Putat Nutug, Cibentang, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah 10 desa di Kecamatan Ciseeng masuk area pengecekan XL SATU FWA?',
+        answer: 'Seluruh desa di Ciseeng (kode pos 16381–16389) — termasuk Ciseeng, Putat Nutug, Cibentang, Parigi Mekar, Kuripan, dan Cibeuteung — bisa dicek sinyalnya gratis via WhatsApp.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Ciseeng?',
-        answer: 'Kecamatan Ciseeng memiliki 10 desa dan kelurahan dengan kode pos wilayah 16381?16389: Babakan, Cibeuteung Muara, Cibeuteung Udik, Cibentang, Cihoe, Ciseeng, Karihkil, Kuripan, Parigi Mekar, Putat Nutug. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Jika rumah saya di dekat jalan desa tanpa tiang fiber, bisakah tetap pasang?',
+        answer: 'Bisa selama kualitas sinyal di titik alamat memenuhi syarat. XL SATU FWA bekerja secara nirkabel sehingga tidak bergantung pada kabel tiang.',
       },
       {
-        question: 'Apakah cocok untuk rumah, warung & usaha rumahan di Ciseeng?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, warung & usaha rumahan di Putat Nutug, Cibentang, dan Parigi Mekar. Sinyal di Ciseeng perlu dicek di rumah yang jauh dari jalan utama atau tertutup pohon. Kirim nama desa dan share location untuk pengecekan.',
+        question: 'Perlu bayar di muka saat baru tanya cek sinyal?',
+        answer: 'Tidak perlu. Pengecekan jaringan dilakukan gratis. Pembayaran dilakukan di awal hanya setelah lokasi dipastikan layak dan kamu memilih paket.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Ciseeng dan area Ciseeng lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Ciseeng perlu dicek di rumah yang jauh dari jalan utama atau tertutup pohon. Kirim nama desa dan share location untuk pengecekan.',
+        question: 'Apakah promo Bayar 3 Dapat 4 juga berlaku untuk pemasangan di Ciseeng?',
+        answer: 'Ya, promo Bayar 3 Dapat 4 berlaku di seluruh wilayah Jabodetabek selama periode promo aktif.',
       },
     ],
     nearbySlugs: ['parung', 'gunungsindur', 'rumpin', 'cibinong'],
@@ -1521,7 +1521,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16811?16819',
+    kodePos: '16811–16819',
     wilayah: [
       { name: 'Karang Asem Barat', type: 'Kelurahan' },
       { name: 'Puspanegara', type: 'Kelurahan' },
@@ -1545,16 +1545,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Kos karyawan, rumah & ruko',
     useCases: [
       {
-        title: 'Rumah & keluarga di Puspanegara',
-        description: 'Hunian di Puspanegara dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Citeureup sebagai kawasan industri & hambalang membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Kos karyawan & kontrakan sekitar Puspanegara dan Leuwinutug',
+        description: 'Kedekatan dengan pabrik dan gudang membuat banyak penghuni mencari WiFi praktis yang aktif 24 jam tanpa proses tarik kabel di kamar sewa.',
       },
       {
-        title: 'Usaha & ruko di Citeureup',
-        description: 'Ruko dan usaha di sekitar Citeureup dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Citeureup.',
+        title: 'Ruko usaha, bengkel & layanan harian di Citeureup dan Karang Asem',
+        description: 'Koneksi tanpa batas mendukung sistem POS, transaksi non-tunai, cetak dokumen daring, serta kamera pengawas untuk kelancaran bisnis.',
       },
       {
-        title: 'Kos & hunian sewa di Hambalang',
-        description: 'Pemilik kos dan kontrakan di Hambalang bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Rumah keluarga di kawasan perbukitan Hambalang dan Pasir Mukti',
+        description: 'Hunian yang berada di kontur menanjak maupun blok baru terbantu dengan opsi nirkabel yang tidak menunggu perluasan jaringan kabel fiber.',
       },
     ],
     localAreas: [
@@ -1570,20 +1570,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Citeureup, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Puspanegara, Citeureup, Hambalang & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Citeureup?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Citeureup, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Puspanegara, Citeureup, Hambalang, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Wilayah mana saja di Citeureup yang bisa dicek sinyalnya?',
+        answer: 'Seluruh 14 desa/kelurahan di Kecamatan Citeureup (kode pos 16811–16819), termasuk Puspanegara, Hambalang, Karang Asem, Leuwinutug, dan Pasir Mukti, dapat dicek gratis.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Citeureup?',
-        answer: 'Kecamatan Citeureup memiliki 14 desa dan kelurahan dengan kode pos wilayah 16811?16819: Karang Asem Barat, Puspanegara, Citeureup, Gunung Sari, Hambalang, Karang Asem Timur, Leuwinutug, Pasir Mukti, Puspasari, Sanja, Sukahati, Tajur, Tangkil, Tarikolot. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah area perbukitan Hambalang bisa memakai XL SATU FWA?',
+        answer: 'Bisa dicek per koordinat rumah. Kirimkan share location Google Maps agar tim dapat menilai apakah posisi bangunan cukup terbuka untuk menangkap sinyal stabil.',
       },
       {
-        question: 'Apakah cocok untuk kos karyawan, rumah & ruko di Citeureup?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk kos karyawan, rumah & ruko di Citeureup, Hambalang, dan Karang Asem. Di Citeureup, bangunan pabrik dan gudang bisa menghalangi sinyal di permukiman sekitarnya. Kirim titik lokasi dan lantai agar kami cek kekuatan sinyal.',
+        question: 'Bisakah saya cek ketersediaan XL Home Fiber di perumahan Citeureup?',
+        answer: 'Bisa. Selain XL SATU FWA, beberapa titik perumahan Citeureup dapat dicek jalur kabel XL Home Fiber 250–500 Mbps untuk perbandingan.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Puspanegara dan area Citeureup lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Citeureup, bangunan pabrik dan gudang bisa menghalangi sinyal di permukiman sekitarnya. Kirim titik lokasi dan lantai agar kami cek kekuatan sinyal.',
+        question: 'Apakah teknisi membantu mengetes kecepatan setelah pasang?',
+        answer: 'Ya, setelah router diletakkan pada posisi terbaik, kecepatan koneksi akan dites terlebih dahulu agar dipastikan siap digunakan.',
       },
     ],
     nearbySlugs: ['cibinong', 'babakan-madang', 'gunung-putri', 'sukaraja', 'klapanunggal'],
@@ -1594,7 +1594,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16681?16689',
+    kodePos: '16681–16689',
     wilayah: [
       { name: 'Babakan', type: 'Desa' },
       { name: 'Ciherang', type: 'Desa' },
@@ -1614,16 +1614,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Kos mahasiswa, rumah & kuliner',
     useCases: [
       {
-        title: 'Rumah & keluarga di Dramaga',
-        description: 'Hunian di Dramaga dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Dramaga sebagai kawasan kampus ipb & pertanian membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Kos mahasiswa & asrama di sekitar kampus IPB, Babakan & Ciherang',
+        description: 'Kebutuhan kuliah daring, unduh jurnal, dan tugas akhir menuntut WiFi stabil sepanjang semester. Tanpa bor dinding, pemasangan di kamar kos jauh lebih aman.',
       },
       {
-        title: 'Usaha & ruko di Ciherang',
-        description: 'Ruko dan usaha di sekitar Ciherang dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Dramaga.',
+        title: 'Kafe belajar, fotokopi & bisnis kuliner sekitar Cikarawang dan Dramaga',
+        description: 'Ruko di sekitar kampus yang melayani mahasiswa dari pagi hingga malam terbantu dengan internet unlimited untuk WiFi tamu, mesin kasir, dan CCTV.',
       },
       {
-        title: 'Kos & hunian sewa di Cikarawang',
-        description: 'Pemilik kos dan kontrakan di Cikarawang bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Hunian keluarga & rumah kontrakan di Petir dan Sukadamai',
+        description: 'Praktis untuk rumah tinggal yang ingin segera aktif internetnya tanpa antre slot fiber penuh di kawasan padat kampus.',
       },
     ],
     localAreas: [
@@ -1639,20 +1639,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Dramaga, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Dramaga, Ciherang, Cikarawang & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Dramaga?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Dramaga, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Dramaga, Ciherang, Cikarawang, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah kos-kosan di Babakan, Ciherang, dan Cikarawang bisa dipasang?',
+        answer: 'Kami melayani cek sinyal di seluruh 10 desa Kecamatan Dramaga (kode pos 16681–16689), termasuk sekitar kampus IPB, Ciherang, Cikarawang, Babakan, Petir, dan Sukadamai.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Dramaga?',
-        answer: 'Kecamatan Dramaga memiliki 10 desa dan kelurahan dengan kode pos wilayah 16681?16689: Babakan, Ciherang, Cikarawang, Dramaga, Neglasari, Petir, Purwasari, Sinar Sari, Sukadamai, Sukawening. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah ada promo hemat bagi mahasiswa yang patungan sewa WiFi?',
+        answer: 'Promo Bayar 3 Dapat 4 sangat pas untuk penghuni kos atau kontrakan bersama karena total biaya per bulan menjadi lebih hemat untuk pemakaian satu semester.',
       },
       {
-        question: 'Apakah cocok untuk kos mahasiswa, rumah & kuliner di Dramaga?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk kos mahasiswa, rumah & kuliner di Ciherang, Cikarawang, dan Babakan. Sinyal di Dramaga perlu dicek di kos yang padat dan bangunan dekat pepohonan kampus. Kirim alamat atau share location untuk rekomendasi titik modem.',
+        question: 'Gedung kos saya tiga lantai, sebaiknya info apa yang saya kirim?',
+        answer: 'Sebutkan posisi lantai dan apakah kamar memiliki jendela menghadap luar. Hal itu membantu menentukan lokasi terbaik agar sinyal tertangkap kuat.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Dramaga dan area Dramaga lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Dramaga perlu dicek di kos yang padat dan bangunan dekat pepohonan kampus. Kirim alamat atau share location untuk rekomendasi titik modem.',
+        question: 'Jika pindah kos tahun depan, apakah perangkat tidak merusak kamar lama?',
+        answer: 'Betul, karena XL SATU FWA tidak memakai bor tembok maupun penarikan kabel luar permanen.',
       },
     ],
     nearbySlugs: ['bogor-barat', 'ciampea', 'rancabungur', 'ciomas', 'cibungbulang'],
@@ -1663,7 +1663,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16961?16969',
+    kodePos: '16961–16969',
     wilayah: [
       { name: 'Bojong Kulur', type: 'Desa' },
       { name: 'Bojong Nangka', type: 'Desa' },
@@ -1683,16 +1683,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Cluster, kos & rumah karyawan',
     useCases: [
       {
-        title: 'Rumah & keluarga di Ciangsana',
-        description: 'Hunian di Ciangsana dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Gunung Putri sebagai perumahan besar & kawasan industri membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Cluster hunian di Ciangsana, Bojong Kulur & Nagrak',
+        description: 'Kawasan perbatasan Jakarta–Bekasi ini dipenuhi cluster besar dan rumah baru. XL SATU FWA jadi solusi praktis saat jalur kabel fiber belum masuk atau slot tiang sudah penuh.',
       },
       {
-        title: 'Usaha & ruko di Bojong Kulur',
-        description: 'Ruko dan usaha di sekitar Bojong Kulur dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Gunung Putri.',
+        title: 'Kos pekerja & rumah sewa dekat Wanaherang dan Karanggan',
+        description: 'Karyawan pabrik dan perkantoran di koridor industri membutuhkan WiFi yang siap dipakai kerja dan istirahat tanpa ribet mengurus izin instalasi dinding.',
       },
       {
-        title: 'Kos & hunian sewa di Wanaherang',
-        description: 'Pemilik kos dan kontrakan di Wanaherang bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Ruko layanan, kafe & kantor cabang di Gunung Putri',
+        description: 'Internet tanpa batas 50–100 Mbps mendukung aktivitas pengiriman barang, kasir digital, komunikasi tim, serta pemantauan CCTV sepanjang hari.',
       },
     ],
     localAreas: [
@@ -1708,20 +1708,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Gunung Putri, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Ciangsana, Bojong Kulur, Wanaherang & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Gunung Putri?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Gunung Putri, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Ciangsana, Bojong Kulur, Wanaherang, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah Ciangsana dan Bojong Kulur termasuk area cek sinyal Gunung Putri?',
+        answer: 'Ya, seluruh 10 desa di Kecamatan Gunung Putri (kode pos 16961–16969) — mulai dari Ciangsana, Bojong Kulur, Wanaherang, Nagrak, hingga Karanggan — dapat dicek sinyalnya gratis.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Gunung Putri?',
-        answer: 'Kecamatan Gunung Putri memiliki 10 desa dan kelurahan dengan kode pos wilayah 16961?16969: Bojong Kulur, Bojong Nangka, Ciangsana, Cicadas, Cikeas Udik, Gunung Putri, Karanggan, Nagrak, Tlajung Udik, Wanaherang. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Saya tinggal di cluster baru dan port fiber penuh, apakah FWA cocok?',
+        answer: 'Sangat cocok. Pemasangan XL SATU FWA tidak memakai jalur kabel tiang sehingga tidak terkendala antrean port penuh di area perumahan berkembang.',
       },
       {
-        question: 'Apakah cocok untuk cluster, kos & rumah karyawan di Gunung Putri?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk cluster, kos & rumah karyawan di Bojong Kulur, Wanaherang, dan Gunung Putri. Di Gunung Putri, sinyal perlu dicek di blok perumahan yang rapat dan rumah di dekat pabrik atau gudang. Kirim share location agar kami tentukan titik modem terbaik.',
+        question: 'Bisa sekalian menanyakan paket XL Home Fiber di Gunung Putri?',
+        answer: 'Bisa. Cukup sertakan nama perumahan atau share location saat chat WhatsApp agar kami bantu periksa sekaligus ketersediaan kabel fiber 250–500 Mbps.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Ciangsana dan area Gunung Putri lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Gunung Putri, sinyal perlu dicek di blok perumahan yang rapat dan rumah di dekat pabrik atau gudang. Kirim share location agar kami tentukan titik modem terbaik.',
+        question: 'Apakah ada biaya tambahan untuk sewa modem WiFi?',
+        answer: 'Tidak ada. Harga paket bulanan maupun promo Bayar 3 Dapat 4 sudah termasuk sewa modem, PPN, dan gratis biaya instalasi selama promo berlangsung.',
       },
     ],
     nearbySlugs: ['citeureup', 'cileungsi', 'bojonggede', 'cibinong', 'klapanunggal'],
@@ -1732,7 +1732,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16341?16349',
+    kodePos: '16341–16349',
     wilayah: [
       { name: 'Cibadung', type: 'Desa' },
       { name: 'Cibinong', type: 'Desa' },
@@ -1752,16 +1752,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, warung & usaha rumahan',
     useCases: [
       {
-        title: 'Rumah & keluarga di Gunungsindur',
-        description: 'Hunian di Gunungsindur dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Gunungsindur sebagai kawasan pertanian & perumahan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Perumahan keluarga di Rawakalong, Pengasinan & Padurenan',
+        description: 'Banyak keluarga yang bekerja di Tangerang Selatan maupun Depok memilih tinggal di Gunungsindur dan membutuhkan WiFi rumah andal untuk rapat daring dan hiburan.',
       },
       {
-        title: 'Usaha & ruko di Rawakalong',
-        description: 'Ruko dan usaha di sekitar Rawakalong dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Gunungsindur.',
+        title: 'Usaha rumahan, toko & bengkel di Cibadung dan Pabuaran',
+        description: 'Koneksi unlimited mempermudah pengelolaan pesanan daring, pembayaran QRIS, hingga CCTV pengawas tanpa harus berganti-ganti paket data seluler.',
       },
       {
-        title: 'Kos & hunian sewa di Cibadung',
-        description: 'Pemilik kos dan kontrakan di Cibadung bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Rumah baru di desa yang belum terlewati jalur fiber',
+        description: 'Pemasangan nirkabel cukup mengandalkan colokan listrik dan sinyal yang baik di jendela, sehingga lebih cepat aktif dibanding menunggu tiang kabel.',
       },
     ],
     localAreas: [
@@ -1777,20 +1777,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Gunungsindur, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Gunungsindur, Rawakalong, Cibadung & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Gunungsindur?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Gunungsindur, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Gunungsindur, Rawakalong, Cibadung, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Desa mana saja di Gunungsindur yang dapat dicek jaringannya?',
+        answer: 'Semua 10 desa di Kecamatan Gunungsindur (kode pos 16341–16349) termasuk Gunungsindur, Rawakalong, Cibadung, Pengasinan, Pabuaran, dan Padurenan masuk area cek sinyal gratis.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Gunungsindur?',
-        answer: 'Kecamatan Gunungsindur memiliki 10 desa dan kelurahan dengan kode pos wilayah 16341?16349: Cibadung, Cibinong, Cidokom, Curug, Gunungsindur, Jampang, Pabuaran, Padurenan, Pengasinan, Rawakalong. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Bagaimana cara cek cakupan perumahan di perbatasan Tangsel–Bogor ini?',
+        answer: 'Kirim nama perumahan, blok, atau share location Google Maps ke WhatsApp. Tim akan memeriksa apakah sinyal di titik tersebut sudah ideal untuk pemasangan.',
       },
       {
-        question: 'Apakah cocok untuk rumah, warung & usaha rumahan di Gunungsindur?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, warung & usaha rumahan di Rawakalong, Cibadung, dan Pengasinan. Sinyal di Gunungsindur perlu dicek di rumah yang tertutup bangunan tinggi atau jauh dari jalan besar. Kirim nama desa dan share location untuk pengecekan.',
+        question: 'Paket apa yang paling pas untuk kerja hybrid dan anak sekolah?',
+        answer: 'Paket 50 Mbps memadai untuk kebutuhan standar 3–5 gawai. Untuk rumah yang sering melakukan meeting video paralel dan streaming resolusi tinggi, 100 Mbps lebih nyaman.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Gunungsindur dan area Gunungsindur lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Gunungsindur perlu dicek di rumah yang tertutup bangunan tinggi atau jauh dari jalan besar. Kirim nama desa dan share location untuk pengecekan.',
+        question: 'Apakah pemasangan mengharuskan bor dinding rumah baru?',
+        answer: 'Tidak perlu bor dinding maupun tarik kabel luar, jadi tampilan cat dan fasad rumah baru tetap rapi.',
       },
     ],
     nearbySlugs: ['parung', 'ciseeng', 'rumpin', 'cibinong'],
@@ -1801,7 +1801,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16671?16679',
+    kodePos: '16671–16679',
     wilayah: [
       { name: 'Bagoang', type: 'Desa' },
       { name: 'Barengkok', type: 'Desa' },
@@ -1827,16 +1827,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, warung & usaha tani',
     useCases: [
       {
-        title: 'Rumah & keluarga di Jasinga',
-        description: 'Hunian di Jasinga dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Jasinga sebagai kawasan pertanian & perbukitan barat membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Rumah keluarga di pusat Jasinga, Barengkok & Kalongsawah',
+        description: 'Bagi keluarga di ujung barat Kabupaten Bogor yang belum tersentuh kabel fiber, jaringan FWA memberikan akses internet rumah tanpa batas yang mudah dipasang.',
       },
       {
-        title: 'Usaha & ruko di Barengkok',
-        description: 'Ruko dan usaha di sekitar Barengkok dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Jasinga.',
+        title: 'Warung, toko pertanian & usaha desa di Cikopomayak dan Pamagersari',
+        description: 'Koneksi stabil memperlancar komunikasi pemasok, pembayaran non-tunai, serta aktivitas jual-beli online harian bagi pelaku UMKM lokal.',
       },
       {
-        title: 'Kos & hunian sewa di Kalongsawah',
-        description: 'Pemilik kos dan kontrakan di Kalongsawah bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Kebutuhan belajar online di kawasan Tegal Wangi',
+        description: 'Membantu pelajar mengakses materi sekolah dan ujian daring dari satu router WiFi rumah yang hemat dibanding mengisi kuota HP satu per satu.',
       },
     ],
     localAreas: [
@@ -1852,20 +1852,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Jasinga, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Jasinga, Barengkok, Kalongsawah & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Jasinga?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Jasinga, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Jasinga, Barengkok, Kalongsawah, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah seluruh 16 desa di Kecamatan Jasinga bisa dicek sinyalnya?',
+        answer: 'Kami melayani cek jaringan di seluruh 16 desa Kecamatan Jasinga (kode pos 16671–16679), termasuk Jasinga, Barengkok, Kalongsawah, Cikopomayak, Pamagersari, dan Tegal Wangi.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Jasinga?',
-        answer: 'Kecamatan Jasinga memiliki 16 desa dan kelurahan dengan kode pos wilayah 16671?16679: Bagoang, Barengkok, Cikopomayak, Curug, Jasinga, Jugala Jaya, Kalongsawah, Koleang, Neglasari, Pamagersari, Pangaur, Pangradin, Sipak, Setu, Tegal Wangi, Wirajaya. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Wilayah barat Bogor banyak perbukitan — apakah wajib cek titik presisi dulu?',
+        answer: 'Ya, kontur berbukit membuat kualitas sinyal bisa berbeda antar desa. Kirim share location rumah Anda agar kami dapat memeriksa kelayakan secara akurat sebelum pendaftaran.',
       },
       {
-        question: 'Apakah cocok untuk rumah, warung & usaha tani di Jasinga?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, warung & usaha tani di Barengkok, Kalongsawah, dan Cikopomayak. Di Jasinga, kekuatan sinyal bervariasi antar desa dan bisa terhalang bukit. Sebutkan nama desa dan patokan jalan saat kirim lokasi.',
+        question: 'Apakah instalasi bisa dilakukan di rumah papan atau bangunan lama?',
+        answer: 'Bisa, karena perangkat cukup diletakkan di meja atau rak dekat jendela dan dicolokkan ke stopkontak listrik standar.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Jasinga dan area Jasinga lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Jasinga, kekuatan sinyal bervariasi antar desa dan bisa terhalang bukit. Sebutkan nama desa dan patokan jalan saat kirim lokasi.',
+        question: 'Kalau sinyal belum cukup bagus di desa saya, apakah ada biaya?',
+        answer: 'Tidak dipungut biaya apa pun. Kami hanya memproses aktivasi bila hasil pengecekan awal memang memenuhi standar pemasangan.',
       },
     ],
     nearbySlugs: ['cigudeg', 'nanggung', 'parung-panjang', 'tenjo', 'sukajaya'],
@@ -1876,7 +1876,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16831?16839',
+    kodePos: '16831–16839',
     wilayah: [
       { name: 'Balekambang', type: 'Desa' },
       { name: 'Bendungan', type: 'Desa' },
@@ -1900,16 +1900,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, kebun & usaha',
     useCases: [
       {
-        title: 'Rumah & keluarga di Jonggol',
-        description: 'Hunian di Jonggol dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Jonggol sebagai kawasan pertanian & perumahan timur membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Perumahan berkembang & cluster baru di Jonggol, Cibodas & Sukamanah',
+        description: 'Pertumbuhan hunian di timur Bogor belum seluruhnya diimbangi kabel fiber. XL SATU FWA menyediakan internet rumah tanpa menunggu perluasan jalur kabel tiang.',
       },
       {
-        title: 'Usaha & ruko di Cibodas',
-        description: 'Ruko dan usaha di sekitar Cibodas dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Jonggol.',
+        title: 'Rumah kebun, peternakan & usaha tani di Weninggalih dan Sukasirna',
+        description: 'Cocok untuk pemilik rumah kebun atau tempat usaha yang membutuhkan internet stabil untuk komunikasi, pemasaran hasil panen online, hingga pemantauan kamera keamanan.',
       },
       {
-        title: 'Kos & hunian sewa di Singajaya',
-        description: 'Pemilik kos dan kontrakan di Singajaya bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Toko material, ruko & warung harian sekitar Singajaya',
+        description: 'Mendukung operasional pembayaran QRIS, pencatatan transaksi digital, dan WiFi staf tanpa khawatir kehabisan kuota harian.',
       },
     ],
     localAreas: [
@@ -1925,20 +1925,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Jonggol, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Jonggol, Cibodas, Singajaya & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Jonggol?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Jonggol, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Jonggol, Cibodas, Singajaya, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Berapa desa di Jonggol yang masuk layanan pengecekan jaringan?',
+        answer: 'Semua 14 desa di Kecamatan Jonggol (kode pos 16831–16839) termasuk Jonggol, Cibodas, Singajaya, Sukamanah, Weninggalih, dan Sukasirna bisa dicek gratis lewat WhatsApp.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Jonggol?',
-        answer: 'Kecamatan Jonggol memiliki 14 desa dan kelurahan dengan kode pos wilayah 16831?16839: Balekambang, Bendungan, Cibodas, Singajaya, Singasari, Sirnagalih, Sukagalih, Sukajaya, Sukamaju, Sukamanah, Sukanegara, Sukasirna, Weninggalih, Jonggol. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah cocok untuk rumah kebun atau perumahan yang baru serah terima?',
+        answer: 'Cocok selama lokasi menangkap sinyal yang memadai. Perangkat tidak butuh bor tembok atau kabel panjang, sehingga praktis untuk bangunan baru maupun rumah singgah.',
       },
       {
-        question: 'Apakah cocok untuk rumah, kebun & usaha di Jonggol?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, kebun & usaha di Cibodas, Singajaya, dan Sukamanah. Di Jonggol, sinyal dapat berbeda antar kampung dan blok perumahan. Kirim share location dan patokan agar kami bisa cek kualitas sinyal di titik alamat.',
+        question: 'Berapa estimasi harga jika mengambil paket hemat 4 bulan?',
+        answer: 'Promo Bayar 3 Dapat 4 memungkinkan Anda membayar 3 bulan di awal untuk masa aktif 4 bulan penuh, sudah termasuk PPN dan sewa modem. Cek tabel paket di bawah untuk nominal lengkap.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Jonggol dan area Jonggol lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Jonggol, sinyal dapat berbeda antar kampung dan blok perumahan. Kirim share location dan patokan agar kami bisa cek kualitas sinyal di titik alamat.',
+        question: 'Bagaimana prosedur pemasangan untuk blok perumahan agak masuk ke dalam?',
+        answer: 'Kirimkan titik GPS tepat di rumah dan nama perumahan lewat WhatsApp. Setelah sinyal dinyatakan oke, teknisi akan menjadwalkan aktivasi di lokasi.',
       },
     ],
     nearbySlugs: ['cileungsi', 'klapanunggal', 'sukamakmur', 'cariu', 'tanjungsari'],
@@ -1949,7 +1949,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16311?16319',
+    kodePos: '16311–16319',
     wilayah: [
       { name: 'Atang Senjaya', type: 'Kelurahan' },
       { name: 'Bojong', type: 'Desa' },
@@ -1968,16 +1968,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, kos & usaha',
     useCases: [
       {
-        title: 'Rumah & keluarga di Kemang',
-        description: 'Hunian di Kemang dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Kemang sebagai kawasan perumahan & pertanian membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Perumahan keluarga di Parakan Jaya, Jampang & Kemang',
+        description: 'Koneksi unlimited 50–100 Mbps sangat pas untuk keluarga di koridor utara Bogor yang bekerja hybrid, sekolah online, dan menikmati hiburan TV pintar.',
       },
       {
-        title: 'Usaha & ruko di Jampang',
-        description: 'Ruko dan usaha di sekitar Jampang dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Kemang.',
+        title: 'Kos & kontrakan sekitar Atang Senjaya dan Pondok Udik',
+        description: 'Penghuni maupun pemilik kontrakan bisa memasang WiFi mandiri dengan rapi tanpa perlu menarik kabel udara tambahan atau melubangi tembok kamar.',
       },
       {
-        title: 'Kos & hunian sewa di Parakan Jaya',
-        description: 'Pemilik kos dan kontrakan di Parakan Jaya bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Usaha kuliner, toko & bengkel sepanjang jalur Tegal–Kemang',
+        description: 'Menunjang mesin kasir digital, pembayaran nontunai, komunikasi pelanggan lewat WhatsApp, dan CCTV keamanan selama jam operasional toko.',
       },
     ],
     localAreas: [
@@ -1993,20 +1993,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Kemang, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Kemang, Jampang, Parakan Jaya & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Kemang?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Kemang, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Kemang, Jampang, Parakan Jaya, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah 9 desa di Kecamatan Kemang bisa dicek ketersediaan XL SATU FWA?',
+        answer: 'Ya, pengecekan jaringan mencakup seluruh desa di Kemang (kode pos 16311–16319), termasuk Kemang, Jampang, Parakan Jaya, Atang Senjaya, Tegal, dan Pondok Udik.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Kemang?',
-        answer: 'Kecamatan Kemang memiliki 9 desa dan kelurahan dengan kode pos wilayah 16311?16319: Atang Senjaya, Bojong, Jampang, Kemang, Pabuaran, Parakan Jaya, Pondok Udik, Semplak Barat, Tegal. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Rumah saya dekat area lapangan udara atau jalan ramai, apakah sinyalnya tetap dicek?',
+        answer: 'Tentu. Kami selalu melakukan pengecekan dari koordinat alamat lengkap sebelum aktivasi untuk memastikan performa sinyal memenuhi standar.',
       },
       {
-        question: 'Apakah cocok untuk rumah, kos & usaha di Kemang?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, kos & usaha di Jampang, Parakan Jaya, dan Atang Senjaya. Sinyal di Kemang perlu dicek di perumahan yang padat dan rumah yang berada di ujung gang. Kirim share location untuk pengecekan awal.',
+        question: 'Apakah WiFi FWA bisa dibandingkan dengan paket fiber di Kemang?',
+        answer: 'Bisa. Kirimkan alamat lengkap lewat WhatsApp bila Anda ingin mengecek ketersediaan jalur kabel XL Home Fiber (FTTH) sekaligus opsi XL SATU FWA.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Kemang dan area Kemang lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Kemang perlu dicek di perumahan yang padat dan rumah yang berada di ujung gang. Kirim share location untuk pengecekan awal.',
+        question: 'Apa syarat dokumen saat mendaftar?',
+        answer: 'Siapkan foto KTP, nomor WhatsApp aktif, serta alamat email untuk kebutuhan aktivasi dan informasi tagihan resmi.',
       },
     ],
     nearbySlugs: ['parung', 'rancabungur', 'bojonggede', 'tajurhalang', 'cibinong'],
@@ -2017,7 +2017,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16871?16879',
+    kodePos: '16871–16879',
     wilayah: [
       { name: 'Bantar Jati', type: 'Desa' },
       { name: 'Bojong', type: 'Desa' },
@@ -2036,16 +2036,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Kos karyawan, rumah & ruko',
     useCases: [
       {
-        title: 'Rumah & keluarga di Klapanunggal',
-        description: 'Hunian di Klapanunggal dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Klapanunggal sebagai kawasan industri & perbukitan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Hunian pekerja & kontrakan sekitar kawasan industri Nambo dan Klapanunggal',
+        description: 'Karyawan yang membutuhkan internet stabil untuk komunikasi keluarga maupun hiburan seusai jam kerja dapat memasang modem nirkabel tanpa izin renovasi bangunan.',
       },
       {
-        title: 'Usaha & ruko di Nambo',
-        description: 'Ruko dan usaha di sekitar Nambo dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Klapanunggal.',
+        title: 'Perumahan berkembang di Cikahuripan dan Kembang Kuning',
+        description: 'Blok perumahan baru yang masih menunggu ekspansi fiber bisa langsung online lebih cepat menggunakan jaringan XL SATU FWA.',
       },
       {
-        title: 'Kos & hunian sewa di Cikahuripan',
-        description: 'Pemilik kos dan kontrakan di Cikahuripan bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Ruko, toko kebutuhan & usaha jasa di Lulut dan Ligarmukti',
+        description: 'Operasional harian toko seperti kasir online, pembayaran QRIS, dan pengawasan CCTV terbantu dengan paket unlimited tanpa batas kuota mingguan.',
       },
     ],
     localAreas: [
@@ -2061,20 +2061,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Klapanunggal, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Klapanunggal, Nambo, Cikahuripan & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Klapanunggal?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Klapanunggal, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Klapanunggal, Nambo, Cikahuripan, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah seluruh 9 desa di Klapanunggal masuk area layanan cek sinyal?',
+        answer: 'Ya, seluruh desa di Kecamatan Klapanunggal (kode pos 16871–16879) termasuk Nambo, Cikahuripan, Lulut, Ligarmukti, dan Kembang Kuning bisa dicek gratis.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Klapanunggal?',
-        answer: 'Kecamatan Klapanunggal memiliki 9 desa dan kelurahan dengan kode pos wilayah 16871?16879: Bantar Jati, Bojong, Cikahuripan, Kembang Kuning, Klapanunggal, Leuwikaret, Ligarmukti, Lulut, Nambo. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Bagaimana jika rumah berada di area perbukitan atau dekat pabrik besar?',
+        answer: 'Bangunan tinggi maupun kontur bukit dapat memengaruhi arah datangnya sinyal. Pengiriman share location tepat di titik bangunan membantu tim menilai kelayakannya secara jujur.',
       },
       {
-        question: 'Apakah cocok untuk kos karyawan, rumah & ruko di Klapanunggal?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk kos karyawan, rumah & ruko di Nambo, Cikahuripan, dan Lulut. Di Klapanunggal, kontur galian dan bangunan industri dapat memengaruhi sinyal di rumah sekitar. Kirim titik lokasi agar kami cek kekuatan sinyal.',
+        question: 'Bisakah router dipindahkan ke ruangan lain setelah dipasang?',
+        answer: 'Bisa selama masih berada di lokasi yang sama dan ditempatkan dekat jendela yang menangkap sinyal baik. Tidak ada kabel tembok yang mengikat posisi modem.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Klapanunggal dan area Klapanunggal lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Klapanunggal, kontur galian dan bangunan industri dapat memengaruhi sinyal di rumah sekitar. Kirim titik lokasi agar kami cek kekuatan sinyal.',
+        question: 'Apakah harga yang tertera sudah final termasuk PPN?',
+        answer: 'Ya, semua harga paket XL SATU FWA yang ditampilkan sudah mencakup PPN, sewa perangkat WiFi, dan promo gratis pemasangan.',
       },
     ],
     nearbySlugs: ['cileungsi', 'gunung-putri', 'citeureup', 'jonggol', 'cibinong'],
@@ -2085,7 +2085,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16641?16649',
+    kodePos: '16641–16649',
     wilayah: [
       { name: 'Barengkok', type: 'Desa' },
       { name: 'Cibeber I', type: 'Desa' },
@@ -2106,16 +2106,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Ruko, rumah & kos sekolah',
     useCases: [
       {
-        title: 'Rumah & keluarga di Leuwiliang',
-        description: 'Hunian di Leuwiliang dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Leuwiliang sebagai pusat perdagangan bogor barat membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Ruko perdagangan, apotek & toko grosir di pusat Leuwiliang',
+        description: 'Sebagai simpul niaga utama wilayah barat Bogor, aktivitas toko di Leuwiliang dan Leuwimekar terbantu dengan koneksi cepat untuk sistem kasir, QRIS, dan CCTV.',
       },
       {
-        title: 'Usaha & ruko di Cibeber',
-        description: 'Ruko dan usaha di sekitar Cibeber dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Leuwiliang.',
+        title: 'Rumah keluarga & pelajar di Cibeber, Karyasari dan Karacak',
+        description: 'Koneksi unlimited mendukung kebutuhan belajar daring, kerja jarak jauh, dan hiburan rumah tangga tanpa harus bergantung pada kuota ponsel masing-masing.',
       },
       {
-        title: 'Kos & hunian sewa di Purasari',
-        description: 'Pemilik kos dan kontrakan di Purasari bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Kos sekolah & hunian sewa di jalur menuju Purasari',
+        description: 'Praktis bagi pemilik kontrakan atau penyewa kamar yang menginginkan akses WiFi cepat tanpa bor dinding maupun penarikan kabel luar.',
       },
     ],
     localAreas: [
@@ -2131,20 +2131,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Leuwiliang, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Leuwiliang, Cibeber, Purasari & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Leuwiliang?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Leuwiliang, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Leuwiliang, Cibeber, Purasari, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Desa mana saja di Kecamatan Leuwiliang yang dapat dicek jaringan?',
+        answer: 'Pengecekan gratis terbuka untuk seluruh 11 desa di Leuwiliang (kode pos 16641–16649), termasuk Leuwiliang, Cibeber, Purasari, Karyasari, Karacak, dan Leuwimekar.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Leuwiliang?',
-        answer: 'Kecamatan Leuwiliang memiliki 11 desa dan kelurahan dengan kode pos wilayah 16641?16649: Barengkok, Cibeber I, Cibeber II, Karacak, Karyasari, Karehkel, Leuwiliang, Leuwimekar, Pabangbon, Purasari, Puraseda. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah ruko padat di sekitar pasar Leuwiliang cocok memakai FWA?',
+        answer: 'Cocok selama bagian depan ruko atau lantai atas mendapat tangkapan sinyal yang baik. Untuk toko dengan transaksi ramai dan CCTV aktif, opsi 100 Mbps sangat disarankan.',
       },
       {
-        question: 'Apakah cocok untuk ruko, rumah & kos sekolah di Leuwiliang?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk ruko, rumah & kos sekolah di Cibeber, Purasari, dan Karyasari. Di pusat Leuwiliang yang padat, sinyal di lantai bawah ruko bisa terhalang bangunan. Kirim share location dan lantai untuk pengecekan.',
+        question: 'Apakah tersedia pilihan kabel fiber optic di Leuwiliang?',
+        answer: 'Ketersediaan jalur kabel XL Home Fiber berbeda per blok jalan. Kirim share location lewat WhatsApp agar tim mengecek opsi FWA maupun fiber untuk alamatmu.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Leuwiliang dan area Leuwiliang lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di pusat Leuwiliang yang padat, sinyal di lantai bawah ruko bisa terhalang bangunan. Kirim share location dan lantai untuk pengecekan.',
+        question: 'Bagaimana alur cek jaringan tanpa ribet?',
+        answer: 'Tekan tombol WhatsApp, kirim nama desa dan titik lokasi Google Maps, lalu tunggu konfirmasi hasil pengecekan beserta rekomendasi paket terbaik.',
       },
     ],
     nearbySlugs: ['cibungbulang', 'pamijahan', 'leuwisadeng', 'nanggung', 'ciampea'],
@@ -2155,7 +2155,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16281?16288',
+    kodePos: '16281–16288',
     wilayah: [
       { name: 'Babakan Sadeng', type: 'Desa' },
       { name: 'Kalong I', type: 'Desa' },
@@ -2173,16 +2173,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, warung & usaha tani',
     useCases: [
       {
-        title: 'Rumah & keluarga di Leuwisadeng',
-        description: 'Hunian di Leuwisadeng dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Leuwisadeng sebagai kawasan pertanian & pedesaan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Rumah keluarga di Sadeng, Babakan Sadeng & Leuwisadeng',
+        description: 'Wilayah permukiman pedesaan yang belum memiliki jaringan fiber rapat tetap bisa menikmati WiFi rumah unlimited dengan proses pemasangan sederhana.',
       },
       {
-        title: 'Usaha & ruko di Sadeng',
-        description: 'Ruko dan usaha di sekitar Sadeng dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Leuwisadeng.',
+        title: 'Warung sembako & usaha tani di Kalong dan Sibanteng',
+        description: 'Membantu kelancaran transaksi non-tunai, komunikasi pemasok lewat WhatsApp, serta penjualan produk lokal secara daring.',
       },
       {
-        title: 'Kos & hunian sewa di Kalong',
-        description: 'Pemilik kos dan kontrakan di Kalong bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Kebutuhan belajar & hiburan rumah di Wangun Jaya',
+        description: 'Menjadi solusi koneksi bersama untuk gawai anak sekolah, orang tua, dan TV pintar tanpa perlu sering membeli paket data.',
       },
     ],
     localAreas: [
@@ -2198,20 +2198,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Leuwisadeng, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Leuwisadeng, Sadeng, Kalong & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Leuwisadeng?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Leuwisadeng, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Leuwisadeng, Sadeng, Kalong, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah seluruh 8 desa di Leuwisadeng bisa dicek sinyalnya?',
+        answer: 'Ya, pengecekan mencakup seluruh 8 desa di Kecamatan Leuwisadeng (kode pos 16281–16288), termasuk Leuwisadeng, Sadeng, Kalong, Babakan Sadeng, Sibanteng, dan Wangun Jaya.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Leuwisadeng?',
-        answer: 'Kecamatan Leuwisadeng memiliki 8 desa dan kelurahan dengan kode pos wilayah 16281?16288: Babakan Sadeng, Kalong I, Kalong II, Leuwisadeng, Sadeng, Sadengkolot, Sibanteng, Wangun Jaya. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah rumah yang jauh dari jalan utama tetap bisa dicek?',
+        answer: 'Tentu. Cukup kirimkan titik lokasi dari Google Maps saat berada di rumah, kami periksa kualitas sinyal langsung pada koordinat tersebut.',
       },
       {
-        question: 'Apakah cocok untuk rumah, warung & usaha tani di Leuwisadeng?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, warung & usaha tani di Sadeng, Kalong, dan Babakan Sadeng. Sinyal di Leuwisadeng dapat berbeda antar kampung karena kontur dan jarak ke pemancar. Kirim nama desa dan share location untuk cek awal.',
+        question: 'Berapa daya listrik dan ruang yang dibutuhkan untuk router?',
+        answer: 'Router berukuran ringkas seperti perangkat WiFi rumah pada umumnya dan cukup dihubungkan ke satu stopkontak listrik biasa dekat jendela.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Leuwisadeng dan area Leuwisadeng lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Leuwisadeng dapat berbeda antar kampung karena kontur dan jarak ke pemancar. Kirim nama desa dan share location untuk cek awal.',
+        question: 'Adakah biaya untuk bertanya atau melakukan pengecekan awal?',
+        answer: 'Tidak ada. Konsultasi paket dan pengecekan jaringan lewat WhatsApp sepenuhnya gratis.',
       },
     ],
     nearbySlugs: ['leuwiliang', 'nanggung', 'cigudeg', 'pamijahan'],
@@ -2222,7 +2222,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16771?16779',
+    kodePos: '16771–16779',
     wilayah: [
       { name: 'Cipayung Datar', type: 'Desa' },
       { name: 'Cipayung Girang', type: 'Desa' },
@@ -2244,16 +2244,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Villa, restoran & homestay',
     useCases: [
       {
-        title: 'Rumah & keluarga di Megamendung',
-        description: 'Hunian di Megamendung dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Megamendung sebagai kawasan wisata puncak & perkebunan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Villa keluarga & homestay sejuk di Cipayung, Sukamahi & Sukaresmi',
+        description: 'Jalur wisata Puncak menuntut fasilitas WiFi memadai bagi tamu. Koneksi FWA nirkabel juga menjaga sistem CCTV tetap aktif selama villa tidak dihuni.',
       },
       {
-        title: 'Usaha & ruko di Gadog',
-        description: 'Ruko dan usaha di sekitar Gadog dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Megamendung.',
+        title: 'Restoran, kafe kebun & usaha oleh-oleh di Gadog dan Kuta',
+        description: 'Membantu kelancaran mesin kasir digital, transaksi QRIS, dan WiFi pelanggan terutama saat arus liburan akhir pekan meningkat.',
       },
       {
-        title: 'Kos & hunian sewa di Cipayung',
-        description: 'Pemilik kos dan kontrakan di Cipayung bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Hunian tetap & rumah kerja jarak jauh di Megamendung',
+        description: 'Solusi praktis bagi pemilik rumah di perbukitan yang ingin langsung internetan unlimited tanpa menunggu tarikan kabel fiber.',
       },
     ],
     localAreas: [
@@ -2269,20 +2269,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Megamendung, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Megamendung, Gadog, Cipayung & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Megamendung?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Megamendung, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Megamendung, Gadog, Cipayung, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah kawasan Gadog, Cipayung, dan villa di Megamendung terlayani cek sinyal?',
+        answer: 'Ya, seluruh 12 desa di Kecamatan Megamendung (kode pos 16771–16779) termasuk Gadog, Cipayung, Sukamahi, Sukaresmi, dan Kuta bisa dicek kelayakan sinyalnya gratis.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Megamendung?',
-        answer: 'Kecamatan Megamendung memiliki 12 desa dan kelurahan dengan kode pos wilayah 16771?16779: Cipayung Datar, Cipayung Girang, Gadog, Kuta, Megamendung, Pasir Angin, Sukagalih, Sukakarya, Sukamahi, Sukamaju, Sukamanah, Sukaresmi. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah sinyal di area lembah atau vila berpohon lebat pasti bisa?',
+        answer: 'Kondisi kontur dan pepohonan lebat membuat hasilnya bervariasi antar titik. Karena itu kami selalu memeriksa koordinat GPS terlebih dulu sebelum menyarankan pendaftaran.',
       },
       {
-        question: 'Apakah cocok untuk villa, restoran & homestay di Megamendung?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk villa, restoran & homestay di Gadog, Cipayung, dan Sukamahi. Di Megamendung, lembah dan pepohonan bisa memengaruhi sinyal di dalam bangunan. Kirim share location untuk rekomendasi penempatan modem.',
+        question: 'Mana yang lebih direkomendasikan untuk penginapan tamu di Puncak?',
+        answer: 'Untuk villa dengan 3 kamar ke atas atau kafe pengunjung ramai, paket 100 Mbps lebih stabil dibanding 50 Mbps.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Megamendung dan area Megamendung lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Megamendung, lembah dan pepohonan bisa memengaruhi sinyal di dalam bangunan. Kirim share location untuk rekomendasi penempatan modem.',
+        question: 'Bisa memantau kamera CCTV villa dari Jakarta memakai layanan ini?',
+        answer: 'Bisa. Selama koneksi internet di villa menyala dan stabil, kamera CCTV berbasis cloud maupun aplikasi ponsel dapat diakses jarak jauh kapan saja.',
       },
     ],
     nearbySlugs: ['cisarua', 'ciawi', 'sukamakmur', 'cariu'],
@@ -2293,7 +2293,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16651?16659',
+    kodePos: '16651–16659',
     wilayah: [
       { name: 'Bantar Karet', type: 'Desa' },
       { name: 'Batu Tulis', type: 'Desa' },
@@ -2314,16 +2314,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, homestay & usaha desa',
     useCases: [
       {
-        title: 'Rumah & keluarga di Nanggung',
-        description: 'Hunian di Nanggung dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Nanggung sebagai kawasan pegunungan & perkebunan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Rumah warga di pusat Nanggung, Bantar Karet & Parakan Muncang',
+        description: 'Akses internet kabel di kawasan pegunungan barat Bogor masih terbatas. Modem FWA membantu keluarga mendapatkan koneksi unlimited dengan instalasi ringkas.',
       },
       {
-        title: 'Usaha & ruko di Malasari',
-        description: 'Ruko dan usaha di sekitar Malasari dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Nanggung.',
+        title: 'Homestay alam & wisata desa sekitar Malasari dan Batu Tulis',
+        description: 'Pengelola penginapan atau tempat singgah wisata dapat menyediakan akses WiFi bagi pengunjung sekaligus memudahkan komunikasi pemesanan online.',
       },
       {
-        title: 'Kos & hunian sewa di Bantar Karet',
-        description: 'Pemilik kos dan kontrakan di Bantar Karet bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Warung, koperasi & usaha harian di Hambaro',
+        description: 'Menunjang pencatatan stok barang, transaksi QRIS, serta komunikasi bisnis sehari-hari tanpa harus bergantung penuh pada sinyal ponsel pribadi.',
       },
     ],
     localAreas: [
@@ -2339,20 +2339,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Nanggung, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Nanggung, Malasari, Bantar Karet & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Nanggung?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Nanggung, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Nanggung, Malasari, Bantar Karet, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah seluruh 11 desa di Kecamatan Nanggung bisa dicek ketersediaannya?',
+        answer: 'Ya, kami melayani pengecekan sinyal gratis di 11 desa Kecamatan Nanggung (kode pos 16651–16659), termasuk Nanggung, Malasari, Bantar Karet, Batu Tulis, Parakan Muncang, dan Hambaro.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Nanggung?',
-        answer: 'Kecamatan Nanggung memiliki 11 desa dan kelurahan dengan kode pos wilayah 16651?16659: Bantar Karet, Batu Tulis, Cisarua, Curug Bitung, Hambaro, Kalong Liud, Malasari, Nanggung, Pangkal Jaya, Parakan Muncang, Sukaluyu. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Mengapa titik lokasi di pegunungan Nanggung perlu dicek satu per satu?',
+        answer: 'Arah bukit dan jarak ke pemancar bisa membuat kualitas sinyal berbeda di tiap kampung. Cek titik GPS memastikan Anda hanya mendaftar bila koneksi memang layak.',
       },
       {
-        question: 'Apakah cocok untuk rumah, homestay & usaha desa di Nanggung?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, homestay & usaha desa di Malasari, Bantar Karet, dan Batu Tulis. Di Nanggung, sinyal sangat dipengaruhi kontur pegunungan. Kirim titik lokasi dan patokan agar kami cek apakah area bisa terlayani.',
+        question: 'Apakah pemasangan butuh teknisi menarik kabel dari jalan besar?',
+        answer: 'Tidak. Perangkat bekerja secara nirkabel sehingga cukup diletakkan di area rumah yang paling terbuka menghadap arah sinyal.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Nanggung dan area Nanggung lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Nanggung, sinyal sangat dipengaruhi kontur pegunungan. Kirim titik lokasi dan patokan agar kami cek apakah area bisa terlayani.',
+        question: 'Bagaimana cara memulai pengecekan jaringan di desa saya?',
+        answer: 'Kirimkan nama desa, patokan bangunan, dan share location Google Maps lewat WhatsApp yang tersedia di halaman ini.',
       },
     ],
     nearbySlugs: ['leuwiliang', 'leuwisadeng', 'jasinga', 'cigudeg', 'sukajaya'],
@@ -2363,7 +2363,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16691?16699',
+    kodePos: '16691–16699',
     wilayah: [
       { name: 'Ciasihan', type: 'Desa' },
       { name: 'Ciasmara', type: 'Desa' },
@@ -2388,16 +2388,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Homestay, rumah & usaha wisata',
     useCases: [
       {
-        title: 'Rumah & keluarga di Pamijahan',
-        description: 'Hunian di Pamijahan dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Pamijahan sebagai kawasan wisata & pertanian kaki salak membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Villa, penginapan & homestay wisata di Gunung Bunder dan Ciasihan',
+        description: 'Kawasan wisata alam kaki Gunung Salak sangat diuntungkan oleh WiFi tanpa tarik kabel untuk mendukung kenyamanan tamu serta kamera keamanan properti.',
       },
       {
-        title: 'Usaha & ruko di Gunung Bunder',
-        description: 'Ruko dan usaha di sekitar Gunung Bunder dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Pamijahan.',
+        title: 'Warung makan, kafe & usaha lokal di Pamijahan dan Cibunian',
+        description: 'Memperlancar transaksi digital, promosi wisata di media sosial, serta layanan komunikasi pemesanan bagi wisatawan.',
       },
       {
-        title: 'Kos & hunian sewa di Ciasihan',
-        description: 'Pemilik kos dan kontrakan di Ciasihan bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Hunian keluarga & sekolah daring di Ciasmara dan Purwabakti',
+        description: 'Memberi alternatif internet rumah unlimited bagi desa-desa di sekitar lereng Salak yang belum dijangkau kabel fiber.',
       },
     ],
     localAreas: [
@@ -2413,20 +2413,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Pamijahan, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Pamijahan, Gunung Bunder, Ciasihan & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Pamijahan?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Pamijahan, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Pamijahan, Gunung Bunder, Ciasihan, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah area wisata Gunung Bunder bisa dicek sinyal XL SATU FWA?',
+        answer: 'Bisa. Pengecekan jaringan terbuka untuk seluruh 15 desa di Kecamatan Pamijahan (kode pos 16691–16699), termasuk Gunung Bunder, Ciasihan, Cibunian, Ciasmara, dan Purwabakti.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Pamijahan?',
-        answer: 'Kecamatan Pamijahan memiliki 15 desa dan kelurahan dengan kode pos wilayah 16691?16699: Ciasihan, Ciasmara, Cibening, Cibitung Kulon, Cibitung Wetan, Cibunian, Cimayang, Gunung Bunder, Gunung Bunder II, Gunung Menyan, Gunung Picung, Gunung Sari, Pamijahan, Pasarean, Purwabakti. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah kondisi hutan atau lereng gunung memengaruhi kualitas sinyal?',
+        answer: 'Ya, pepohonan tinggi dan kontur tanah bisa meredam sinyal. Mengirim titik koordinat persis rumah atau villa membantu kami memastikan kelayakan sebelum aktivasi.',
       },
       {
-        question: 'Apakah cocok untuk homestay, rumah & usaha wisata di Pamijahan?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk homestay, rumah & usaha wisata di Gunung Bunder, Ciasihan, dan Cibunian. Di Pamijahan, kontur dan pepohonan bisa menghalangi sinyal di sebagian titik. Kirim share location agar kami cek kualitas sinyal sebelum aktivasi.',
+        question: 'Untuk homestay keluarga, apakah paket 50 Mbps sudah cukup?',
+        answer: 'Untuk 1–2 rombongan kecil dengan aktivitas browsing dan media sosial sudah memadai. Bila tamu sering streaming atau ada banyak CCTV, 100 Mbps lebih disarankan.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Pamijahan dan area Pamijahan lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Pamijahan, kontur dan pepohonan bisa menghalangi sinyal di sebagian titik. Kirim share location agar kami cek kualitas sinyal sebelum aktivasi.',
+        question: 'Apakah pengecekan lokasi lewat WhatsApp dikenakan biaya?',
+        answer: 'Tidak, pengecekan sinyal awal sepenuhnya gratis tanpa komitmen pembayaran.',
       },
     ],
     nearbySlugs: ['cibungbulang', 'leuwiliang', 'cigudeg', 'nanggung'],
@@ -2437,7 +2437,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16331?16339',
+    kodePos: '16331–16339',
     wilayah: [
       { name: 'Bojong Indah', type: 'Desa' },
       { name: 'Bojong Sempu', type: 'Desa' },
@@ -2456,16 +2456,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Ruko, rumah & kos',
     useCases: [
       {
-        title: 'Rumah & keluarga di Parung',
-        description: 'Hunian di Parung dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Parung sebagai pusat perdagangan & perumahan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Ruko niaga, pasar & jasa di pusat Parung dan Pamegarsari',
+        description: 'Aktivitas perdagangan yang tinggi di simpul Bogor–Depok–Tangsel membutuhkan koneksi unlimited yang andal untuk mesin kasir, pembayaran QRIS, dan CCTV toko.',
       },
       {
-        title: 'Usaha & ruko di Waru',
-        description: 'Ruko dan usaha di sekitar Waru dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Parung.',
+        title: 'Perumahan keluarga di Waru, Cogreg & Bojong Sempu',
+        description: 'Bagi keluarga komuter yang rutin kerja dari rumah maupun anak sekolah daring, paket 50–100 Mbps memberi pengalaman internet yang stabil tanpa drama kuota habis.',
       },
       {
-        title: 'Kos & hunian sewa di Cogreg',
-        description: 'Pemilik kos dan kontrakan di Cogreg bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Kos & hunian sewa sekitar akses utama Iwul dan Parung',
+        description: 'Tanpa bor dinding atau penarikan kabel tiang, pemasangan di rumah sewa dan kamar kos menjadi cepat dan tidak mengubah kondisi bangunan.',
       },
     ],
     localAreas: [
@@ -2481,20 +2481,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Parung, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Parung, Waru, Cogreg & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Parung?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Parung, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Parung, Waru, Cogreg, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Desa mana saja di Kecamatan Parung yang dapat dicek jaringannya?',
+        answer: 'Seluruh 9 desa di Kecamatan Parung (kode pos 16331–16339), termasuk Parung, Waru, Cogreg, Bojong Sempu, Iwul, dan Pamegarsari, masuk cakupan pengecekan sinyal.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Parung?',
-        answer: 'Kecamatan Parung memiliki 9 desa dan kelurahan dengan kode pos wilayah 16331?16339: Bojong Indah, Bojong Sempu, Cogreg, Iwul, Jabon Mekar, Pamegarsari, Parung, Waru, Warujaya. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah bisa mengecek opsi XL Home Fiber selain FWA di Parung?',
+        answer: 'Bisa. Jika alamat berada di jalur yang mungkin sudah dilewati kabel fiber, kirim share location via WhatsApp agar kami bantu periksa kedua pilihan paket.',
       },
       {
-        question: 'Apakah cocok untuk ruko, rumah & kos di Parung?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk ruko, rumah & kos di Waru, Cogreg, dan Bojong Sempu. Di pusat Parung yang padat, sinyal di lantai bawah ruko perlu dicek. Kirim share location dan lantai bangunan untuk rekomendasi modem.',
+        question: 'Apakah ruko dengan mesin EDC dan kamera CCTV cocok pakai FWA?',
+        answer: 'Cocok. Koneksi unlimited menjaga perangkat kasir, aplikasi pesanan, dan pemantauan CCTV tetap terhubung sepanjang jam buka toko.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Parung dan area Parung lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di pusat Parung yang padat, sinyal di lantai bawah ruko perlu dicek. Kirim share location dan lantai bangunan untuk rekomendasi modem.',
+        question: 'Berapa biaya pemasangan selama promo berlangsung?',
+        answer: 'Gratis biaya pemasangan selama masa promo. Pembayaran awal hanya nominal paket yang Anda pilih, sudah termasuk PPN dan sewa perangkat modem.',
       },
     ],
     nearbySlugs: ['kemang', 'gunungsindur', 'ciseeng', 'tajurhalang', 'bojonggede'],
@@ -2505,7 +2505,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16361?16369',
+    kodePos: '16361–16369',
     wilayah: [
       { name: 'Cibunar', type: 'Desa' },
       { name: 'Cikuda', type: 'Desa' },
@@ -2526,16 +2526,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Perumahan, rumah & usaha',
     useCases: [
       {
-        title: 'Rumah & keluarga di Parung Panjang',
-        description: 'Hunian di Parung Panjang dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Parung Panjang sebagai kawasan perumahan & pertanian membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Perumahan baru & cluster komuter sekitar Parung Panjang dan Lumpang',
+        description: 'Kawasan perumahan berkembang di jalur KRL Barat sering menghadapi antrean panjang penarikan kabel fiber. FWA menawarkan solusi pasang lebih cepat dan bersih.',
       },
       {
-        title: 'Usaha & ruko di Jagabita',
-        description: 'Ruko dan usaha di sekitar Jagabita dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Parung Panjang.',
+        title: 'Rumah keluarga & WFH di Jagabita, Kabasiran dan Cibunar',
+        description: 'Koneksi unlimited 50–100 Mbps memudahkan pekerja komuter yang sebagian hari bekerja dari rumah serta kebutuhan hiburan keluarga di malam hari.',
       },
       {
-        title: 'Kos & hunian sewa di Kabasiran',
-        description: 'Pemilik kos dan kontrakan di Kabasiran bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Toko kelontong, kafe & ruko sekitar Gorowong',
+        description: 'Mendukung operasional bisnis lokal seperti QRIS, aplikasi pengiriman online, serta kamera keamanan tanpa harus repot memikirkan kuota bulanan.',
       },
     ],
     localAreas: [
@@ -2551,20 +2551,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Parung Panjang, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Parung Panjang, Jagabita, Kabasiran & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Parung Panjang?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Parung Panjang, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Parung Panjang, Jagabita, Kabasiran, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah seluruh 11 desa di Parung Panjang masuk area pengecekan?',
+        answer: 'Ya, pengecekan mencakup seluruh desa di Kecamatan Parung Panjang (kode pos 16361–16369), termasuk Parung Panjang, Jagabita, Kabasiran, Lumpang, Gorowong, dan Cibunar.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Parung Panjang?',
-        answer: 'Kecamatan Parung Panjang memiliki 11 desa dan kelurahan dengan kode pos wilayah 16361?16369: Cibunar, Cikuda, Dago, Gintung Cilejet, Gorowong, Jagabaya, Jagabita, Kabasiran, Lumpang, Parung Panjang, Pingku. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Rumah saya baru serah terima di cluster tanpa fiber — bisa langsung pasang FWA?',
+        answer: 'Bisa selama hasil cek sinyal di blok rumahmu memenuhi standar. Karena nirkabel, tidak perlu menunggu pemasangan tiang kabel baru oleh pengembang.',
       },
       {
-        question: 'Apakah cocok untuk perumahan, rumah & usaha di Parung Panjang?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk perumahan, rumah & usaha di Jagabita, Kabasiran, dan Lumpang. Sinyal di Parung Panjang perlu dicek di blok perumahan dan rumah yang jauh dari jalan utama. Kirim share location untuk pengecekan awal.',
+        question: 'Lebih hemat bayar bulanan atau Bayar 3 Dapat 4?',
+        answer: 'Bila sudah yakin untuk pemakaian jangka menengah, promo Bayar 3 Dapat 4 memberi satu bulan bonus sehingga biaya efektif bulanan menjadi jauh lebih hemat.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Parung Panjang dan area Parung Panjang lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Parung Panjang perlu dicek di blok perumahan dan rumah yang jauh dari jalan utama. Kirim share location untuk pengecekan awal.',
+        question: 'Apakah pemasangan aman untuk rumah baru berdinding rapi?',
+        answer: 'Sangat aman karena tidak ada proses pengeboran tembok atau kabel luar yang menempel pada fasad rumah.',
       },
     ],
     nearbySlugs: ['tenjo', 'jasinga', 'cigudeg', 'rumpin', 'parung'],
@@ -2575,7 +2575,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16251?16256',
+    kodePos: '16251–16256',
     wilayah: [
       { name: 'Bantarjaya', type: 'Desa' },
       { name: 'Bantarsari', type: 'Desa' },
@@ -2592,16 +2592,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Perumahan baru, rumah & usaha',
     useCases: [
       {
-        title: 'Rumah & keluarga di Rancabungur',
-        description: 'Hunian di Rancabungur dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Rancabungur sebagai kawasan pertanian & perumahan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Perumahan baru & hunian keluarga di Bantarsari dan Cimulang',
+        description: 'Di kawasan transisi perkotaan–pedesaan ini, banyak cluster baru belum tercover fiber penuh. Router FWA jadi alternatif cepat untuk internet rumah tanpa batas.',
       },
       {
-        title: 'Usaha & ruko di Bantarsari',
-        description: 'Ruko dan usaha di sekitar Bantarsari dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Rancabungur.',
+        title: 'Usaha rumahan, toko & UMKM di Rancabungur dan Mekarsari',
+        description: 'Menunjang transaksi pembayaran digital, balasan pesan pelanggan, hingga kebutuhan kamera pengawas harian di tempat usaha.',
       },
       {
-        title: 'Kos & hunian sewa di Cimulang',
-        description: 'Pemilik kos dan kontrakan di Cimulang bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Rumah warga di Candali dan Pasirgaok',
+        description: 'Satu jaringan WiFi rumah dapat langsung dibagi untuk kebutuhan belajar daring, panggilan video keluarga, serta TV pintar.',
       },
     ],
     localAreas: [
@@ -2617,20 +2617,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Rancabungur, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Rancabungur, Bantarsari, Cimulang & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Rancabungur?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Rancabungur, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Rancabungur, Bantarsari, Cimulang, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah semua 7 desa di Rancabungur bisa dicek sinyal XL SATU FWA?',
+        answer: 'Ya, kami memeriksa seluruh 7 desa di Kecamatan Rancabungur (kode pos 16251–16256): Rancabungur, Bantarsari, Cimulang, Mekarsari, Candali, Pasirgaok, dan sekitarnya.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Rancabungur?',
-        answer: 'Kecamatan Rancabungur memiliki 7 desa dan kelurahan dengan kode pos wilayah 16251?16256: Bantarjaya, Bantarsari, Candali, Cimulang, Mekarsari, Pasirgaok, Rancabungur. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Rumah saya agak masuk dari jalan provinsi, apakah tetap perlu cek titik?',
+        answer: 'Perlu. Kirim share location Google Maps lewat WhatsApp supaya tim dapat memastikan kekuatan jaringan tepat di lokasi rumahmu.',
       },
       {
-        question: 'Apakah cocok untuk perumahan baru, rumah & usaha di Rancabungur?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk perumahan baru, rumah & usaha di Bantarsari, Cimulang, dan Mekarsari. Di Rancabungur, sinyal bisa berbeda antar blok perumahan dan kampung. Kirim share location agar kami cek kekuatan sinyal sebelum daftar.',
+        question: 'Apakah kecepatan 50 Mbps cukup untuk kebutuhan keluarga sehari-hari?',
+        answer: 'Cukup nyaman untuk 4–6 perangkat aktif seperti HP, laptop belajar, dan satu TV pintar. Untuk pemakaian lebih berat, tersedia opsi 100 Mbps.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Rancabungur dan area Rancabungur lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Rancabungur, sinyal bisa berbeda antar blok perumahan dan kampung. Kirim share location agar kami cek kekuatan sinyal sebelum daftar.',
+        question: 'Berapa lama proses sampai WiFi bisa digunakan?',
+        answer: 'Setelah lokasi lolos cek sinyal dan pembayaran awal terkonfirmasi, jadwal pemasangan oleh teknisi umumnya lebih cepat dibanding antre tarik kabel fiber.',
       },
     ],
     nearbySlugs: ['kemang', 'rumpin', 'ciampea', 'dramaga', 'cibungbulang'],
@@ -2641,7 +2641,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16351?16359',
+    kodePos: '16351–16359',
     wilayah: [
       { name: 'Cibodas', type: 'Desa' },
       { name: 'Cidokom', type: 'Desa' },
@@ -2665,16 +2665,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, warung & usaha rumahan',
     useCases: [
       {
-        title: 'Rumah & keluarga di Rumpin',
-        description: 'Hunian di Rumpin dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Rumpin sebagai kawasan pertanian & perumahan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Rumah keluarga di Rumpin, Cibodas & Sukamulya',
+        description: 'Di wilayah luas yang memadukan permukiman dan lahan pertanian, koneksi nirkabel membantu keluarga mengakses internet rumah unlimited tanpa menunggu kabel fiber.',
       },
       {
-        title: 'Usaha & ruko di Cibodas',
-        description: 'Ruko dan usaha di sekitar Cibodas dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Rumpin.',
+        title: 'Perumahan berkembang & usaha harian di Kampung Sawah dan Gobang',
+        description: 'Praktis bagi toko, bengkel, maupun rumah baru yang memerlukan WiFi aktif sepanjang hari untuk transaksi digital dan komunikasi.',
       },
       {
-        title: 'Kos & hunian sewa di Leuwibatu',
-        description: 'Pemilik kos dan kontrakan di Leuwibatu bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Kebutuhan belajar & kerja jarak jauh di Leuwibatu',
+        description: 'Menghindari kerepotan berbagi hotspot HP antar anggota keluarga ketika jam sekolah daring dan rapat berlangsung bersamaan.',
       },
     ],
     localAreas: [
@@ -2690,20 +2690,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Rumpin, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Rumpin, Cibodas, Leuwibatu & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Rumpin?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Rumpin, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Rumpin, Cibodas, Leuwibatu, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Desa mana saja di Kecamatan Rumpin yang dilayani cek jaringan?',
+        answer: 'Seluruh 14 desa di Rumpin (kode pos 16351–16359) termasuk Rumpin, Cibodas, Leuwibatu, Gobang, Sukamulya, dan Kampung Sawah dapat dicek sinyalnya gratis.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Rumpin?',
-        answer: 'Kecamatan Rumpin memiliki 14 desa dan kelurahan dengan kode pos wilayah 16351?16359: Cibodas, Cidokom, Cipinang, Gobang, Kampung Sawah, Kertajaya, Leuwibatu, Mekar Jaya, Mekar Sari, Rabak, Rumpin, Sukamulya, Sukasari, Taman Sari. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah rumah yang berjauhan dengan perumahan besar bisa memakai FWA?',
+        answer: 'Bisa selama hasil pengecekan titik lokasi menunjukkan sinyal memadai. Perangkat tidak bergantung pada ketersediaan tiang fiber perumahan.',
       },
       {
-        question: 'Apakah cocok untuk rumah, warung & usaha rumahan di Rumpin?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, warung & usaha rumahan di Cibodas, Leuwibatu, dan Gobang. Sinyal di Rumpin dapat berbeda antar desa dan blok perumahan. Kirim nama desa dan share location untuk pengecekan.',
+        question: 'Apakah harga paket sudah termasuk perangkat WiFi dan instalasi?',
+        answer: 'Sudah. Harga paket mencakup PPN, sewa modem WiFi, dan promo gratis biaya pemasangan tanpa tarif tarik kabel tersembunyi.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Rumpin dan area Rumpin lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Rumpin dapat berbeda antar desa dan blok perumahan. Kirim nama desa dan share location untuk pengecekan.',
+        question: 'Bagaimana cara paling cepat untuk mengecek cakupan di Rumpin?',
+        answer: 'Kirim nama desa beserta titik share location Google Maps lewat WhatsApp agar tim segera memberikan kepastian kelayakan sinyal.',
       },
     ],
     nearbySlugs: ['ciseeng', 'rancabungur', 'parung-panjang', 'gunungsindur', 'parung'],
@@ -2714,7 +2714,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16291?16299',
+    kodePos: '16291–16299',
     wilayah: [
       { name: 'Cileuksa', type: 'Desa' },
       { name: 'Cisarua', type: 'Desa' },
@@ -2735,16 +2735,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, warung & usaha tani',
     useCases: [
       {
-        title: 'Rumah & keluarga di Sukajaya',
-        description: 'Hunian di Sukajaya dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Sukajaya sebagai kawasan pegunungan & desa membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Hunian warga di Cileuksa, Harkatjaya & Sukajaya',
+        description: 'Di area pegunungan barat Bogor yang belum tersentuh kabel fiber, router FWA menghadirkan pilihan internet rumah tanpa batas yang mudah dipasang.',
       },
       {
-        title: 'Usaha & ruko di Cileuksa',
-        description: 'Ruko dan usaha di sekitar Cileuksa dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Sukajaya.',
+        title: 'Warung, toko & usaha pertanian di Kiarasari dan Pasir Madang',
+        description: 'Membantu komunikasi harga hasil tani, pemesanan barang grosir, dan transaksi pembayaran digital agar usaha desa lebih efisien.',
       },
       {
-        title: 'Kos & hunian sewa di Harkatjaya',
-        description: 'Pemilik kos dan kontrakan di Harkatjaya bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Kebutuhan sekolah & hiburan keluarga di Sipayung',
+        description: 'Satu akses WiFi rumah memudahkan akses materi belajar dan video panggilan dengan kerabat tanpa menguras kuota masing-masing HP.',
       },
     ],
     localAreas: [
@@ -2760,20 +2760,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Sukajaya, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Sukajaya, Cileuksa, Harkatjaya & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Sukajaya?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Sukajaya, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Sukajaya, Cileuksa, Harkatjaya, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah 11 desa di Kecamatan Sukajaya bisa dicek ketersediaan sinyalnya?',
+        answer: 'Ya, pengecekan gratis tersedia untuk seluruh 11 desa di Sukajaya (kode pos 16291–16299), termasuk Sukajaya, Cileuksa, Harkatjaya, Kiarasari, Pasir Madang, dan Sipayung.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Sukajaya?',
-        answer: 'Kecamatan Sukajaya memiliki 11 desa dan kelurahan dengan kode pos wilayah 16291?16299: Cileuksa, Cisarua, Harkatjaya, Kiarapandak, Kiarasari, Pasir Madang, Sipayung, Sukaraja, Sukamulih, Jaya Raharja, Urug. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Wilayah pegunungan sering naik-turun sinyal — bagaimana memastikan layak?',
+        answer: 'Tim kami selalu memeriksa koordinat GPS spesifik rumah sebelum aktivasi. Jika lokasinya terhalang kontur dan belum memenuhi syarat, kami sampaikan apa adanya tanpa memaksa pasang.',
       },
       {
-        question: 'Apakah cocok untuk rumah, warung & usaha tani di Sukajaya?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, warung & usaha tani di Cileuksa, Harkatjaya, dan Kiarasari. Di Sukajaya, kontur pegunungan bisa memengaruhi sinyal di titik tertentu. Kirim nama desa dan share location agar kami cek kelayakan sinyal.',
+        question: 'Apakah perlu antena luar atau cukup modem dalam ruangan?',
+        answer: 'XL SATU FWA menggunakan modem ringkas di dalam rumah dekat jendela yang mengarah ke sinyal terkuat tanpa instalasi berat di atap.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Sukajaya dan area Sukajaya lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Sukajaya, kontur pegunungan bisa memengaruhi sinyal di titik tertentu. Kirim nama desa dan share location agar kami cek kelayakan sinyal.',
+        question: 'Berapa biaya pengecekan awal via WhatsApp?',
+        answer: 'Sepenuhnya gratis. Kamu baru melakukan pembayaran bila sinyal sudah dinyatakan baik dan paket sudah dipilih.',
       },
     ],
     nearbySlugs: ['nanggung', 'jasinga', 'cigudeg', 'leuwiliang'],
@@ -2784,7 +2784,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16881?16889',
+    kodePos: '16881–16889',
     wilayah: [
       { name: 'Cibadak', type: 'Desa' },
       { name: 'Pabuaran', type: 'Desa' },
@@ -2804,16 +2804,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Homestay, rumah & usaha wisata',
     useCases: [
       {
-        title: 'Rumah & keluarga di Sukamakmur',
-        description: 'Hunian di Sukamakmur dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Sukamakmur sebagai kawasan wisata & pertanian membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Homestay, vila & tempat singgah wisata di Wargajaya dan Sukawangi',
+        description: 'Pengunjung wisata alam di timur Bogor mengharapkan akses WiFi stabil selama menginap, sekaligus memudahkan pemilik memantau CCTV jarak jauh.',
       },
       {
-        title: 'Usaha & ruko di Cibadak',
-        description: 'Ruko dan usaha di sekitar Cibadak dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Sukamakmur.',
+        title: 'Warung wisata & usaha lokal di Sukamakmur dan Sirnajaya',
+        description: 'Mendukung transaksi QRIS, promosi destinasi secara online, dan komunikasi pemesanan tamu tanpa harus mengandalkan kuota ponsel pribadi.',
       },
       {
-        title: 'Kos & hunian sewa di Wargajaya',
-        description: 'Pemilik kos dan kontrakan di Wargajaya bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Rumah warga & hunian perbukitan di Cibadak dan Sukamulya',
+        description: 'Alternatif internet rumah tanpa batas bagi titik-titik desa yang berada di luar jangkauan kabel fiber optic.',
       },
     ],
     localAreas: [
@@ -2829,20 +2829,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Sukamakmur, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Sukamakmur, Cibadak, Wargajaya & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Sukamakmur?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Sukamakmur, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Sukamakmur, Cibadak, Wargajaya, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah area wisata Wargajaya dan Sukawangi masuk cakupan cek sinyal?',
+        answer: 'Kami melayani cek jaringan untuk seluruh 10 desa di Kecamatan Sukamakmur (kode pos 16881–16889), termasuk Sukamakmur, Cibadak, Wargajaya, Sukawangi, Sukamulya, dan Sirnajaya.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Sukamakmur?',
-        answer: 'Kecamatan Sukamakmur memiliki 10 desa dan kelurahan dengan kode pos wilayah 16881?16889: Cibadak, Pabuaran, Sirnajaya, Sukadamai, Sukaharja, Sukamakmur, Sukamulya, Sukaresmi, Sukawangi, Wargajaya. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apa saja yang perlu disebutkan saat cek jaringan di perbukitan Sukamakmur?',
+        answer: 'Kirimkan share location presisi, nama desa, dan patokan apakah bangunan berada di area puncak terbuka atau di dalam lembah.',
       },
       {
-        question: 'Apakah cocok untuk homestay, rumah & usaha wisata di Sukamakmur?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk homestay, rumah & usaha wisata di Cibadak, Wargajaya, dan Sukawangi. Di Sukamakmur, pepohonan dan kontur bukit dapat menghalangi sinyal di dalam bangunan. Kirim share location untuk rekomendasi titik modem.',
+        question: 'Paket mana yang pas untuk vila dengan beberapa tamu dan CCTV?',
+        answer: 'Pilihan 100 Mbps lebih disarankan bila ada banyak perangkat tamu terhubung bersamaan sekaligus kamera keamanan aktif sepanjang hari.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Sukamakmur dan area Sukamakmur lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Sukamakmur, pepohonan dan kontur bukit dapat menghalangi sinyal di dalam bangunan. Kirim share location untuk rekomendasi titik modem.',
+        question: 'Apakah bisa digunakan untuk memantau vila dari kota?',
+        answer: 'Bisa selama koneksi di lokasi menyala stabil; perangkat CCTV berbasis aplikasi dapat diakses dari jarak jauh kapan pun.',
       },
     ],
     nearbySlugs: ['cisarua', 'megamendung', 'cariu', 'jonggol', 'tanjungsari'],
@@ -2853,7 +2853,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16711?16719',
+    kodePos: '16711–16719',
     wilayah: [
       { name: 'Cadas Ngampar', type: 'Desa' },
       { name: 'Cibanon', type: 'Desa' },
@@ -2876,16 +2876,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Perumahan, kos & rumah keluarga',
     useCases: [
       {
-        title: 'Rumah & keluarga di Cikeas',
-        description: 'Hunian di Cikeas dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Sukaraja sebagai kawasan perumahan & perbukitan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Perumahan keluarga & komuter di Cilebut, Sukaraja & Sukatani',
+        description: 'Akses mudah ke Kota Bogor dan jalur KRL menjadikan Sukaraja rumah bagi banyak pekerja hybrid yang butuh WiFi cepat dan stabil di rumah.',
       },
       {
-        title: 'Usaha & ruko di Cilebut',
-        description: 'Ruko dan usaha di sekitar Cilebut dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Sukaraja.',
+        title: 'Hunian perbukitan & cluster di Cikeas, Gunung Geulis dan Cibanon',
+        description: 'Untuk kawasan berkontur atau blok baru yang slot kabelnya terbatas, instalasi nirkabel membantu rumah langsung aktif tanpa menunggu tiang fiber.',
       },
       {
-        title: 'Kos & hunian sewa di Gunung Geulis',
-        description: 'Pemilik kos dan kontrakan di Gunung Geulis bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Ruko layanan, kafe & usaha rumahan di jalur Sukaraja',
+        description: 'Koneksi unlimited mendukung transaksi nontunai, pesan-antar makanan, dan pengawasan CCTV tanpa beban kuota tambahan.',
       },
     ],
     localAreas: [
@@ -2901,20 +2901,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Sukaraja, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Cikeas, Cilebut, Gunung Geulis & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Sukaraja?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Sukaraja, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Cikeas, Cilebut, Gunung Geulis, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah Cilebut, Cikeas, dan Gunung Geulis bisa dicek jaringannya?',
+        answer: 'Ya, pengecekan mencakup seluruh 13 desa di Kecamatan Sukaraja (kode pos 16711–16719), termasuk Cikeas, Cilebut, Gunung Geulis, Sukaraja, Cibanon, dan Sukatani.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Sukaraja?',
-        answer: 'Kecamatan Sukaraja memiliki 13 desa dan kelurahan dengan kode pos wilayah 16711?16719: Cadas Ngampar, Cibanon, Cijujung, Cikeas, Cilebut Barat, Cilebut Timur, Cimandala, Gunung Geulis, Nagrak, Pasir Jambu, Pasirlaja, Sukaraja, Sukatani. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Tersedia opsi kabel XL Home Fiber juga di perumahan Sukaraja?',
+        answer: 'Sebagian area Sukaraja bisa dicek ketersediaan jalur fiber FTTH 250–500 Mbps. Sertakan nama perumahan saat chat WhatsApp agar kami bantu bandingkan dengan FWA.',
       },
       {
-        question: 'Apakah cocok untuk perumahan, kos & rumah keluarga di Sukaraja?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk perumahan, kos & rumah keluarga di Cilebut, Gunung Geulis, dan Sukaraja. Di Sukaraja, sinyal perlu dicek di perumahan berbukit dan rumah yang tertutup pohon. Kirim share location dan blok perumahan untuk pengecekan.',
+        question: 'Apakah sinyal di area perbukitan Gunung Geulis cukup stabil?',
+        answer: 'Berbeda-beda tergantung posisi lereng dan pepohonan sekitar. Karena itu pengecekan titik koordinat dilakukan terlebih dahulu sebelum kamu memutuskan pasang.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Cikeas dan area Sukaraja lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Sukaraja, sinyal perlu dicek di perumahan berbukit dan rumah yang tertutup pohon. Kirim share location dan blok perumahan untuk pengecekan.',
+        question: 'Apa keunggulan utama FWA untuk rumah yang baru direnovasi?',
+        answer: 'Tidak perlu pengeboran tembok atau kabel melintang baru, sehingga kerapian interior maupun eksterior rumah tetap terjaga.',
       },
     ],
     nearbySlugs: ['cibinong', 'bojonggede', 'babakan-madang', 'ciawi', 'bogor-utara', 'bogor-timur'],
@@ -2925,7 +2925,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16931?16937',
+    kodePos: '16931–16937',
     wilayah: [
       { name: 'Citayam', type: 'Desa' },
       { name: 'Kalisuren', type: 'Desa' },
@@ -2942,16 +2942,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Perumahan, kos & ruko komuter',
     useCases: [
       {
-        title: 'Rumah & keluarga di Citayam',
-        description: 'Hunian di Citayam dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Tajurhalang sebagai kawasan perumahan & komuter membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Perumahan komuter sekitar Citayam, Sasak Panjang & Kalisuren',
+        description: 'Pertumbuhan pesat hunian di koridor penyangga Depok–Bogor membuat XL SATU FWA jadi pilihan cepat saat port fiber penuh atau rumah belum terlewati kabel.',
       },
       {
-        title: 'Usaha & ruko di Tajurhalang',
-        description: 'Ruko dan usaha di sekitar Tajurhalang dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Tajurhalang.',
+        title: 'Kos pekerja & rumah kontrakan di Tajurhalang dan Tonjong',
+        description: 'Pekerja KRL dapat memiliki WiFi pribadi tanpa repot izin bor tembok; router cukup dicolok ke stopkontak dekat jendela.',
       },
       {
-        title: 'Kos & hunian sewa di Sasak Panjang',
-        description: 'Pemilik kos dan kontrakan di Sasak Panjang bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Usaha ritel, laundry & kuliner di sekitar Nanggerang',
+        description: 'Internet tanpa batas memastikan pembayaran QRIS, aplikasi pengiriman, dan kamera keamanan berjalan lancar setiap hari.',
       },
     ],
     localAreas: [
@@ -2967,20 +2967,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Tajurhalang, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Citayam, Tajurhalang, Sasak Panjang & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Tajurhalang?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Tajurhalang, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Citayam, Tajurhalang, Sasak Panjang, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Desa mana saja di Tajurhalang yang dapat dicek ketersediaannya?',
+        answer: 'Seluruh 7 desa di Kecamatan Tajurhalang (kode pos 16931–16937), termasuk Citayam, Tajurhalang, Sasak Panjang, Tonjong, Kalisuren, dan Nanggerang, bisa dicek gratis.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Tajurhalang?',
-        answer: 'Kecamatan Tajurhalang memiliki 7 desa dan kelurahan dengan kode pos wilayah 16931?16937: Citayam, Kalisuren, Nanggerang, Sasak Panjang, Sukmajaya, Tajurhalang, Tonjong. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah slot kabel fiber penuh di perumahan saya bisa digantikan FWA?',
+        answer: 'Bisa. XL SATU FWA tidak memerlukan port ODP di tiang jalan, sehingga proses pasang bisa dilakukan selama sinyal di titik rumah mencukupi.',
       },
       {
-        question: 'Apakah cocok untuk perumahan, kos & ruko komuter di Tajurhalang?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk perumahan, kos & ruko komuter di Tajurhalang, Sasak Panjang, dan Tonjong. Di sekitar Citayam yang ramai, sinyal di rumah rapat dan lantai bawah perlu dicek. Kirim share location agar posisi modem bisa disarankan dengan tepat.',
+        question: 'Paket mana yang pas untuk pasangan WFH dan Smart TV?',
+        answer: 'Paket 50 Mbps umumnya cukup nyaman untuk 2 orang bekerja dari rumah plus streaming harian. Bila ada lebih banyak gawai aktif bersamaan, pilih 100 Mbps.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Citayam dan area Tajurhalang lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di sekitar Citayam yang ramai, sinyal di rumah rapat dan lantai bawah perlu dicek. Kirim share location agar posisi modem bisa disarankan dengan tepat.',
+        question: 'Bagaimana cara cek sinyal paling cepat untuk wilayah Citayam–Tajurhalang?',
+        answer: 'Kirim nama perumahan/jalan dan share location Google Maps lewat WhatsApp agar tim dapat mengecek kualitas sinyal di titik Anda.',
       },
     ],
     nearbySlugs: ['bojonggede', 'cibinong', 'parung', 'kemang', 'sukaraja'],
@@ -2991,7 +2991,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16261?16268',
+    kodePos: '16261–16268',
     wilayah: [
       { name: 'Pasireurih', type: 'Desa' },
       { name: 'Sirnagalih', type: 'Desa' },
@@ -3009,16 +3009,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Perumahan, rumah & usaha',
     useCases: [
       {
-        title: 'Rumah & keluarga di Tamansari',
-        description: 'Hunian di Tamansari dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Tamansari sebagai kawasan perumahan & perbukitan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Cluster perbukitan & rumah keluarga di Sirnagalih dan Sukamantri',
+        description: 'Suasana sejuk di kaki Gunung Salak menarik banyak keluarga tinggal di Tamansari. Koneksi nirkabel membantu menjaga akses internet rumah tanpa tergantung tiang fiber.',
       },
       {
-        title: 'Usaha & ruko di Sirnagalih',
-        description: 'Ruko dan usaha di sekitar Sirnagalih dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Tamansari.',
+        title: 'Villa sewa, kafe alam & homestay sekitar Sukajadi dan Sukaluyu',
+        description: 'Aktivasi cepat tanpa kabel panjang memudahkan pengelola properti wisata menyediakan WiFi tamu sekaligus memantau keamanan CCTV.',
       },
       {
-        title: 'Kos & hunian sewa di Sukajadi',
-        description: 'Pemilik kos dan kontrakan di Sukajadi bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Usaha rumahan & toko harian di Tamansari dan Pasireurih',
+        description: 'Operasional pembayaran non-tunai, penjualan online, dan komunikasi pelanggan berjalan mulus dengan kuota unlimited bulanan.',
       },
     ],
     localAreas: [
@@ -3034,20 +3034,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Tamansari, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Tamansari, Sirnagalih, Sukajadi & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Tamansari?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Tamansari, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Tamansari, Sirnagalih, Sukajadi, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah seluruh 8 desa di Tamansari bisa dicek sinyalnya?',
+        answer: 'Ya, pengecekan mencakup semua 8 desa di Kecamatan Tamansari (kode pos 16261–16268), termasuk Tamansari, Sirnagalih, Sukajadi, Sukamantri, Sukaluyu, dan Pasireurih.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Tamansari?',
-        answer: 'Kecamatan Tamansari memiliki 8 desa dan kelurahan dengan kode pos wilayah 16261?16268: Pasireurih, Sirnagalih, Sukajadi, Sukajaya, Sukaluyu, Sukamantri, Sukaresmi, Tamansari. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Bagaimana dampak kontur lereng terhadap sinyal WiFi XL SATU FWA?',
+        answer: 'Di area berkontur, posisi bangunan terhadap bukit menentukan kekuatan sinyal. Pengiriman titik koordinat akurat membantu memastikan hasil terbaik sebelum pemasangan.',
       },
       {
-        question: 'Apakah cocok untuk perumahan, rumah & usaha di Tamansari?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk perumahan, rumah & usaha di Sirnagalih, Sukajadi, dan Sukamantri. Di Tamansari, kontur dan pepohonan bisa memengaruhi sinyal di rumah tertentu. Kirim share location untuk pengecekan sebelum aktivasi.',
+        question: 'Apakah tersedia opsi hemat untuk penggunaan beberapa bulan sekaligus?',
+        answer: 'Tersedia promo Bayar 3 Dapat 4 yang memberi masa aktif 4 bulan dengan pembayaran 3 bulan di awal, sudah termasuk PPN dan sewa modem.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Tamansari dan area Tamansari lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Tamansari, kontur dan pepohonan bisa memengaruhi sinyal di rumah tertentu. Kirim share location untuk pengecekan sebelum aktivasi.',
+        question: 'Apakah saya perlu membeli router tambahan sendiri?',
+        answer: 'Tidak perlu, karena sewa router WiFi sudah termasuk dalam paket. Tambahan penguat sinyal hanya diperlukan jika rumah sangat luas atau bertingkat.',
       },
     ],
     nearbySlugs: ['ciomas', 'cijeruk', 'cigombong', 'bogor-selatan', 'tenjolaya'],
@@ -3058,7 +3058,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16851?16859',
+    kodePos: '16851–16859',
     wilayah: [
       { name: 'Antajaya', type: 'Desa' },
       { name: 'Buanajaya', type: 'Desa' },
@@ -3078,16 +3078,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, warung & usaha tani',
     useCases: [
       {
-        title: 'Rumah & keluarga di Tanjungsari',
-        description: 'Hunian di Tanjungsari dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Tanjungsari sebagai kawasan pertanian & perbukitan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Hunian desa & keluarga di Tanjungsari, Selawangi & Sirnarasa',
+        description: 'Sebagian besar desa di timur Bogor belum terjangkau jaringan fiber rapat. Modem FWA menjadi cara praktis menghadirkan WiFi unlimited langsung ke rumah.',
       },
       {
-        title: 'Usaha & ruko di Selawangi',
-        description: 'Ruko dan usaha di sekitar Selawangi dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Tanjungsari.',
+        title: 'Usaha tani, agen & warung di Sukarasa dan Buanajaya',
+        description: 'Membantu pelaku usaha lokal menerima pembayaran QRIS, memantau informasi harga secara daring, serta mengelola pesanan pelanggan dengan stabil.',
       },
       {
-        title: 'Kos & hunian sewa di Sirnarasa',
-        description: 'Pemilik kos dan kontrakan di Sirnarasa bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Kebutuhan belajar & komunikasi keluarga di Tanjungrasa',
+        description: 'Menghubungkan seluruh gawai di rumah lewat satu paket WiFi bulanan tanpa perlu sering mengisi ulang paket data seluler.',
       },
     ],
     localAreas: [
@@ -3103,20 +3103,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Tanjungsari, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Tanjungsari, Selawangi, Sirnarasa & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Tanjungsari?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Tanjungsari, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Tanjungsari, Selawangi, Sirnarasa, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Desa mana saja di Kecamatan Tanjungsari yang bisa dicek jaringannya?',
+        answer: 'Seluruh 10 desa di Tanjungsari (kode pos 16851–16859): Antajaya, Buanajaya, Cibadak, Pasir Tanjung, Selawangi, Sirnarasa, Sirnasari, Sukarasa, Tanjungrasa, dan Tanjungsari.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Tanjungsari?',
-        answer: 'Kecamatan Tanjungsari memiliki 10 desa dan kelurahan dengan kode pos wilayah 16851?16859: Antajaya, Buanajaya, Cibadak, Pasir Tanjung, Selawangi, Sirnarasa, Sirnasari, Sukarasa, Tanjungrasa, Tanjungsari. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Apakah jarak antar bukit di timur Bogor memengaruhi hasil cek sinyal?',
+        answer: 'Ya, karena itu kami selalu memeriksa koordinat GPS terlebih dulu agar Anda mendapat gambaran jujur soal kualitas sinyal sebelum memutuskan mendaftar.',
       },
       {
-        question: 'Apakah cocok untuk rumah, warung & usaha tani di Tanjungsari?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, warung & usaha tani di Selawangi, Sirnarasa, dan Sukarasa. Sinyal di Tanjungsari bervariasi antar desa dan bisa terhalang bukit. Kirim nama desa dan share location untuk pengecekan.',
+        question: 'Perangkat apa saja yang didapat saat aktivasi?',
+        answer: 'Anda mendapatkan satu unit router WiFi XL SATU FWA beserta adaptor daya dalam skema sewa paket, sudah termasuk jasa pemasangan selama promo.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Tanjungsari dan area Tanjungsari lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Tanjungsari bervariasi antar desa dan bisa terhalang bukit. Kirim nama desa dan share location untuk pengecekan.',
+        question: 'Bagaimana cara menghubungi tim untuk tanya jangkauan Tanjungsari?',
+        answer: 'Klik tombol WhatsApp di halaman ini, sebutkan nama desa Anda, dan lampirkan share location agar pengecekan segera dilakukan.',
       },
     ],
     nearbySlugs: ['jonggol', 'cariu', 'sukamakmur'],
@@ -3127,7 +3127,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16371?16379',
+    kodePos: '16371–16379',
     wilayah: [
       { name: 'Babakan', type: 'Desa' },
       { name: 'Batok', type: 'Desa' },
@@ -3146,16 +3146,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Perumahan baru, rumah & usaha',
     useCases: [
       {
-        title: 'Rumah & keluarga di Tenjo',
-        description: 'Hunian di Tenjo dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Tenjo sebagai kawasan pertanian & perumahan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Perumahan baru & kawasan berkembang sekitar Tenjo, Singabraja & Cilaku',
+        description: 'Wilayah perbatasan Bogor–Tangerang ini dipenuhi proyek hunian baru yang belum semuanya dilewati kabel fiber. FWA membantu rumah langsung terkoneksi internet tanpa antre tiang.',
       },
       {
-        title: 'Usaha & ruko di Batok',
-        description: 'Ruko dan usaha di sekitar Batok dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Tenjo.',
+        title: 'Rumah keluarga & komuter jalur KRL di Batok dan Ciomas',
+        description: 'Kebutuhan bekerja hybrid, belajar online, dan hiburan TV pintar di rumah tetap berjalan nyaman dengan paket unlimited 50–100 Mbps.',
       },
       {
-        title: 'Kos & hunian sewa di Singabraja',
-        description: 'Pemilik kos dan kontrakan di Singabraja bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Toko harian, kuliner & usaha jasa sekitar Tapos',
+        description: 'Internet tanpa batas memudahkan aktivitas kasir digital, transaksi QRIS, serta CCTV toko tanpa khawatir kehabisan kuota harian.',
       },
     ],
     localAreas: [
@@ -3171,20 +3171,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Tenjo, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Tenjo, Batok, Singabraja & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Tenjo?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Tenjo, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Tenjo, Batok, Singabraja, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Apakah 9 desa di Kecamatan Tenjo termasuk area pengecekan jaringan?',
+        answer: 'Ya, pengecekan mencakup seluruh 9 desa di Kecamatan Tenjo (kode pos 16371–16379), termasuk Tenjo, Batok, Singabraja, Ciomas, Cilaku, dan Tapos.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Tenjo?',
-        answer: 'Kecamatan Tenjo memiliki 9 desa dan kelurahan dengan kode pos wilayah 16371?16379: Babakan, Batok, Bojong, Cilaku, Ciomas, Singabangsa, Singabraja, Tapos, Tenjo. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Rumah baru di perumahan saya belum ada tiang fiber, bisakah pasang FWA?',
+        answer: 'Bisa selama hasil pengecekan titik menunjukkan sinyal cukup kuat. Karena berbasis nirkabel, instalasi tidak perlu menunggu jaringan kabel pengembang.',
       },
       {
-        question: 'Apakah cocok untuk perumahan baru, rumah & usaha di Tenjo?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk perumahan baru, rumah & usaha di Batok, Singabraja, dan Ciomas. Di Tenjo, sinyal bisa berbeda antar blok perumahan dan kampung. Kirim share location agar kami cek kekuatan sinyal di titik alamat.',
+        question: 'Apakah ada biaya pengeboran atau pemasangan kabel luar?',
+        answer: 'Tidak ada. Router diletakkan rapi di dekat jendela rumah sehingga cat dinding dan fasad rumah baru tetap bersih.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Tenjo dan area Tenjo lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Di Tenjo, sinyal bisa berbeda antar blok perumahan dan kampung. Kirim share location agar kami cek kekuatan sinyal di titik alamat.',
+        question: 'Berapa harga paket bulanan dan apakah sudah termasuk PPN?',
+        answer: 'Harga yang ditampilkan di halaman ini sudah final mencakup PPN, sewa perangkat modem, dan promo gratis biaya pemasangan.',
       },
     ],
     nearbySlugs: ['parung-panjang', 'jasinga', 'cigudeg', 'rumpin', 'tenjolaya'],
@@ -3195,7 +3195,7 @@ export const bogorKecamatan: BogorKecamatan[] = [
     region: 'kab',
     regionLabel: 'Kabupaten Bogor',
     regionShort: 'Kab. Bogor',
-    kodePos: '16271?16276',
+    kodePos: '16271–16276',
     wilayah: [
       { name: 'Cibitung Tengah', type: 'Desa' },
       { name: 'Cinangneng', type: 'Desa' },
@@ -3212,16 +3212,16 @@ export const bogorKecamatan: BogorKecamatan[] = [
     popularUseCase: 'Rumah, warung & usaha tani',
     useCases: [
       {
-        title: 'Rumah & keluarga di Tenjolaya',
-        description: 'Hunian di Tenjolaya dan sekitarnya bisa memakai XL SATU FWA untuk kerja dari rumah, sekolah online, dan streaming beberapa perangkat. Karakter Tenjolaya sebagai kawasan pertanian & pedesaan membuat koneksi tanpa kabel jadi praktis.',
+        title: 'Rumah warga di pusat Tenjolaya, Situ Daun & Cinangneng',
+        description: 'Akses internet kabel yang terbatas di kawasan pedesaan membuat WiFi nirkabel menjadi alternatif ringkas untuk kebutuhan rumah tangga dan sekolah daring.',
       },
       {
-        title: 'Usaha & ruko di Situ Daun',
-        description: 'Ruko dan usaha di sekitar Situ Daun dapat memakai internet unlimited untuk kasir digital, QRIS, CCTV, dan WiFi pelanggan. Aktivasi cepat tanpa bongkar interior cocok untuk denyut usaha di Tenjolaya.',
+        title: 'Warung, usaha tani & UMKM di Gunung Malang dan Gunung Mulya',
+        description: 'Mendukung transaksi digital QRIS, promosi usaha lokal di media sosial, serta komunikasi pelanggan sepanjang hari tanpa boros kuota ponsel.',
       },
       {
-        title: 'Kos & hunian sewa di Cinangneng',
-        description: 'Pemilik kos dan kontrakan di Cinangneng bisa menambah koneksi tanpa mengubah instalasi listrik atau dinding. Paket 50?100 Mbps dapat dibagi untuk beberapa penyewa dan perangkat.',
+        title: 'Hunian & rumah keluarga sekitar Tapos',
+        description: 'Pemasangan mudah tanpa tiang kabel panjang memberi kenyamanan bagi keluarga yang ingin langsung terhubung dengan satu koneksi WiFi rumah.',
       },
     ],
     localAreas: [
@@ -3237,20 +3237,20 @@ export const bogorKecamatan: BogorKecamatan[] = [
     metaDescription: 'Pasang WiFi XL SATU FWA di Kecamatan Tenjolaya, Kab. Bogor tanpa tarik kabel. Cek sinyal gratis di Tenjolaya, Situ Daun, Cinangneng & sekitarnya via WhatsApp.',
     faqs: [
       {
-        question: 'Apakah XL SATU FWA bisa dipasang di Kecamatan Tenjolaya?',
-        answer: 'Bisa dicek di seluruh wilayah Kecamatan Tenjolaya, Kabupaten Bogor. Kami melayani pengecekan sinyal gratis di Tenjolaya, Situ Daun, Cinangneng, dan area sekitarnya. Ketersediaan aktivasi mengikuti hasil cek kualitas sinyal di titik alamat kamu.',
+        question: 'Desa mana saja di Kecamatan Tenjolaya yang dapat dicek sinyalnya?',
+        answer: 'Seluruh 7 desa di Kecamatan Tenjolaya (kode pos 16271–16276) termasuk Tenjolaya, Situ Daun, Cinangneng, Gunung Malang, Gunung Mulya, dan Tapos dilayani pengecekan gratis.',
       },
       {
-        question: 'Desa/Kelurahan apa saja di Kecamatan Tenjolaya?',
-        answer: 'Kecamatan Tenjolaya memiliki 7 desa dan kelurahan dengan kode pos wilayah 16271?16276: Cibitung Tengah, Cinangneng, Gunung Malang, Gunung Mulya, Situ Daun, Tapos 1, Tapos 2. Kondisi sinyal tetap perlu dikonfirmasi di titik alamat karena bangunan, lantai, dan kontur bisa berbeda.',
+        question: 'Bagaimana cara cek sinyal kalau rumah saya berada dekat kaki perbukitan?',
+        answer: 'Kirim share location Google Maps tepat dari rumah beserta nama desa melalui WhatsApp agar tim dapat mengevaluasi kualitas sinyal secara akurat.',
       },
       {
-        question: 'Apakah cocok untuk rumah, warung & usaha tani di Tenjolaya?',
-        answer: 'Cocok selama sinyal di titik lokasi mencukupi. XL SATU FWA tidak membutuhkan tarik kabel atau bor tembok, sehingga praktis untuk rumah, warung & usaha tani di Situ Daun, Cinangneng, dan Gunung Malang. Sinyal di Tenjolaya perlu dicek karena kontur dan jarak antar kampung. Kirim nama desa dan share location untuk pengecekan.',
+        question: 'Apakah router cukup untuk dipakai beberapa HP dan TV pintar?',
+        answer: 'Ya, paket 50 Mbps ideal untuk penggunaan keluarga standar 4–6 gawai. Bila pemakaian lebih padat, Anda dapat memilih opsi 100 Mbps.',
       },
       {
-        question: 'Bagaimana cara cek sinyal di Tenjolaya dan area Tenjolaya lainnya?',
-        answer: 'Kirim alamat lengkap atau share location lewat WhatsApp. Sebutkan nama desa atau kelurahan, patokan jalan, nomor rumah, dan lantai bangunan. Sinyal di Tenjolaya perlu dicek karena kontur dan jarak antar kampung. Kirim nama desa dan share location untuk pengecekan.',
+        question: 'Kapan pembayaran dilakukan?',
+        answer: 'Pembayaran dilakukan di awal hanya setelah pengecekan jaringan dinyatakan layak dan Anda menyetujui paket serta jadwal pemasangan.',
       },
     ],
     nearbySlugs: ['ciampea', 'tamansari', 'tenjo', 'cibungbulang'],

@@ -78,7 +78,7 @@ const structuredData = [
       <nav class="text-xs text-blue-100 mb-5" aria-label="Breadcrumb">
         <a href="/" class="hover:text-white transition-colors">Beranda</a>
         <span class="mx-2">/</span>
-        <a href="/panduan" class="hover:text-white transition-colors">Panduan</a>
+        <a href="/panduan/" class="hover:text-white transition-colors">Panduan</a>
         <span class="mx-2">/</span>
         <span class="text-white font-semibold">{guide.category}</span>
       </nav>
@@ -131,7 +131,7 @@ const structuredData = [
         <div>
           <h2 class="text-lg font-extrabold text-[#003585]">Cek sinyal XL SATU FWA di alamatmu</h2>
           <p class="text-sm text-slate-600 mt-1">
-            Lihat <a href="/paket" class="font-bold text-[#003585] underline underline-offset-2">daftar paket</a> atau cek jaringan gratis via WhatsApp.
+            Lihat <a href="/paket/" class="font-bold text-[#003585] underline underline-offset-2">daftar paket</a> atau cek jaringan gratis via WhatsApp.
           </p>
         </div>
         <a
@@ -151,12 +151,12 @@ const structuredData = [
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="flex items-center justify-between gap-4 mb-6">
         <h2 class="text-lg font-extrabold text-[#003585]">Panduan lainnya</h2>
-        <a href="/panduan" class="text-sm font-bold text-[#003585] hover:text-[#005CA1]">Semua panduan →</a>
+        <a href="/panduan/" class="text-sm font-bold text-[#003585] hover:text-[#005CA1]">Semua panduan →</a>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
         {otherGuides.map((item) => (
           <a
-            href={`/panduan/${item.slug}`}
+            href={`/panduan/${item.slug}/`}
             class="rounded-2xl bg-white border border-slate-200 hover:border-[#005CA1]/50 p-5 transition-colors"
           >
             <span class="text-[11px] font-bold text-[#0F7359]">{item.category}</span>
@@ -170,14 +170,14 @@ const structuredData = [
           <h2 class="text-[11px] font-bold uppercase tracking-wider text-slate-600">
             Cek jangkauan di Jabodetabek
           </h2>
-          <a href="/area" class="text-xs font-bold text-[#003585] hover:text-[#005CA1]">
+          <a href="/area/" class="text-xs font-bold text-[#003585] hover:text-[#005CA1]">
             Lihat semua {areas.length} area →
           </a>
         </div>
         <div class="flex flex-wrap gap-2">
           {mainAreas.map((area) => (
             <a
-              href={`/area/${area.slug}`}
+              href={`/area/${area.slug}/`}
               class="px-3.5 py-2 rounded-lg bg-white border border-slate-200 hover:border-[#003585] text-xs font-semibold text-slate-700 hover:text-[#003585] transition-colors"
             >
               {area.name}

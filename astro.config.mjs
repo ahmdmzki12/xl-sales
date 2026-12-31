@@ -86,7 +86,23 @@ export default defineConfig({
         );
       },
       serialize(item) {
-        item.lastmod = new Date().toISOString();
+        const pathname = new URL(item.url).pathname;
+        if (pathname.startsWith('/area/bogor/')) {
+          item.lastmod = '2026-12-31';
+        } else if (pathname === '/fiber/' || pathname === '/') {
+          item.lastmod = '2026-12-29';
+        } else if (
+          pathname.startsWith('/area/depok/') ||
+          pathname.startsWith('/area/jakarta-selatan/')
+        ) {
+          item.lastmod = '2026-12-25';
+        } else if (
+          pathname === '/area/' ||
+          pathname === '/paket/' ||
+          pathname.startsWith('/panduan/')
+        ) {
+          item.lastmod = '2026-12-29';
+        }
         return item;
       },
     }),

@@ -423,7 +423,7 @@ const structuredData = [
             Paket XL SATU FWA untuk Kecamatan {kecamatan.name}.
           </h2>
         </div>
-        <a href="/paket" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
+        <a href="/paket/" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
           Detail perbandingan ↗
         </a>
       </div>
@@ -436,6 +436,15 @@ const structuredData = [
       <p class="mt-5 text-xs text-slate-600">
         *Pembayaran dilakukan di awal sebelum proses pemasangan. Harga sudah termasuk PPN, sewa modem, dan gratis biaya pemasangan selama periode promo.
       </p>
+
+      <div class="mt-6 rounded-xl bg-[#EDF4FC] border border-[#CFE0F5] px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <p class="text-xs sm:text-sm text-slate-700">
+          <strong class="text-[#003585]">Cari opsi kabel fiber optic di {kecamatan.name}?</strong> Cek jalur <a href="/fiber/" class="font-bold text-[#003585] underline underline-offset-2 hover:text-[#005CA1]">XL Home Fiber (FTTH)</a> 250–500 Mbps dengan gratis biaya instalasi.
+        </p>
+        <a href="/fiber/" class="text-xs sm:text-sm font-extrabold text-[#003585] hover:text-[#005CA1] shrink-0">
+          Lihat paket Fiber →
+        </a>
+      </div>
     </div>
   </section>
 
@@ -504,14 +513,14 @@ const structuredData = [
     <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
       <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
         <h2 class="text-base sm:text-lg font-extrabold text-[#003585]">Panduan sebelum pasang</h2>
-        <a href="/panduan" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1]">
+        <a href="/panduan/" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1]">
           Semua panduan →
         </a>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
         {relatedGuides.map((guide) => (
           <a
-            href={`/panduan/${guide.slug}`}
+            href={`/panduan/${guide.slug}/`}
             class="rounded-xl bg-white border border-slate-200 hover:border-[#005CA1]/50 p-4 transition-colors"
           >
             <span class="text-[11px] font-bold text-[#0F7359]">{guide.category}</span>

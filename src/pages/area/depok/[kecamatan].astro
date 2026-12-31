@@ -414,7 +414,7 @@ const structuredData = [
             Paket XL SATU FWA untuk Kecamatan {kecamatan.name}.
           </h2>
         </div>
-        <a href="/paket" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
+        <a href="/paket/" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1] shrink-0">
           Detail perbandingan ↗
         </a>
       </div>
@@ -495,14 +495,14 @@ const structuredData = [
     <div class="max-w-6xl mx-auto px-4 sm:px-6" data-reveal>
       <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
         <h2 class="text-base sm:text-lg font-extrabold text-[#003585]">Panduan sebelum pasang</h2>
-        <a href="/panduan" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1]">
+        <a href="/panduan/" class="text-xs sm:text-sm font-bold text-[#003585] hover:text-[#005CA1]">
           Semua panduan →
         </a>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
         {relatedGuides.map((guide) => (
           <a
-            href={`/panduan/${guide.slug}`}
+            href={`/panduan/${guide.slug}/`}
             class="rounded-xl bg-white border border-slate-200 hover:border-[#005CA1]/50 p-4 transition-colors"
           >
             <span class="text-[11px] font-bold text-[#0F7359]">{guide.category}</span>
