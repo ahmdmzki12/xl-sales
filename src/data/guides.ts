@@ -606,4 +606,58 @@ export const guides: GuideArticle[] = [
       },
     ],
   },
+  {
+    slug: 'pasang-wifi-terdekat-jabodetabek',
+    title: 'Pasang WiFi Terdekat di Jabodetabek: Cek Jaringan & Daftar Online',
+    metaTitle: 'Pasang WiFi Terdekat di Jabodetabek | FWA & Fiber Gratis Cek',
+    metaDescription:
+      'Cara pasang WiFi terdekat di Jakarta, Bogor, Depok, Tangerang, dan Bekasi tanpa ke kantor. Bandingkan XL SATU FWA (mulai setara Rp180.375/bln) dan XL Home Fiber (250–500 Mbps).',
+    category: 'Panduan',
+    readTime: '3 menit baca',
+    excerpt:
+      'Panduan ringkas cara menemukan dan memasang WiFi rumah terdekat di Jabodetabek cukup dengan kirim share location lewat WhatsApp.',
+    sections: [
+      {
+        heading: 'Cara Tercepat Pasang WiFi Terdekat Tanpa Ke Kantor',
+        paragraphs: [
+          'Mencari layanan pasang WiFi terdekat di Jabodetabek kini tidak lagi mengharuskan kamu datang ke galeri atau kantor cabang. Seluruh proses pengecekan jaringan, perbandingan paket, hingga penjadwalan teknisi dapat dilakukan lewat WhatsApp.',
+          'Cukup kirimkan alamat lengkap atau share location Google Maps ke Mas Dewa (0877-4764-3009, layanan setiap hari 08.00–21.00 WIB). Pengecekan jaringan bersifat gratis tanpa kewajiban daftar.',
+        ],
+      },
+      {
+        heading: 'Pilihan Paket WiFi XL di Jabodetabek (Termasuk PPN & Gratis Pasang)',
+        paragraphs: [
+          'Setelah titik alamat dicek, kamu bisa memilih salah satu dari dua teknologi sesuai kondisi rumah atau tempat usaha:',
+        ],
+        bullets: [
+          'XL SATU FWA 50 Mbps (Bayar 3, Dapat 4 Bulan): total Rp721.500 untuk 4 bulan (setara Rp180.375/bln) — tanpa tarik kabel.',
+          'XL SATU FWA 100 Mbps (Bulanan): Rp243.090/bln — unlimited, termasuk sewa modem WiFi 5G.',
+          'XL SATU FWA 100 Mbps (Bayar 3, Dapat 4 Bulan): total Rp876.900 untuk 4 bulan (setara Rp219.225/bln).',
+          'XL Home Fiber (FTTH) 250 Mbps: Rp254.190/bln — kabel fiber optic langsung ke rumah, gratis instalasi.',
+          'XL Home Fiber (FTTH) 300 Mbps: Rp265.290/bln — opsi paling hemat untuk banyak perangkat.',
+          'XL Home Fiber (FTTH) 400 Mbps: Rp331.890/bln & 500 Mbps: Rp442.890/bln — ideal untuk rumah bertingkat, CCTV, atau kantor kecil.',
+        ],
+      },
+      {
+        heading: 'Wilayah Layanan Jabodetabek',
+        paragraphs: [
+          'Pengecekan jaringan tersedia untuk seluruh wilayah utama Jabodetabek:',
+        ],
+        bullets: [
+          'DKI Jakarta: Jakarta Selatan (10 kecamatan), Jakarta Barat, Jakarta Timur, Jakarta Pusat, dan Jakarta Utara.',
+          'Bogor: 6 kecamatan Kota Bogor dan 40 kecamatan Kabupaten Bogor (termasuk Cibinong, Bojonggede, Cileungsi, Gunung Putri, Sentul, Ciawi, Dramaga, dan Cisarua).',
+          'Kota Depok: seluruh 11 kecamatan (Beji, Pancoran Mas, Sukmajaya, Cimanggis, Cinere, Tapos, Sawangan, dan lainnya).',
+          'Tangerang & Tangerang Selatan: BSD Serpong, Bintaro, Pamulang, Ciputat, Karawaci, Cikupa, hingga PIK 2.',
+          'Kota & Kabupaten Bekasi: Bekasi Barat/Timur/Utara/Selatan, Jatiasih, Pondok Gede, Rawalumbu, Summarecon Bekasi, Grand Wisata, Cikarang, hingga Tambun–Cibitung.',
+        ],
+      },
+      {
+        heading: 'Mana yang Lebih Cepat Dipasang: FWA atau Kabel Fiber?',
+        paragraphs: [
+          'Bila rumahmu berada di kos, apartemen, kontrakan, ruko sewa, atau perumahan baru yang slot tiang fibernya penuh, XL SATU FWA biasanya lebih cepat aktif karena tidak perlu menarik kabel luar atau mengebor tembok.',
+          'Sebaliknya, bila alamatmu sudah dilewati jalur kabel fiber (ODP) XL Home dan kamu membutuhkan kecepatan 250–500 Mbps dengan latensi rendah, XL Home Fiber (FTTH) menjadi pilihan utama.',
+        ],
+      },
+    ],
+  },
 ];

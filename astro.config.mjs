@@ -87,9 +87,15 @@ export default defineConfig({
       },
       serialize(item) {
         const pathname = new URL(item.url).pathname;
-        if (pathname.startsWith('/area/bogor/')) {
+        if (
+          pathname === '/' ||
+          pathname === '/panduan/' ||
+          pathname === '/panduan/pasang-wifi-terdekat-jabodetabek/'
+        ) {
+          item.lastmod = '2027-01-02';
+        } else if (pathname.startsWith('/area/bogor/')) {
           item.lastmod = '2026-12-31';
-        } else if (pathname === '/fiber/' || pathname === '/') {
+        } else if (pathname === '/fiber/') {
           item.lastmod = '2026-12-29';
         } else if (
           pathname.startsWith('/area/depok/') ||

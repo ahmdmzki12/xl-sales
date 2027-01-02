@@ -1,0 +1,57 @@
+# XL SATU FWA & XL Home Fiber Jabodetabek (wifixl.id)
+
+> Layanan informasi dan pendaftaran pasang WiFi rumah terdekat wilayah Jabodetabek (Jakarta, Bogor, Depok, Tangerang, Tangerang Selatan, dan Bekasi) tanpa perlu datang ke kantor. Tersedia XL SATU FWA (nirkabel 5G tanpa tarik kabel, 50–100 Mbps) dan XL Home Fiber (FTTH kabel fiber optic, 250–500 Mbps), gratis cek jaringan lewat WhatsApp.
+
+Catatan: Website ini dikelola oleh agen pemasaran wilayah Jabodetabek (Dewa), bukan situs utama PT XL Axiata Tbk. Harga, promo, dan ketersediaan jaringan mengikuti syarat & ketentuan terbaru yang berlaku.
+
+## Info Kontak & Pemesanan Cepat
+- Nama layanan: XL SATU FWA Jabodetabek
+- Kontak agen: Mas Dewa (WhatsApp: https://wa.me/6287747643009 / 0877-4764-3009)
+- Jam layanan: Setiap hari, 08.00 – 21.00 WIB
+- Wilayah layanan: Jakarta (Pusat, Barat, Selatan, Timur, Utara), Kota & Kabupaten Bogor (46 kecamatan), Kota Depok (11 kecamatan), Kota & Kabupaten Tangerang, Tangerang Selatan, dan Kota & Kabupaten Bekasi
+- Cara pasang WiFi terdekat: Kirim alamat lengkap atau share location lewat WhatsApp untuk cek sinyal FWA atau jalur kabel fiber (ODP) secara gratis sebelum pembayaran
+
+## Ringkasan Harga (Termasuk PPN & Gratis Biaya Pemasangan Promo)
+
+### XL SATU FWA (Wireless 5G, Tanpa Tarik Kabel)
+- 50 Mbps (Bayar 3, Dapat 4 Bulan): Rp721.500 total untuk 4 bulan (setara Rp180.375/bulan), gratis 1 bulan, bonus 3 bulan Vidio Lite & CATCHPLAY
+- 100 Mbps (Bulanan): Rp243.090/bulan, unlimited, termasuk sewa modem WiFi 5G
+- 100 Mbps (Bayar 3, Dapat 4 Bulan): Rp876.900 total untuk 4 bulan (setara Rp219.225/bulan), gratis 1 bulan, bonus 3 bulan Vidio Lite & CATCHPLAY
+
+### XL Home Fiber (FTTH, 100% Fiber Optic)
+- 250 Mbps: Rp254.190/bulan (gratis biaya instalasi promo)
+- 300 Mbps: Rp265.290/bulan (paling hemat, gratis biaya instalasi promo)
+- 400 Mbps: Rp331.890/bulan (gratis biaya instalasi promo)
+- 500 Mbps: Rp442.890/bulan (gratis biaya instalasi promo)
+
+## Halaman Utama
+- [Beranda wifixl.id](https://wifixl.id/): Ringkasan paket XL SATU FWA, highlight XL Home Fiber, alur pasang, area layanan, dan FAQ
+- [Daftar Paket FWA](https://wifixl.id/paket/): Perbandingan lengkap paket XL SATU FWA 50 & 100 Mbps
+- [XL Home Fiber (FTTH)](https://wifixl.id/fiber/): Daftar 4 paket fiber optic 250–500 Mbps, perbandingan FWA vs FTTH, dan cek ODP
+- [Direktori Area Jabodetabek](https://wifixl.id/area/): Pencarian wilayah layanan di Jakarta, Bogor, Depok, Tangerang, Tangsel, dan Bekasi
+- [Panduan & Info](https://wifixl.id/panduan/): Kumpulan artikel perbandingan paket, tips modem, dan cara daftar
+
+## Silo Area Utama
+- [Pasang WiFi Bogor (46 Kecamatan Kota & Kabupaten)](https://wifixl.id/area/bogor/)
+- [Pasang WiFi Kota Depok (11 Kecamatan)](https://wifixl.id/area/depok/)
+- [Pasang WiFi Jakarta Selatan (10 Kecamatan)](https://wifixl.id/area/jakarta-selatan/)
+- [Jakarta Barat](https://wifixl.id/area/jakarta-barat/)
+- [Jakarta Timur](https://wifixl.id/area/jakarta-timur/)
+- [Jakarta Pusat](https://wifixl.id/area/jakarta-pusat/)
+- [Jakarta Utara](https://wifixl.id/area/jakarta-utara/)
+- [Kota & Kab. Tangerang](https://wifixl.id/area/tangerang/)
+- [Tangerang Selatan](https://wifixl.id/area/tangerang-selatan/)
+- [Kota & Kab. Bekasi](https://wifixl.id/area/bekasi/)
+
+## Panduan Pilihan untuk Pencarian Lokal & Perbandingan
+- [Pasang WiFi Terdekat di Jabodetabek: Cek Jaringan & Daftar Online](https://wifixl.id/panduan/pasang-wifi-terdekat-jabodetabek/)
+- [XL Home Fiber (FTTH) vs XL SATU FWA](https://wifixl.id/panduan/xl-home-fiber-vs-xl-satu-fwa/)
+- [Daftar Harga Paket XL Home Fiber (FTTH) Jabodetabek](https://wifixl.id/panduan/paket-xl-home-fiber-ftth-jabodetabek/)
+- [Bulanan vs Bayar 3 Dapat 4 Bulan](https://wifixl.id/panduan/bulanan-vs-bayar-3-dapat-4/)
+- [Slot Fiber Penuh di Perumahan Baru? Alternatif WiFi 5G](https://wifixl.id/panduan/wifi-tanpa-kabel-cluster-baru/)
+- [WiFi Tanpa Tarik Kabel untuk Kos dan Apartemen](https://wifixl.id/panduan/wifi-tanpa-kabel-kos-apartemen/)
+- [Syarat, Cara Cek Sinyal, dan Alur Pasang XL SATU FWA](https://wifixl.id/panduan/cara-cek-sinyal-dan-daftar/)
+
+## Informasi Lengkap
+- [llms-full.txt](https://wifixl.id/llms-full.txt): Versi lengkap fakta layanan, perbandingan paket, daftar FAQ, dan cakupan wilayah Jabodetabek
+- [Sitemap XML](https://wifixl.id/sitemap-index.xml): Daftar seluruh halaman aktif yang dapat di-crawl

@@ -21,7 +21,8 @@ const otherGuides = guides.filter((g) => g.slug !== guide.slug).slice(0, 3);
 const mainAreas = areas.filter((a) => a.group !== 'Kawasan');
 const waUrl = buildWhatsAppUrl(buildDefaultWaMessage(`panduan-${guide.slug}`));
 const siteOrigin = Astro.site ?? new URL('https://wifixl.id');
-const publishedDate = '2026-12-20';
+const publishedDate =
+  guide.slug === 'pasang-wifi-terdekat-jabodetabek' ? '2027-01-02' : '2026-12-20';
 
 const structuredData = [
   {
